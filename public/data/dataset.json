@@ -1,5 +1,5 @@
 {
-  "fechaGeneracion": "2026-11-30T09:36:49.532Z",
+  "fechaGeneracion": "2026-11-30T09:38:48.270Z",
   "fuentesConfig": {
     "ES": {
       "nombre": "España",
@@ -207,30 +207,31 @@
     }
   },
   "noticiasHoy": {
-    "fecha": "2026-11-29",
-    "timestamp": "2026-11-29 11:32:12",
+    "fecha": "2026-11-30",
+    "timestamp": "2026-11-30 09:35:57",
     "analisisEspana": {
-      "porcentaje_domestico": "96% Enfoque Doméstico",
+      "porcentaje_domestico": "88% Enfoque Doméstico",
       "monotema": {
-        "titulo": "Agenda Fragmentada (Sin Monotema Hegemónico • 21% Máximo)",
-        "descripcion": "Dispersión informativa en las 6 cabeceras: la atención se reparte de forma dividida entre 'EleccionesGenerales' (5 titulares) y 'Manifestaciones y Protestas Sociales' (2 aperturas), sin un relato único unánime."
+        "titulo": "Agenda Fragmentada (Sin Monotema Hegemónico • 29% Máximo)",
+        "descripcion": "Dispersión informativa en las 6 cabeceras: la atención se reparte de forma dividida entre 'EleccionesGenerales' (7 titulares) y 'Psoe' (4 aperturas), sin un relato único unánime."
       },
       "polarizacion": {
         "titulo": "Fractura de Encuadre en torno a 'EleccionesGenerales'",
-        "descripcion": "Contraste editorial directo ante el mismo suceso: mientras cabeceras conservadoras (El Mundo, ABC) titulan con foco en 'La derecha llega a su gran domingo segura del cambio: \"Sánch...', los medios progresistas (El País, elDiario.es) replantean el relato destacando '¿Quién va a ganar las elecciones? La probabilidad de cada ma...'."
+        "descripcion": "Contraste editorial directo ante el mismo suceso: mientras cabeceras conservadoras (El Mundo, ABC) titulan con foco en 'España entierra el sanchismo y confía el cambio a Feijóo...', los medios progresistas (El País, elDiario.es) replantean el relato destacando 'España vira a la derecha y el PP podrá gobernar gracias a la...'."
       },
       "contraste": {
-        "titulo": "Eclipsamiento por Foco Local (96% Doméstico)",
-        "descripcion": "El predominio de la controversia política y social interna relega a un segundo plano acontecimientos internacionales de primer orden cubiertos en el resto del mundo, como Conflicto Oriente Medio (Gaza / Líbano) y Guerra Ucrania / Rusia / Frente Oriental."
+        "titulo": "Eclipsamiento por Foco Local (88% Doméstico)",
+        "descripcion": "El predominio de la controversia política y social interna relega a un segundo plano acontecimientos internacionales de primer orden cubiertos en el resto del mundo, como Accidente Ferroviario / Red de Transporte y Elecciones y Pugna Institucional EE.UU.."
       }
     },
     "puntosCiegos": [
       {
         "id": "PC-01",
-        "titulo": "Conflicto Oriente Medio (Gaza / Líbano)",
-        "titular_noticia": "En Israel, Benjamín Netanyahu y Gadi Eisenkot iniciaron el domingo por la mañana negociaciones con vistas a formar un gobierno de unidad nacional.",
-        "impacto": "Asimetría informativa: Mientras 6 cabeceras internacionales en DE, FR, UK, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
+        "titulo": "Accidente Ferroviario / Red de Transporte",
+        "titular_noticia": "Guillaume Tabard: “No ceder ante la intimidación de la izquierda radical”",
+        "impacto": "Asimetría informativa: Mientras 6 cabeceras internacionales en CHINA, DE, FR, UK, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
         "bloques_afectados": [
+          "CHINA",
           "DE",
           "FR",
           "UK",
@@ -239,24 +240,26 @@
       },
       {
         "id": "PC-02",
-        "titulo": "Guerra Ucrania / Rusia / Frente Oriental",
-        "titular_noticia": "Decenas de miles de personas protestan en Georgia contra el acercamiento con Rusia",
-        "impacto": "Asimetría informativa: Mientras 5 cabeceras internacionales en AFRICA, DE, UK, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
+        "titulo": "Elecciones y Pugna Institucional EE.UU.",
+        "titular_noticia": "Presidencial 2027: Larcher reúne a contendientes de centro y derecha en busca de una candidatura única",
+        "impacto": "Asimetría informativa: Mientras 5 cabeceras internacionales en DE, FR, LATAM, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
         "bloques_afectados": [
-          "AFRICA",
           "DE",
-          "UK",
+          "FR",
+          "LATAM",
           "US"
         ]
       },
       {
         "id": "PC-03",
-        "titulo": "Política",
-        "titular_noticia": "Presidencial 2027: Marine Le Pen pide a los jóvenes enfermeras registradas que “nunca” se hagan pasar por “víctimas”",
-        "impacto": "Asimetría informativa: Mientras 3 cabeceras internacionales en AFRICA, FR priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
+        "titulo": "Guerra Ucrania / Rusia / Frente Oriental",
+        "titular_noticia": "Según informes, civiles muertos en una ola de ataques encubiertos de Emiratos Árabes Unidos y Estados Unidos en Somalia",
+        "impacto": "Asimetría informativa: Mientras 5 cabeceras internacionales en AFRICA, EU, UK, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
         "bloques_afectados": [
           "AFRICA",
-          "FR"
+          "EU",
+          "UK",
+          "US"
         ]
       }
     ],
@@ -270,11 +273,27 @@
             "perfil": "Centro-Izquierda / Generalista",
             "noticias": [
               {
-                "titulo": "¿Quién va a ganar las elecciones? La probabilidad de cada mayoría según las encuestas",
-                "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/quien-va-a-ganar-las-elecciones-la-probabilidad-de-cada-mayoria-segun-las-encuestas.html",
-                "resumen": "Nuestro modelo ve probable un gobierno de PP y Vox. Pero no está garantizado: el PSOE tiene la tendencia a favor y la derecha se queda corta una de cada seis veces",
-                "fecha": "Thu, 26 Nov 2026 04:30:01 GMT",
-                "titulo_original": "¿Quién va a ganar las elecciones? La probabilidad de cada mayoría según las encuestas",
+                "titulo": "España vira a la derecha y el PP podrá gobernar gracias a la subida de Vox",
+                "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html",
+                "resumen": "La derecha y la ultraderecha suman una mayoría absoluta cómoda de 186 escaños. El PSOE resiste pero el Frente Amplio se hunde. El tirón de Vox, que sube 19 escaños, cambia el ciclo",
+                "fecha": "Mon, 30 Nov 2026 00:53:14 GMT",
+                "titulo_original": "España vira a la derecha y el PP podrá gobernar gracias a la subida de Vox",
+                "tags": [
+                  "#EleccionesGenerales",
+                  "#GobiernoEspaña",
+                  "#EscrutinioVotos",
+                  "#CongresoDiputados"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "EleccionesGenerales",
+                "coincidencias_count": 3
+              },
+              {
+                "titulo": "Los resultados de las elecciones generales del 29-N, calle a calle",
+                "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/los-resultados-de-las-elecciones-generales-del-29-n-calle-a-calle.html",
+                "resumen": "Explore los datos y decenas de combinaciones para ver el voto.",
+                "fecha": "Mon, 30 Nov 2026 04:16:47 GMT",
+                "titulo_original": "Los resultados de las elecciones generales del 29-N, calle a calle",
                 "tags": [
                   "#EleccionesGenerales",
                   "#GobiernoEspaña",
@@ -283,14 +302,14 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "EleccionesGenerales",
-                "coincidencias_count": 2
+                "coincidencias_count": 3
               },
               {
-                "titulo": "Voto útil con todas las encuestas: Las opciones de izquierda y derecha en cada provincia",
-                "url": "https://elpais.com/espana/elecciones-generales/2026-11-21/se-ha-movido-el-voto-util-las-opciones-de-izquierda-y-derecha-en-cada-provincia-con-las-ultimas-encuestas.html",
-                "resumen": "El modelo de EL PAÍS dice que hay 40 escaños en el aire. Consulta a qué partido le sirve más tu voto",
-                "fecha": "Fri, 27 Nov 2026 04:30:01 GMT",
-                "titulo_original": "Voto útil con todas las encuestas: Las opciones de izquierda y derecha en cada provincia",
+                "titulo": "Resultados de las elecciones generales 29N, en directo | Colau carga contra la estrategia de Sánchez de discurso “triunfalista” y llamar a concentrar el voto útil",
+                "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/resultados-y-reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+                "resumen": "El PSOE reúne la Ejecutiva para analizar los resultados de los comicios | El PP ensalza la victoria de Feijóo: “Pedro Sánchez es pasado” | La derecha global celebra el giro conservador de España",
+                "fecha": "Mon, 30 Nov 2026 09:31:54 GMT",
+                "titulo_original": "Resultados de las elecciones generales 29N, en directo | Colau carga contra la estrategia de Sánchez de discurso “triunfalista” y llamar a concentrar el voto útil",
                 "tags": [
                   "#EleccionesGenerales",
                   "#GobiernoEspaña",
@@ -299,39 +318,23 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "EleccionesGenerales",
-                "coincidencias_count": 2
+                "coincidencias_count": 3
               },
               {
-                "titulo": "Comparador de los programas electorales para las elecciones generales del 29-N",
-                "url": "https://elpais.com/espana/elecciones-generales/2026-11-25/comparador-de-los-programas-electorales-para-las-elecciones-generales-del-29-n.html",
-                "resumen": "Conozca las principales propuestas electorales del PP, PSOE, Vox y Frente Amplio de cara a la próxima legislatura",
-                "fecha": "Wed, 25 Nov 2026 04:30:01 GMT",
-                "titulo_original": "Comparador de los programas electorales para las elecciones generales del 29-N",
+                "titulo": "Alternancia o retroceso",
+                "url": "https://elpais.com/opinion/2026-11-30/alternancia-o-retroceso.html",
+                "resumen": "Feijóo, vencedor en las elecciones, deberá hacer buena su promesa de gobernar para todos, y no sucumbir a la extrema derecha de Vox",
+                "fecha": "Mon, 30 Nov 2026 04:30:00 GMT",
+                "titulo_original": "Alternancia o retroceso",
                 "tags": [
-                  "#EleccionesGenerales",
-                  "#GobiernoEspaña",
-                  "#CongresoDiputados",
-                  "#Senado"
+                  "#Opinión",
+                  "#España",
+                  "#Política",
+                  "#Elecciones"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "EleccionesGenerales",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Elecciones generales 29-N, en directo | Sánchez ve “una movilización histórica” y Feijóo pide a los españoles que “voten con memoria”",
-                "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
-                "resumen": "Colau: “Las mujeres hoy no van a estar calladas” | Abascal pide a los abstencionistas que acudan a los colegios electorales para comprobar que nadie ha votado por ellos | Montero: “El voto es un derecho conquistado con muchísimo esfuerzo”",
-                "fecha": "Sun, 29 Nov 2026 11:23:04 GMT",
-                "titulo_original": "Elecciones generales 29-N, en directo | Sánchez ve “una movilización histórica” y Feijóo pide a los españoles que “voten con memoria”",
-                "tags": [
-                  "#EleccionesGenerales",
-                  "#GobiernoEspaña",
-                  "#CongresoDiputados",
-                  "#Senado"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 9
+                "cluster_tema": "Política",
+                "coincidencias_count": 6
               }
             ],
             "estado": "OK",
@@ -342,68 +345,68 @@
             "perfil": "Centro-Derecha / Generalista",
             "noticias": [
               {
-                "titulo": "¿A qué partido político voto este 29-N?",
-                "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/25/6b043899e85ecee5408b4597.html",
-                "resumen": "Haga el cuestionario que EL MUNDO ha elaborado a partir de las propuestas de PP, PSOE, Vox y Frente Amplio sobre los principales asuntos del debate público español y descubra qué partido se aproxima más a sus ideas Leer",
-                "fecha": "Wed, 25 Nov 2026 14:31:30 +0100",
-                "titulo_original": "¿A qué partido político voto este 29-N?",
+                "titulo": "España entierra el sanchismo y confía el cambio a Feijóo",
+                "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c63c5fdddff89028b457f.html",
+                "resumen": "PP, Vox y UPN alcanzan, con más de 13 millones de votos, una holgada cosecha de 186 escaños, diez más de los que marca la mayoría absoluta Leer",
+                "fecha": "Mon, 30 Nov 2026 02:00:21 +0100",
+                "titulo_original": "España entierra el sanchismo y confía el cambio a Feijóo",
                 "tags": [
-                  "#MaríaAlcántara",
-                  "#Psoe",
                   "#EleccionesGenerales",
-                  "#Pp"
+                  "#Pp",
+                  "#Psoe",
+                  "#Amplio"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "EleccionesGenerales",
+                "coincidencias_count": 3
+              },
+              {
+                "titulo": "El gran desquite de Feijóo",
+                "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c64f2e9cf4ae0338b457c.html",
+                "resumen": "Los 'populares' suman 186 diputados con Vox y el 49% del voto, en un mandato inapelable de cambio que los lleva directos a La Moncloa Leer",
+                "fecha": "Mon, 30 Nov 2026 01:59:31 +0100",
+                "titulo_original": "El gran desquite de Feijóo",
+                "tags": [
+                  "#EleccionesGenerales",
+                  "#Pp",
+                  "#Psoe",
+                  "#Amplio"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "EleccionesGenerales",
+                "coincidencias_count": 3
+              },
+              {
+                "titulo": "Muerto el perro, ¿se acabó la rabia?",
+                "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c6765e85ecefe518b4585.html",
+                "resumen": "El sanchismo ha sido un largo ensayo de control mental, inquietantemente exitoso Leer",
+                "fecha": "Sun, 29 Nov 2026 23:43:23 +0100",
+                "titulo_original": "Muerto el perro, ¿se acabó la rabia?",
+                "tags": [
+                  "#Pp",
+                  "#Psoe",
+                  "#Amplio",
+                  "#Vox"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Psoe",
                 "coincidencias_count": 2
               },
               {
-                "titulo": "La derecha llega a su gran domingo segura del cambio: \"Sánchez ha movilizado pero se va a poner fin a su era\"",
-                "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/28/6b0b09c4e4d4d8da3d8b4574.html",
-                "resumen": "El día D para el futuro de España ha llegado con más emoción de la que parecía cuando se disolvieron las Cortes. El 29-N se presentaba muy negro para el PSOE, que ha remontado en campaña Leer",
-                "fecha": "Sun, 29 Nov 2026 07:43:23 +0100",
-                "titulo_original": "La derecha llega a su gran domingo segura del cambio: \"Sánchez ha movilizado pero se va a poner fin a su era\"",
-                "tags": [
-                  "#LucíaMéndez",
-                  "#España",
-                  "#EleccionesGenerales",
-                  "#PedroSánchez"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "EleccionesGenerales",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Feijóo cierra su segunda carrera a La Moncloa sin desinflarse y con \"muchos pequeños éxitos\": \"La campaña ha sido nuestra y solo nuestra\"",
-                "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b03b421efa0b6378b4577.html",
-                "resumen": "El PP mantiene su ventaja y se sacude el sambenito de que siempre se desinfla al final Leer",
-                "fecha": "Sun, 29 Nov 2026 01:36:46 +0100",
-                "titulo_original": "Feijóo cierra su segunda carrera a La Moncloa sin desinflarse y con \"muchos pequeños éxitos\": \"La campaña ha sido nuestra y solo nuestra\"",
-                "tags": [
-                  "#España",
-                  "#EleccionesGenerales",
-                  "#JuanmaLamet",
-                  "#AlbertoNúñezFeijóo"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "EleccionesGenerales",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Todos los 'fantasmas' de Sánchez tras ocho años de relevos y destituciones desde Moncloa: del fraude fiscal de Máxim Huerta a los 115 muertos del tren con Puente",
-                "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6afc8acefdddff677e8b459f.html",
-                "resumen": "Por crisis o por necesidad electoral, el presidente apartó a referentes políticos y 'caras bonitas' Leer",
-                "fecha": "Sun, 29 Nov 2026 01:36:55 +0100",
-                "titulo_original": "Todos los 'fantasmas' de Sánchez tras ocho años de relevos y destituciones desde Moncloa: del fraude fiscal de Máxim Huerta a los 115 muertos del tren con Puente",
+                "titulo": "Los resultados de las elecciones del 29-N, calle a calle",
+                "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c9dfcfc6c83610c8b458f.html",
+                "resumen": "Consulte aquí los ganadores y resultados de las elecciones generales calle a calle. Unos comicios que han registrado una participación del 79,5%, la segunda más alta de la historia, y que han cambiado el panorama político en España: el bloque de derechas suma 187 escaños, frente ",
+                "fecha": "Mon, 30 Nov 2026 06:57:13 +0100",
+                "titulo_original": "Los resultados de las elecciones del 29-N, calle a calle",
                 "tags": [
                   "#EleccionesGenerales",
-                  "#PedroSánchez",
+                  "#Pp",
                   "#Psoe",
-                  "#MàximHuerta"
+                  "#Vox"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Accidente Ferroviario / Red de Transporte",
-                "coincidencias_count": 4
+                "cluster_tema": "EleccionesGenerales",
+                "coincidencias_count": 3
               }
             ],
             "estado": "OK",
@@ -414,44 +417,44 @@
             "perfil": "Conservador / Tradicional",
             "noticias": [
               {
-                "titulo": "Abascal pide una participación «masiva» en las elecciones: «Para no arrepentirse mañana»",
-                "url": "https://www.abc.es/espana/abascal-20261129112520-nt.html",
-                "resumen": "El presidente de Vox y candidato a las elecciones generales, Santiago Abascal, ha confiado en que estos comicios tengan una «participación masiva» que legitime el resultado de las urnas y para que nadie se arrepienta mañana. Ha lanzado un mensaje a los abstencionistas para que lo",
-                "fecha": "Sun, 29 Nov 2026 12:22:25 +0100",
-                "titulo_original": "Abascal pide una participación «masiva» en las elecciones: «Para no arrepentirse mañana»",
+                "titulo": "La nueva vida de Alejandra Onieva como mamá: viajes acompañada, biberones, orgullo y mucho sentido del humor",
+                "url": "https://www.abc.es/gente/nueva-vida-alejandra-onieva-mama-viajes-acompanada-20261130101530-nt.html",
+                "resumen": "La actriz Alejandra Onieva ha inaugurado una nueva etapa vital con el nacimiento de su hijo y ha demostrado en sus redes sociales que la está disfrutando al máximo. Ha abierto su álbum de fotos para mostrar el retrato perfecto de una espléndida mamá. Y ha de todo: desde viajes en",
+                "fecha": "Mon, 30 Nov 2026 10:15:30 +0100",
+                "titulo_original": "La nueva vida de Alejandra Onieva como mamá: viajes acompañada, biberones, orgullo y mucho sentido del humor",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Los candidatos ejercen su derecho al voto en una jornada tranquila",
-                "url": "https://www.abc.es/espana/elecciones-generales-espana-29n-directo-resultados-ganador-20261129151338-di.html",
-                "resumen": "Sigue en directo las elecciones generales en España , con la última hora de la jornada electoral 29N, el horario de los colegios electorales, las votaciones, los datos de participación, el escrutinio, los resultados, quién ha ganado y los escaños obtenidos por el PP, PSOE, Vox, F",
-                "fecha": "Sun, 29 Nov 2026 12:22:07 +0100",
-                "titulo_original": "Los candidatos ejercen su derecho al voto en una jornada tranquila",
+                "titulo": "Los árbitros rozan el sobresaliente: no puede ser que los jugadores del Madrid protesten todo",
+                "url": "https://www.abc.es/deportes/futbol/martinez-montoro-arbitros-rozan-sobresaliente-puede-jugadores-madrid-protesten-20261130095351-nt.html",
+                "resumen": "Un gol mal anulado al Sevilla en su clara victoria frente a la Real Sociedad en Anoeta (2-4) fue el único lunar de la actuación arbitral este fin de semana en la jornada 14 de la Liga . En el resto de encuentros, ya fuera de primeras o con la ayuda del VAR, las jugadas más polémi",
+                "fecha": "Mon, 30 Nov 2026 10:11:45 +0100",
+                "titulo_original": "Los árbitros rozan el sobresaliente: no puede ser que los jugadores del Madrid protesten todo",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Colau pide que las mujeres no estén calladas y llama a los catalanes a parar los pies al fascismo",
-                "url": "https://www.abc.es/espana/cataluna/colau-pide-mujeres-calladas-llama-catalanes-parar-20261129113901-nt.html",
-                "resumen": "«Las mujeres tendremos la última palabra en estas elecciones ». Así ha comenzado su intervención la candidata del Frente Amplio para el 29N , Ada Colau , tras votar en una escuela de Barcelona. Así, ha aprovechado la polémica por las palabras del cabeza de lista de los populares ",
-                "fecha": "Sun, 29 Nov 2026 12:18:19 +0100",
-                "titulo_original": "Colau pide que las mujeres no estén calladas y llama a los catalanes a parar los pies al fascismo",
+                "titulo": "'Mujeres y pobreza: un binomio por romper'",
+                "url": "https://www.abc.es/economia/mujeres-pobreza-binomio-romper-20261124181642-nt.html",
+                "resumen": "376 millones de mujeres y niñas, el 9,2% de la población femenina mundial, viven en la extrema pobreza, lo que supone 20 millones más que el número de hombre y niños esta situación… La población femenina es más vulnerable y sufre con mayor crudeza las penurias de la inseguridad a",
+                "fecha": "Mon, 30 Nov 2026 10:11:19 +0100",
+                "titulo_original": "'Mujeres y pobreza: un binomio por romper'",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Vivas vota en Ceuta: «Estamos en una encrucijada y los ciudadanos deciden nuestro camino»",
-                "url": "https://www.abc.es/espana/juan-jesus-vivas-vota-ceuta-encrucijada-ciudadanos-20261129111346-nt.html",
-                "resumen": "El presidente de Ceuta, Juan Jesús Vivas, votó este domingo a las diez de la mañana en unas Elecciones Generales que catalogó de «trascendentales». «Lo son para el conjunto de España, pero particularmente lo son para Ceuta. Son unas elecciones que van a estar marcadas por la inva",
-                "fecha": "Sun, 29 Nov 2026 11:52:47 +0100",
-                "titulo_original": "Vivas vota en Ceuta: «Estamos en una encrucijada y los ciudadanos deciden nuestro camino»",
+                "titulo": "Presidentes de América Latina festejan el triunfo del PP y Vox",
+                "url": "https://www.abc.es/internacional/presidentes-america-latina-festejan-triunfo-pp-vox-20261128035905-nt.html",
+                "resumen": "El triunfo del PP y Vox en las elecciones generales de este domingo ha impactado en América Latina. Presidentes como Javier Milei (Argentina), José Antonio Kast (Chile), Abelardo De la Espriella (Colombia) y Keiko Fujimori (Perú) han festejado el triunfo de la derecha.La dirigent",
+                "fecha": "Mon, 30 Nov 2026 09:49:44 +0100",
+                "titulo_original": "Presidentes de América Latina festejan el triunfo del PP y Vox",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -466,15 +469,31 @@
             "perfil": "Izquierda Progresista / Digital",
             "noticias": [
               {
-                "titulo": "España elige entre la remontada de la izquierda o unirse a la ola derechista",
-                "url": "https://www.eldiario.es/politica/espana-elige-remontada-izquierda-unirse-ola-derechista_1_13700615.html",
-                "resumen": "PP y Vox llegan al 29N con las encuestas a su favor y sin desvelar qué tipo de alianza quieren cerrar si logran la mayoría en las urnas, mientras el PSOE y el Frente Amplio se aferran al impulso del último tramo de la campaña y a un empuje de las fuerzas periféricas que permitan ",
-                "fecha": "Sat, 28 Nov 2026 20:31:30 +0000",
-                "titulo_original": "España elige entre la remontada de la izquierda o unirse a la ola derechista",
+                "titulo": "España cambia de ciclo: Feijóo gana y podrá ser presidente con Vox",
+                "url": "https://www.eldiario.es/politica/espana-cambia-ciclo-feijoo-gana-podra-presidente-vox_1_13703246.html",
+                "resumen": "El PP (134 escaños) y la extrema derecha (52) alcanzan los 186 escaños, diez por encima de la mayoría absoluta. El PSOE cae respecto a 2023 y se queda en 116 diputados, mientras el Frente Amplio se hunde con 13 diputados, menos de la mitad de los de Sumar en 2023. ERC sube hasta ",
+                "fecha": "Sun, 29 Nov 2026 22:00:08 +0000",
+                "titulo_original": "España cambia de ciclo: Feijóo gana y podrá ser presidente con Vox",
                 "tags": [
+                  "#EleccionesGenerales2026",
+                  "#EncuestaElectoral",
                   "#Psoe",
+                  "#PpPartidoPopular"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Psoe",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Ninguna mayoría dura para siempre",
+                "url": "https://www.eldiario.es/escolar/mayoria-dura_132_13704235.html",
+                "resumen": "Empieza un nuevo ciclo: uno reaccionario. La victoria de PP y Vox es tan amplia que tendrá consecuencias, incluso para sus propios votantes España cambia de ciclo: Feijóo gana y podrá ser presidente con Vox La victoria de PP y de Vox es indiscutible . En votos y en escaños, con u",
+                "fecha": "Mon, 30 Nov 2026 00:22:38 +0000",
+                "titulo_original": "Ninguna mayoría dura para siempre",
+                "tags": [
+                  "#EleccionesGenerales2026",
                   "#PpPartidoPopular",
-                  "#Amplio",
+                  "#Psoe",
                   "#Vox"
                 ],
                 "tema_repetido": true,
@@ -482,48 +501,35 @@
                 "coincidencias_count": 2
               },
               {
-                "titulo": "Guía de las elecciones del 29N: horarios, momentos clave y posibles pactos",
-                "url": "https://www.eldiario.es/politica/guia-elecciones-29n-horarios-momentos-clave-posibles-pactos_1_13694877.html",
-                "resumen": "¿A qué hora abren y cierran los colegios electorales? ¿Cómo se reparten los escaños? ¿Cuáles son los posibles pactos? Resolvemos las posibles dudas alrededor de las elecciones generales del 29 de noviembre El mapa de los 47 escaños en disputa en la elecciones generales: la batall",
-                "fecha": "Sat, 28 Nov 2026 20:31:30 +0000",
-                "titulo_original": "Guía de las elecciones del 29N: horarios, momentos clave y posibles pactos",
-                "tags": [
-                  "#Elecciones",
-                  "#EleccionesGenerales2026",
-                  "#Encuestas",
-                  "#EncuestaElectoral"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones",
-                "coincidencias_count": 3
-              },
-              {
-                "titulo": "Elecciones 2026 en directo: última hora de las generales del 29N | Abascal cuestiona en plena jornada electoral la limpieza de la votación",
-                "url": "https://www.eldiario.es/politica/elecciones-2026-directo-ultima-hora-elecciones-generales-29n_133_13701663.html",
-                "resumen": "Ha llegado el día: España decide este domingo en las urnas qué quiere ser los próximos cuatro años . Y el primer candidato en votar ha sido Pedro Sánchez. “Hoy es el día que España va a decidir qué futuro quiere”, ha dicho tras depositar su papeleta en el colegio de Nuestra Señor",
-                "fecha": "Sun, 29 Nov 2026 07:09:35 +0000",
-                "titulo_original": "Elecciones 2026 en directo: última hora de las generales del 29N | Abascal cuestiona en plena jornada electoral la limpieza de la votación",
-                "tags": [
-                  "#EleccionesGenerales2026"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Contra el pronóstico de las encuestas",
-                "url": "https://www.eldiario.es/blog/el-boletin-del-director/pronostico-encuestas_132_13700880.html",
-                "resumen": "'El boletín del director' es una carta semanal de Ignacio Escolar exclusiva para socios y socias de elDiario.es. Si tú también lo quieres leer y recibir cada sábado en tu buzón, hazte socio o socia El último tramo de la campaña se les ha vuelto a atragantar. En estas últimas hora",
-                "fecha": "Sat, 28 Nov 2026 07:53:15 +0000",
-                "titulo_original": "Contra el pronóstico de las encuestas",
+                "titulo": "Feijóo quiere ahora paz social, la misma que le negó a Sánchez",
+                "url": "https://www.eldiario.es/politica/feijoo-quiere-ahora-paz-social-le-nego-sanchez_129_13703660.html",
+                "resumen": "Alberto Núñez Feijóo será el octavo presidente desde la vuelta de la democracia gracias al crecimiento de Vox, no al de su partido. En el discurso de la victoria, dice a sus seguidores que es hora de cerrar heridas y no de elegir la revancha MAPA | Los resultados de las eleccione",
+                "fecha": "Sun, 29 Nov 2026 23:45:16 +0000",
+                "titulo_original": "Feijóo quiere ahora paz social, la misma que le negó a Sánchez",
                 "tags": [
                   "#EleccionesGenerales2026",
-                  "#Encuestas",
-                  "#AlbertoNúñezFeijóo",
-                  "#SantiagoAbascal"
+                  "#PpPartidoPopular",
+                  "#Psoe",
+                  "#Amplio"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "AlbertoNúñezFeijóo",
+                "cluster_tema": "Psoe",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "España gira a la derecha y acaba con el ciclo político de Sánchez",
+                "url": "https://www.eldiario.es/politica/espana-gira-derecha-acaba-ciclo-politico-sanchez_129_13702987.html",
+                "resumen": "Feijóo logra la mayoría absoluta gracias a Vox, aunque los socialistas conservan un suelo electoral que impide hablar de debacle. El país abre una nueva etapa que solo el tiempo dirá hacia dónde nos llevará, con un gobierno que, por primera vez desde la dictadura, sentará en la m",
+                "fecha": "Sun, 29 Nov 2026 22:38:07 +0000",
+                "titulo_original": "España gira a la derecha y acaba con el ciclo político de Sánchez",
+                "tags": [
+                  "#EleccionesGenerales",
+                  "#PpPartidoPopular",
+                  "#Ultraderecha",
+                  "#Vox"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "EleccionesGenerales",
                 "coincidencias_count": 3
               }
             ],
@@ -535,48 +541,47 @@
             "perfil": "Digital / Investigación",
             "noticias": [
               {
-                "titulo": "Sonrisas, fotos y llamadas a una movilización \"épica\", \"masiva\" o \"sin pesimismo\": así han votado los candidatos",
-                "url": "https://www.elconfidencial.com/espana/2026-11-29/elecciones-generales-voto-candidatos_4474932/",
-                "resumen": "Pedro Sánchez, Alberto Núñez Feijóo, Santiago Abascal y Ada Colau han acudido a su mesa electoral para depositar sus votos al Congreso y al Senado, previo a esperar en sus respectivas sedes a los resultados",
-                "fecha": "2026-11-29T12:27:00+01:00",
-                "titulo_original": "Sonrisas, fotos y llamadas a una movilización \"épica\", \"masiva\" o \"sin pesimismo\": así han votado los candidatos",
+                "titulo": "Detenido en Logroño por robar la caja registradora de un supermercado y agredir a varias personas cuando intentaba huir",
+                "url": "https://www.elconfidencial.com/espana/2026-11-30/detenido-robar-caja-registradora-logrono-1tna-1tps_4475447/",
+                "resumen": "Arrancó el dispositivo mordiendo su cable y causó lesiones al encargado y al vigilante antes de ser reducido por los agentes actuantes",
+                "fecha": "2026-11-30T10:00:00+01:00",
+                "titulo_original": "Detenido en Logroño por robar la caja registradora de un supermercado y agredir a varias personas cuando intentaba huir",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Tres intoxicados por humo tras el incendio originado por un patinete eléctrico en Guadalajara",
+                "url": "https://www.elconfidencial.com/espana/2026-11-30/incendio-vivienda-patinete-electrico-1tna-1tps_4475433/",
+                "resumen": "Un varón de 61 años fue evacuado al hospital, mientras dos mujeres recibieron asistencia médica y pasaron la noche en un hotel al quedar inhabitable el inmueble",
+                "fecha": "2026-11-30T09:29:00+01:00",
+                "titulo_original": "Tres intoxicados por humo tras el incendio originado por un patinete eléctrico en Guadalajara",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "El incendio en la cocina de una vivienda de Ciudad Real causa intoxicación por inhalación a dos personas",
+                "url": "https://www.elconfidencial.com/espana/2026-11-30/incendio-vivienda-humo-ciudad-real-1tna-1tps_4475431/",
+                "resumen": "Un matrimonio de 90 y 88 años fue evacuado al Hospital General, mientras Policía, bomberos y sanitarios intervenían en el inmueble",
+                "fecha": "2026-11-30T09:28:00+01:00",
+                "titulo_original": "El incendio en la cocina de una vivienda de Ciudad Real causa intoxicación por inhalación a dos personas",
                 "tags": [
-                  "#Sociedad",
-                  "#Manifestaciones",
-                  "#Protestas"
+                  "#Vivienda",
+                  "#Economía"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 9
+                "cluster_tema": "Crisis de Vivienda e Inmobiliario",
+                "coincidencias_count": 2
               },
               {
-                "titulo": "Abascal anima a los españoles a votar de forma \"masiva\" para que \"no haya que arrepentirse mañana\"",
-                "url": "https://www.elconfidencial.com/espana/2026-11-29/santiago-abascal-anima-votar-masivamente-1tps_4474994/",
-                "resumen": "El dirigente reclama una jornada pacífica y libre, especialmente para quienes suelen abstenerse por desconfianza en el sistema político",
-                "fecha": "2026-11-29T12:17:00+01:00",
-                "titulo_original": "Abascal anima a los españoles a votar de forma \"masiva\" para que \"no haya que arrepentirse mañana\"",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Colau dice que las mujeres no van a estar \"calladitas\" este 29N al haber \"mucho en juego\"",
-                "url": "https://www.elconfidencial.com/espana/2026-11-29/ada-colau-elecciones-mujeres-protagonistas-1tna-1tps_4474992/",
-                "resumen": "Tras depositar su voto en Barcelona, ha reclamado una participación masiva para proteger derechos sociales y frenar una campaña marcada por el miedo y la confrontación",
-                "fecha": "2026-11-29T12:16:00+01:00",
-                "titulo_original": "Colau dice que las mujeres no van a estar \"calladitas\" este 29N al haber \"mucho en juego\"",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Feijóo pide votar sin miedo: \"Soy un demócrata y confío en el sistema de mi país\"",
-                "url": "https://www.elconfidencial.com/espana/2026-11-29/feijoo-vota-elecciones-espana-1tps_4474993/",
-                "resumen": "Tras depositar su papeleta junto a su esposa, el candidato conservador reclama acudir a las urnas con memoria e ilusión y destaca la labor de quienes supervisan el recuento",
-                "fecha": "2026-11-29T12:16:00+01:00",
-                "titulo_original": "Feijóo pide votar sin miedo: \"Soy un demócrata y confío en el sistema de mi país\"",
+                "titulo": "Cuándo se cobra la dieta de mesa electoral del 29-N y cómo reclamarla si no llega",
+                "url": "https://www.elconfidencial.com/espana/2026-11-30/cuando-se-cobra-la-dieta-de-mesa-electoral-del-29-n_4475384/",
+                "resumen": "Los presidentes y vocales tienen derecho a recibir 75 euros, aunque el plazo y la forma de pago pueden variar",
+                "fecha": "2026-11-30T08:38:00+01:00",
+                "titulo_original": "Cuándo se cobra la dieta de mesa electoral del 29-N y cómo reclamarla si no llega",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -602,9 +607,9 @@
                   "#RebecaArroyo",
                   "#Mercados"
                 ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "tema_repetido": true,
+                "cluster_tema": "Mercados de Divisas y Finanzas",
+                "coincidencias_count": 2
               },
               {
                 "titulo": "ACS negocia construir la sede mundial de Oracle por 4.000 millones",
@@ -632,9 +637,9 @@
                   "#FondosInversión",
                   "#PepeBravo"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Empresas",
-                "coincidencias_count": 2
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
                 "titulo": "Santander posiciona su gestora ante la nueva cuenta de inversión",
@@ -648,9 +653,9 @@
                   "#SandraSánchez",
                   "#Mercados"
                 ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "tema_repetido": true,
+                "cluster_tema": "Mercados de Divisas y Finanzas",
+                "coincidencias_count": 2
               }
             ],
             "estado": "OK",
@@ -667,48 +672,48 @@
             "perfil": "Centro-Izquierda / Referencia",
             "noticias": [
               {
-                "titulo": "Elecciones parlamentarias en España: el riesgo de que la ultraderecha entre en el gobierno",
-                "url": "https://www.lemonde.fr/international/article/2026/11/29/elections-parlementaires-en-espagne-le-risque-d-une-entree-de-l-extreme-droite-au-gouvernement_6816223_3210.html",
-                "resumen": "Los españoles están llamados a votar el domingo 29 de noviembre para renovar las dos cámaras del Parlamento, al final de una campaña especialmente tensa. Una votación que recuerda a un referéndum sobre el futuro del socialista Pedro Sánchez como presidente del Gobierno.",
-                "fecha": "Sun, 29 Nov 2026 05:00:20 +0100",
-                "titulo_original": "Elections parlementaires en Espagne : le risque d’une entrée de l’extrême droite au gouvernement",
+                "titulo": "Elecciones presidenciales 2027: el Ministerio de Trabajo denuncia la reforma de pensiones de RN, cifras que la respaldan y escenario",
+                "url": "https://www.lemonde.fr/politique/article/2026/11/30/presidentielle-2027-le-ministere-du-travail-denonce-la-reforme-des-retraites-du-rn-chiffres-et-scenario-a-l-appui_6816605_823448.html",
+                "resumen": "El entorno de Jean-Pierre Farandou redactó una nota de 14 páginas, que \"Le Monde\" pudo consultar, para identificar las consecuencias de las propuestas de Marine Le Pen, candidata del Agrupación Nacional. La reforma supondría un déficit de 18.500 millones de euros netos",
+                "fecha": "Mon, 30 Nov 2026 08:47:41 +0100",
+                "titulo_original": "Présidentielle 2027 : le ministère du travail dénonce la réforme des retraites du RN, chiffres et scénario à l’appui",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "En Israel, Benjamín Netanyahu y Gadi Eisenkot iniciaron el domingo por la mañana negociaciones con vistas a formar un gobierno de unidad nacional.",
-                "url": "https://www.lemonde.fr/international/article/2026/11/29/en-israel-benyamin-netanyahou-et-gadi-eisenkot-ont-debute-les-negociations-dimanche-matin-en-vue-d-un-gouvernement-d-union-nationale_6816327_3210.html",
-                "resumen": "Estas discusiones se producen después de una oferta sorpresa el sábado por la noche de Netanyahu, quien propuso a Eisenkot ser el primero en liderar un gobierno al frente del cual los dos hombres se sucederían.",
-                "fecha": "Sun, 29 Nov 2026 10:08:51 +0100",
-                "titulo_original": "En Israël, Benyamin Nétanyahou et Gadi Eisenkot ont commencé les négociations dimanche matin en vue de la formation d’un gouvernement d’union nationale",
+                "titulo": "La sombra de la extrema derecha en España",
+                "url": "https://www.lemonde.fr/idees/article/2026/11/30/l-ombre-de-l-extreme-droite-en-espagne_6816610_3232.html",
+                "resumen": "Por primera vez desde la restauración de la democracia tras el fin de la dictadura franquista en 1975, el Partido Popular, que ganó el domingo las elecciones legislativas en España, tendrá que contar con los votos de la formación Vox para tener la mayoría absoluta.",
+                "fecha": "Mon, 30 Nov 2026 09:45:06 +0100",
+                "titulo_original": "L’ombre de l’extrême droite en Espagne",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "EN VIVO, el juicio de apelación de Nicolas Sarkozy: siga la sentencia del Tribunal de Apelación de París en el asunto de la financiación de Libia",
+                "url": "https://www.lemonde.fr/societe/live/2026/11/30/en-direct-proces-en-appel-de-nicolas-sarkozy-suivez-l-arret-de-la-cour-d-appel-de-paris-dans-l-affaire-du-financement-libyen_6816615_3224.html",
+                "resumen": "La Fiscalía Nacional de Hacienda exigió al expresidente una pena de siete años de prisión, una multa de 300.000 euros y cinco años de inhabilitación. Se espera la decisión a las 13:30 horas. para Nicolas Sarkozy y sus coacusados.",
+                "fecha": "Mon, 30 Nov 2026 10:09:29 +0100",
+                "titulo_original": "EN DIRECT, procès en appel de Nicolas Sarkozy : suivez l’arrêt de la cour d’appel de Paris dans l’affaire du financement libyen",
                 "tags": [
-                  "#OrienteMedio",
-                  "#Geopolítica",
-                  "#Seguridad"
+                  "#Justicia",
+                  "#Instituciones",
+                  "#Polonia"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
-              },
-              {
-                "titulo": "China, “magnífico socio” de Jean-Luc Mélenchon",
-                "url": "https://www.lemonde.fr/politique/article/2026/11/29/la-chine-partenaire-magnifique-de-jean-luc-melenchon_6816228_823448.html",
-                "resumen": "Para el candidato presidencial de La France Insoumise, China ocupa un lugar especial en su diplomacia “no alineada”. El movimiento ha multiplicado las señales sobre este aliado potencial, mientras que Jean-Luc Mélenchon elogia una “relación muy rentable” entre el",
-                "fecha": "Sun, 29 Nov 2026 05:30:09 +0100",
-                "titulo_original": "La Chine, « partenaire magnifique » de Jean-Luc Mélenchon",
-                "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Con el fin de la acumulación de AAH-ASS, las personas con discapacidad perderán un tercio de su asignación en 2027: “Tengo miedo de acabar en la calle”",
-                "url": "https://www.lemonde.fr/societe/article/2026/11/29/avec-la-fin-du-cumul-aah-ass-des-personnes-en-situation-de-handicap-vont-perdre-un-tiers-de-leur-allocation-en-2027-j-ai-peur-d-atterrir-dans-la-rue_6816320_3224.html",
-                "resumen": "La acumulación del subsidio para adultos discapacitados y del subsidio específico de solidaridad finalizará después de diez años de derogación, lo que provocará que cerca de 8.000 beneficiarios, a menudo ancianos y lejos del empleo, pierdan 600 euros al mes.",
-                "fecha": "Sun, 29 Nov 2026 08:00:04 +0100",
-                "titulo_original": "Avec la fin du cumul AAH-ASS, des personnes en situation de handicap vont perdre un tiers de leur allocation en 2027 : « J’ai peur d’atterrir dans la rue »",
+                "titulo": "Se abren negociaciones comerciales sobre precios de alimentos en medio de crisis del poder adquisitivo y del mundo agrícola",
+                "url": "https://www.lemonde.fr/economie/article/2026/11/30/les-negociations-commerciales-sur-les-prix-alimentaires-s-ouvrent-en-pleines-crises-du-pouvoir-d-achat-et-du-monde-agricole_6816588_3234.html",
+                "resumen": "Las negociaciones anuales entre fabricantes y distribuidores de alimentos, que comienzan el martes y finalizarán a finales de febrero de 2027, prometen volver a ser tensas. Supondrán un aumento de precios a partir del 1 de marzo de 2027.",
+                "fecha": "Mon, 30 Nov 2026 05:30:02 +0100",
+                "titulo_original": "Les négociations commerciales sur les prix alimentaires s’ouvrent en pleines crises du pouvoir d’achat et du monde agricole",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -723,27 +728,11 @@
             "perfil": "Conservador / Tradicional",
             "noticias": [
               {
-                "titulo": "Convención juvenil de RN en París: los enfrentamientos dejan varios heridos y 12 detenidos",
-                "url": "https://www.lefigaro.fr/faits-divers/convention-des-jeunes-du-rn-a-paris-des-heurts-font-plusieurs-blesses-12-interpellations-20261129",
-                "resumen": "Unas sesenta personas encapuchadas causaron disturbios en los alrededores de la reunión de “Jeunes Bleu Marine”.",
-                "fecha": "Sun, 29 Nov 2026 12:18:37 +0100",
-                "titulo_original": "Convention des jeunes du RN à Paris : des heurts font plusieurs blessés, 12 interpellations",
-                "tags": [
-                  "#HechosVarios",
-                  "#Sociedad",
-                  "#Manifestaciones",
-                  "#Protestas"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "EN VIVO - Elecciones presidenciales de 2027: activistas antifascistas interrumpen la fiesta de lanzamiento del movimiento juvenil de Marine Le Pen",
-                "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-des-militants-antifascistes-perturbent-la-soiree-de-lancement-du-mouvement-de-jeunesse-de-marine-le-pen-20261129",
-                "resumen": "Activistas de la Agrupación Nacional fueron atacados por activistas de ultraizquierda el sábado por la noche en el bosque de Vincennes, en París, hacia las 19.30 horas. al margen de un evento organizado por su partido.",
-                "fecha": "Sun, 29 Nov 2026 12:07:04 +0100",
-                "titulo_original": "EN DIRECT - Présidentielle 2027 : des militants antifascistes perturbent la soirée de lancement du mouvement de jeunesse de Marine Le Pen",
+                "titulo": "EN VIVO - Elecciones presidenciales de 2027: Sébastien Chenu pide a Emmanuel Macron que hable tras la violencia en un banquete de Canon francés",
+                "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-les-candidats-du-centre-et-de-la-droite-autour-de-gerard-larcher-pour-sortir-de-l-impasse-20261130",
+                "resumen": "\"Hay momentos en nuestra historia en los que un presidente no habría aceptado esto y habría hablado\", indicó Sébastien Chenu, quien también destacó la responsabilidad de Jean-Luc Mélenchon.",
+                "fecha": "Mon, 30 Nov 2026 10:31:03 +0100",
+                "titulo_original": "EN DIRECT - Présidentielle 2027 : Sébastien Chenu appelle Emmanuel Macron à s’exprimer après des violences lors d’un banquet du Canon français",
                 "tags": [
                   "#Presidencial"
                 ],
@@ -752,30 +741,49 @@
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Presidencial 2027: Marine Le Pen pide a los jóvenes enfermeras registradas que “nunca” se hagan pasar por “víctimas”",
-                "url": "https://www.lefigaro.fr/politique/presidentielle-2027-marine-le-pen-demande-aux-jeunes-rn-de-ne-jamais-se-poser-en-victimes-20261129",
-                "resumen": "El RN Jeunes pasó a denominarse para la ocasión “Jeunes Bleu Marine”, un nuevo nombre que existirá mientras dure la campaña presidencial.",
-                "fecha": "Sun, 29 Nov 2026 09:42:24 +0100",
-                "titulo_original": "Présidentielle 2027 : Marine Le Pen demande aux jeunes RN de ne «jamais» se poser en «victimes»",
+                "titulo": "Presidencial 2027: Larcher reúne a contendientes de centro y derecha en busca de una candidatura única",
+                "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-larcher-reunit-les-pretendants-du-centre-et-de-la-droite-en-quete-d-une-candidature-unique-20261130",
+                "resumen": "Gabriel Attal, David Lisnard, Édouard Philippe y Bruno Retailleau debatirán el lunes 30 de noviembre por la noche, invitados por el presidente del Senado. La elección de un procedimiento para la salida abierta, el candidato Horizons privilégiant un programa común a la organización de",
+                "fecha": "Mon, 30 Nov 2026 09:56:27 +0100",
+                "titulo_original": "Présidentielle 2027 : Larcher réunit les prétendants du centre et de la droite en quête d’une candidature unique",
                 "tags": [
+                  "#Presidencial",
+                  "#EEUU",
+                  "#Elecciones",
                   "#Política"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Política",
-                "coincidencias_count": 4
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 5
               },
               {
-                "titulo": "Él revoluciona el bien engrasado juego político: David Lisnard, una esperanza para la derecha",
-                "url": "https://www.lefigaro.fr/elections/presidentielles/il-bouscule-le-jeu-politique-bien-huile-david-lisnard-un-espoir-pour-la-droite-20261129",
-                "resumen": "HISTORIA - En pocas semanas, el alcalde de Cannes se consolidó en la campaña presidencial, alterando el orden establecido de candidaturas dentro de la derecha y el centro. Ahora debe consolidar su lugar frente a sus rivales.",
-                "fecha": "Sun, 29 Nov 2026 07:00:00 +0100",
-                "titulo_original": "Il bouscule le jeu politique bien huilé : David Lisnard, un espoir pour la droite",
+                "titulo": "Presidencial 2027: Teddy Riner pretende llegar “hasta el final” de su candidatura presidencial",
+                "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-teddy-riner-entend-aller-au-bout-de-sa-candidature-a-la-presidentielle-20261130",
+                "resumen": "\"Nunca comencé una lucha para no terminarla\": el candidato presidencial y medallista olímpico Teddy Riner aseguró el domingo en France 2 que tenía intención de llegar \"hasta el final\" de su candidatura a pesar de un comienzo caótico.",
+                "fecha": "Mon, 30 Nov 2026 07:22:21 +0100",
+                "titulo_original": "Présidentielle 2027 : Teddy Riner entend aller «au bout» de sa candidature à la présidentielle",
                 "tags": [
                   "#Presidencial"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
+              },
+              {
+                "titulo": "Guillaume Tabard: “No ceder ante la intimidación de la izquierda radical”",
+                "url": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-ne-pas-ceder-a-l-intimidation-de-la-gauche-radicale-20261130",
+                "resumen": "CONTRAPUNTO - Dado que se prevé una segunda vuelta entre Jean-Luc Mélenchon y Marine Le Pen, los “moderados” temen un choque entre dos “radicalidades” antagónicas.",
+                "fecha": "Mon, 30 Nov 2026 08:00:00 +0100",
+                "titulo_original": "Guillaume Tabard : « Ne pas céder à l’intimidation de la gauche radicale »",
+                "tags": [
+                  "#Presidencial",
+                  "#Transporte",
+                  "#Ferrocarril",
+                  "#Accidente"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Accidente Ferroviario / Red de Transporte",
+                "coincidencias_count": 6
               }
             ],
             "estado": "OK",
@@ -786,58 +794,52 @@
             "perfil": "Internacional / Geopolítico",
             "noticias": [
               {
-                "titulo": "El Alavés asalta el Bernabéu y frena al Real Madrid",
-                "url": "https://www.france24.com/es/deportes/20261129-el-alav%C3%A9s-asalta-bernab%C3%A9u-frena-real-madrid",
-                "resumen": "Terminó la racha de diez victorias seguidas para el equipo que dirige José Mourinho. Esta vez no hubo remontada merengue en el Santiago Bernabéu y el cuadro de Chamartín pagó caro sus errores en defensa. Además, el inglés Jude Bellingham se marchó expulsado. El Atlético de Madrid",
-                "fecha": "Sun, 29 Nov 2026 02:18:35 GMT",
-                "titulo_original": "El Alavés asalta el Bernabéu y frena al Real Madrid",
-                "tags": [
-                  "#Deportes"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Nueva jornada de protestas en Albania contra el Gobierno, con ataques a edificios públicos",
-                "url": "https://www.france24.com/es/video/20261129-nueva-jornada-de-protestas-en-albania-contra-el-gobierno-con-ataques-a-edificios-p%C3%BAblicos",
-                "resumen": "En medio de otra jornada de protestas contra el Gobierno de Albania, se produjeron ataques contra edificios públicos y los disturbios marcaron las manifestaciones. Las movilizaciones fueron convocadas por grupos de estudiantes y partidos de la oposición.",
-                "fecha": "Sun, 29 Nov 2026 01:21:00 GMT",
-                "titulo_original": "Nueva jornada de protestas en Albania contra el Gobierno, con ataques a edificios públicos",
-                "tags": [
-                  "#Sociedad",
-                  "#Manifestaciones",
-                  "#Protestas"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "Tribunal del Mar rechaza suspender el proyecto petrolero Sea Lion y Milei insiste en Malvinas",
-                "url": "https://www.france24.com/es/video/20261129-tribunal-del-mar-rechaza-suspender-el-proyecto-petrolero-sea-lion-y-milei-insiste-en-malvinas",
-                "resumen": "En una audiencia extraordinaria celebrada en Hamburgo, el Tribunal Internacional del Derecho del Mar (TIDM) rechazó la solicitud de Argentina de suspender Sea Lion, un proyecto petrolero angloisraelí en aguas cercanas a las islas Malvinas, bajo control británico desde 1833. Los j",
-                "fecha": "Sun, 29 Nov 2026 01:20:14 GMT",
-                "titulo_original": "Tribunal del Mar rechaza suspender el proyecto petrolero Sea Lion y Milei insiste en Malvinas",
+                "titulo": "\"España ha pedido un cambio contundente\": Alberto Núñez Feijóo",
+                "url": "https://www.france24.com/es/video/20261130-espa%C3%B1a-ha-pedido-un-cambio-contundente-alberto-n%C3%BA%C3%B1ez-feij%C3%B3o",
+                "resumen": "🇪🇸🗣️ \"España ha pedido un cambio contundente\", aseguró el líder del Partido Popular (PP), Alberto Núñez Feijóo. La formación conservadora que encabeza ganó las elecciones en España y podrá formar Gobierno con la ultraderecha de Vox ➡️ https://f24.my/CJZ6",
+                "fecha": "Mon, 30 Nov 2026 03:21:27 GMT",
+                "titulo_original": "\"España ha pedido un cambio contundente\": Alberto Núñez Feijóo",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "¿Se mantiene Pedro Sánchez?: España vota en unas elecciones detonadas por la crisis de vivienda",
-                "url": "https://www.france24.com/es/europa/20261128-se-mantiene-pedro-s%C3%A1nchez-espa%C3%B1a-vota-en-unas-elecciones-detonadas-por-la-crisis-de-vivienda",
-                "resumen": "Más de 38,6 millones de españoles están convocados a las urnas para elegir a 350 diputados y 209 senadores. El presidente del Gobierno, Pedro Sánchez, busca la reelección frente a Alberto Núñez Feijóo (PP), Santiago Abascal (Vox) y Ada Colau (Frente Amplio), en unos comicios en l",
-                "fecha": "Sat, 28 Nov 2026 23:56:40 GMT",
-                "titulo_original": "¿Se mantiene Pedro Sánchez?: España vota en unas elecciones detonadas por la crisis de vivienda",
+                "titulo": "Santiago Abascal, líder de Vox, el gran ganador de las elecciones en España",
+                "url": "https://www.france24.com/es/video/20261130-santiago-abascal-l%C3%ADder-de-vox-el-gran-ganador-de-las-elecciones-en-espa%C3%B1a",
+                "resumen": "Santiago Abascal, presidente de Vox desde 2014, logró en las elecciones del 29 de noviembre 52 escaños, 19 más que en 2023, y más de 4,5 millones de votos, su máximo histórico. Su campaña giró en torno a la \"prioridad nacional\", la \"remigración\" y la desregulación económica. Con",
+                "fecha": "Mon, 30 Nov 2026 03:21:02 GMT",
+                "titulo_original": "Santiago Abascal, líder de Vox, el gran ganador de las elecciones en España",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Más de 1.000 migrantes rescatados frente a Creta en un fin de semana récord",
+                "url": "https://www.france24.com/es/video/20261130-m%C3%A1s-de-1-000-migrantes-rescatados-frente-a-creta-en-un-fin-de-semana-r%C3%A9cord",
+                "resumen": "Más de 1.000 personas fueron rescatadas el sábado de embarcaciones frente a las costas de Creta y unas 700 más llegaron a la isla durante el fin de semana, según informó la guardia costera griega. Este domingo 29 de noviembre, las autoridades rescataron a otras 190 personas a bor",
+                "fecha": "Mon, 30 Nov 2026 03:18:09 GMT",
+                "titulo_original": "Más de 1.000 migrantes rescatados frente a Creta en un fin de semana récord",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "¿Apoyo al PP o rechazo a Pedro Sánchez en las elecciones en España?",
+                "url": "https://www.france24.com/es/video/20261130-apoyo-al-pp-o-rechazo-a-pedro-s%C3%A1nchez-en-las-elecciones-en-espa%C3%B1a",
+                "resumen": "El Partido Popular (PP) ganó las elecciones generales de este domingo 29 de noviembre y, junto al ultraderechista Vox, alcanza la mayoría absoluta en el Congreso. El resultado pone fin a ocho años de gobiernos socialistas. Lo analizamos con Paulina Astroza, doctora en Ciencias Po",
+                "fecha": "Mon, 30 Nov 2026 03:16:59 GMT",
+                "titulo_original": "¿Apoyo al PP o rechazo a Pedro Sánchez en las elecciones en España?",
                 "tags": [
-                  "#Europa",
-                  "#Vivienda",
-                  "#Economía"
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Crisis de Vivienda e Inmobiliario",
-                "coincidencias_count": 3
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 5
               }
             ],
             "estado": "OK",
@@ -854,39 +856,42 @@
             "perfil": "Internacional / Público",
             "noticias": [
               {
-                "titulo": "Lucha por formar gobierno en Israel: Netanyahu hace una oferta",
-                "url": "https://www.dw.com/de/ringen-um-regierungsbildung-in-israel-netanjahu-macht-angebot/a-80089649?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "El exjefe militar Gadi Eisenkot sigue intentando formar un nuevo gobierno en Israel. Un partido árabe está dando ahora un paso hacia él. El primer ministro permanente, Benjamín Netanyahu, también está negociando.",
-                "fecha": "Sun, 29 Nov 2026 10:26:00 GMT",
-                "titulo_original": "Ringen um Regierungsbildung in Israel: Netanjahu macht Angebot",
+                "titulo": "Intuición en lugar de pruebas: por qué el populismo amenaza a la ciencia",
+                "url": "https://www.dw.com/de/bauchgefühl-statt-beweis-warum-populismus-die-wissenschaft-bedroht/a-80033377?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "Los ataques de la administración Trump a las universidades de EE.UU. complacen a muchos políticos del AfD en Alemania. Esto demuestra que la ciencia y el populismo no son mejores amigos. Y hay buenas razones para ello.",
+                "fecha": "Mon, 30 Nov 2026 08:31:00 GMT",
+                "titulo_original": "Bauchgefühl statt Beweis: Warum Populismus die Wissenschaft bedroht",
                 "tags": [
-                  "#OrienteMedio",
-                  "#Geopolítica",
-                  "#Seguridad"
+                  "#Ciencia",
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
                 "coincidencias_count": 5
               },
               {
-                "titulo": "BSW: ¿Tiene todavía futuro el partido de Sahra Wagenknecht? BSW: ¿Tiene todavía futuro el partido de Sahra Wagenknecht?",
-                "url": "https://www.dw.com/de/bsw-hat-sahra-wagenknechts-partei-noch-eine-zukunft-bsw-hat-sahra-wagenknechts-partei-noch-eine-zukunft/a-80084272?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "¿Ayuda el BSW al AfD, en parte de extrema derecha, a ganar poder en Sajonia-Anhalt? Esta cuestión domina la turbulenta conferencia federal del partido. Del reportero de DW de Dresde, Marcel Fürstenau.",
-                "fecha": "Sat, 28 Nov 2026 17:45:00 GMT",
-                "titulo_original": "BSW: Hat Sahra Wagenknechts Partei noch eine Zukunft? BSW: Hat Sahra Wagenknechts Partei noch eine Zukunft?",
+                "titulo": "La derecha gana la mayoría absoluta en las elecciones parlamentarias en España - Pacto de noticias: Lo más importante en resumen",
+                "url": "https://www.dw.com/de/rechtes-lager-gewinnt-bei-parlamentswahl-in-spanien-absolute-mehrheit-news-kompakt-das-wichtigste-kurz-gefasst/a-80094083?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "En España hay un cambio de poder tras las elecciones parlamentarias, en Albania vuelve a haber violencia durante las protestas y en Israel la formación de gobierno aún está abierta. El resumen informativo de DW.",
+                "fecha": "Mon, 30 Nov 2026 07:59:00 GMT",
+                "titulo_original": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien absolute Mehrheit - News kompakt: Das Wichtigste kurz gefasst",
                 "tags": [
-                  "#Alemania"
+                  "#Sociedad",
+                  "#Manifestaciones",
+                  "#Protestas"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Alemania",
+                "cluster_tema": "Manifestaciones y Protestas Sociales",
                 "coincidencias_count": 2
               },
               {
-                "titulo": "Las elecciones generales en España y su impacto en Europa",
-                "url": "https://www.dw.com/de/spaniens-parlamentswahlen-und-die-auswirkungen-auf-europa/a-80075322?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "Este domingo se celebran elecciones en España. Una derrota del presidente Pedro Sánchez podría mover al país hacia la derecha. Esto también tendría un impacto en la política de la UE.",
-                "fecha": "Sat, 28 Nov 2026 16:27:00 GMT",
-                "titulo_original": "Spaniens Parlamentswahlen und die Auswirkungen auf Europa",
+                "titulo": "Las cárceles superpobladas de Europa: cuando los presos son liberados antes",
+                "url": "https://www.dw.com/de/europas-überfüllte-gefängnisse-wenn-häftlinge-früher-freikommen/a-80077346?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "Las instalaciones penitenciarias en ruinas y la falta de capacidad están obligando a cada vez más países europeos a tomar medidas. Gran Bretaña, Bélgica y otros países apuestan por los despidos anticipados, una estrategia que entraña riesgos.",
+                "fecha": "Sun, 29 Nov 2026 16:13:00 GMT",
+                "titulo_original": "Europas überfüllte Gefängnisse: Wenn Häftlinge früher freikommen",
                 "tags": [
                   "#Roncha"
                 ],
@@ -895,19 +900,15 @@
                 "coincidencias_count": 0
               },
               {
-                "titulo": "El tribunal no detiene por el momento el proyecto petrolero británico frente a las Islas Malvinas",
-                "url": "https://www.dw.com/de/gericht-stoppt-britisches-öl-projekt-vor-falklandinseln-vorerst-nicht/a-80085241?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "Argentina reclama la propiedad de las Islas Malvinas y quiere impedir el desarrollo de reservas de petróleo y gas apoyadas por Londres. Sin embargo, el Tribunal Internacional del Derecho del Mar ha rechazado ahora una solicitud urgente del país.",
-                "fecha": "Sat, 28 Nov 2026 14:49:00 GMT",
-                "titulo_original": "Gericht stoppt britisches Öl-Projekt vor Falklandinseln vorerst nicht",
-                "tags": [
-                  "#Minería",
-                  "#Energía",
-                  "#Recursos"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Soberanía de Recursos, Minería y Energía",
-                "coincidencias_count": 3
+                "titulo": "Los suizos votan a favor de más exportaciones de armas y prohibición de petardos",
+                "url": "https://www.dw.com/de/schweizer-stimmen-für-mehr-waffenexporte-und-böllerverbot/a-80090147?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "En un referéndum celebrado en Suiza, una estrecha mayoría votó a favor de facilitar las exportaciones de armas. En otro referéndum se votó a favor de prohibir los fuegos artificiales privados.",
+                "fecha": "Sun, 29 Nov 2026 14:13:00 GMT",
+                "titulo_original": "Schweizer stimmen für mehr Waffenexporte und Böllerverbot",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -918,24 +919,40 @@
             "perfil": "Investigación / Centro",
             "noticias": [
               {
-                "titulo": "Prueba del día en SPIEGEL: 7 preguntas de conocimientos generales por día",
-                "url": "https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss",
-                "resumen": "Cada día hay siete preguntas sobre los temas más importantes del acontecer político y social. ¡Pon a prueba tus conocimientos aquí!",
-                "fecha": "Sun, 29 Nov 2026 11:57:00 +0100",
-                "titulo_original": "Quiz des Tages beim SPIEGEL: 7 Fragen zum Allgemeinwissen pro Tag",
+                "titulo": "Niños, envidia y cigarrillos: soy adicto",
+                "url": "https://www.spiegel.de/psychologie/kinder-neid-und-zigaretten-ich-bin-dann-mal-abhaengig-a-a38565a3-067c-4633-9c58-429fc9d7db6b#ref=rss",
+                "resumen": "Nuestro autor evitó el empleo permanente, dejó de fumar y no sabía muy bien cómo afrontar la falta de libertad. Hasta que llegaron los niños.",
+                "fecha": "Mon, 30 Nov 2026 10:19:00 +0100",
+                "titulo_original": "Kinder, Neid und Zigaretten: Ich bin dann mal abhängig",
                 "tags": [
-                  "#Juegos"
+                  "#Psicología"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Alsfeld – Hesse: Un gran incendio destruye la nave del fabricante de encendedores de parrilla",
-                "url": "https://www.spiegel.de/panorama/justiz/alsfeld-hessen-grossbrand-zerstoert-halle-von-grillanzuender-hersteller-a-82a42bba-863b-4ec3-b282-cea8866d4a1f#ref=rss",
-                "resumen": "En cada planta de la nave empresarial de un fabricante de encendedores para barbacoas en Alsfeld se almacenaba combustible. Se quemó por completo el sábado por la noche y los daños ascendieron a millones. No es el primer incendio en el lugar.",
-                "fecha": "Sun, 29 Nov 2026 11:40:00 +0100",
-                "titulo_original": "Alsfeld – Hessen: Großbrand zerstört Halle von Grillanzünder-Hersteller",
+                "titulo": "Deutsche Bahn: ICE pronto volverá a circular directamente de Berlín a París",
+                "url": "https://www.spiegel.de/mobilitaet/deutsche-bahn-ice-faehrt-bald-wieder-direkt-von-berlin-nach-paris-a-aea0b453-0dc7-4d22-9954-f8806c915c67#ref=rss",
+                "resumen": "A pesar de la duración del viaje de unas ocho horas, la ruta se considera popular: con el cambio de horario, los trenes ICE volverán a circular directamente entre Berlín y París. Esto no ha sido posible desde el verano por problemas técnicos.",
+                "fecha": "Mon, 30 Nov 2026 09:57:00 +0100",
+                "titulo_original": "Deutsche Bahn: ICE fährt bald wieder direkt von Berlin nach Paris",
+                "tags": [
+                  "#Movilidad",
+                  "#Transporte",
+                  "#Ferrocarril",
+                  "#Accidente"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Accidente Ferroviario / Red de Transporte",
+                "coincidencias_count": 6
+              },
+              {
+                "titulo": "Rihanna denuncia ataque con arma de fuego “traumático” en su propiedad",
+                "url": "https://www.spiegel.de/panorama/leute/rihanna-berichtet-von-traumatischem-schusswaffenangriff-auf-ihrem-anwesen-a-9fefff66-2605-4647-81a8-c662156cc9c8#ref=rss",
+                "resumen": "\"Tenemos suerte de estar todavía aquí\": Rihanna compartió lo mal que se sintió cuando le dispararon en su propiedad. Estaba particularmente preocupada por sus hijos.",
+                "fecha": "Mon, 30 Nov 2026 09:54:00 +0100",
+                "titulo_original": "Rihanna berichtet von »traumatischem« Schusswaffenangriff auf ihrem Anwesen",
                 "tags": [
                   "#Panorama"
                 ],
@@ -944,24 +961,11 @@
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Justicia: 223 presos en Renania del Norte-Westfalia se benefician de la amnistía navideña",
-                "url": "https://www.spiegel.de/panorama/justiz-223-gefangene-in-nrw-profitieren-von-weihnachtsamnestie-a-b66d4153-b947-4bd7-acb5-1382acb1de7c#ref=rss",
-                "resumen": "Muchos presos que están a punto de ser liberados y que se han portado bien tras las rejas están experimentando una indulgencia previa a la Navidad: se les libera anticipadamente para que puedan pasar las vacaciones con sus familias.",
-                "fecha": "Sun, 29 Nov 2026 11:38:00 +0100",
-                "titulo_original": "Justiz: 223 Gefangene in NRW profitieren von Weihnachtsamnestie",
-                "tags": [
-                  "#Panorama"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "AfD: Tino Chrupalla espera que la CDU vote por Ulrich Siegmund y presume de contactos en el ámbito empresarial",
-                "url": "https://www.spiegel.de/politik/afd-tino-chrupalla-rechnet-mit-cdu-stimmen-fuer-ulrich-siegmund-und-gibt-mit-kontakten-in-die-wirtschaft-an-a-fe54131a-6a4d-4837-b245-f76ad3db827a#ref=rss",
-                "resumen": "El líder de AfD, Chrupalla, espera que Ulrich Siegmund se convierta en primer ministro de Sajonia-Anhalt. En la entrevista para el \"Handelsblatt\" habla también de un \"paso hacia la normalización\" entre las empresas alemanas y su partido.",
-                "fecha": "Sun, 29 Nov 2026 11:15:00 +0100",
-                "titulo_original": "AfD: Tino Chrupalla rechnet mit CDU-Stimmen für Ulrich Siegmund – und gibt mit Kontakten in die Wirtschaft an",
+                "titulo": "SPD: Manuela Schwesig o Boris Pistorius. Uno de ellos tiene que salvar al grupo sin cabeza. - Opinión",
+                "url": "https://www.spiegel.de/politik/spd-manuela-schwesig-oder-boris-pistorius-einer-von-beiden-muss-die-kopflose-partei-retten-meinung-a-ce58b1ca-17a2-438d-a073-815e32b24b6b#ref=rss",
+                "resumen": "Los socialdemócratas necesitan urgentemente un nuevo liderazgo. Pero las mejores personas se alejan. Serían la única posibilidad de remontada del partido.",
+                "fecha": "Mon, 30 Nov 2026 09:39:00 +0100",
+                "titulo_original": "SPD: Manuela Schwesig oder Boris Pistorius. Einer von beiden muss die kopflose Partei retten. – Meinung",
                 "tags": [
                   "#Político"
                 ],
@@ -978,52 +982,48 @@
             "perfil": "Público / ARD",
             "noticias": [
               {
-                "titulo": "Informe de los medios: ¿Irán utilizó Starlink en ataques a las tropas estadounidenses?",
-                "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
-                "resumen": "El servicio satelital Starlink del jefe de SpaceEx, Musk, también es utilizado por las partes en conflicto. Ahora el Washington Post informa que se dice que Irán, precisamente entre todos los lugares, utilizó la red para atacar a las tropas estadounidenses.",
-                "fecha": "Sun, 29 Nov 2026 11:36:45 +0100",
-                "titulo_original": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+                "titulo": "Alberto Núñez Feijóo: El anti-Sánchez",
+                "url": "https://www.tagesschau.de/ausland/europa/spanien-portraet-feijoo-100.html",
+                "resumen": "Por segunda vez, Alberto Núñez Feijóo y el PP se han convertido en la fuerza más fuerte de España, y esta vez hay votos suficientes para formar gobierno. El gallego quiere hacer muchas cosas diferentes al actual Sánchez. Por J. Macher.",
+                "fecha": "Mon, 30 Nov 2026 10:16:27 +0100",
+                "titulo_original": "Alberto Núñez Feijóo: Der Anti-Sánchez",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Errores en los costes de calefacción: cuando los inquilinos tienen que pagar demasiado",
-                "url": "https://www.tagesschau.de/inland/gesellschaft/heizkosten-abrechnung-mieter-100.html",
-                "resumen": "¿Valió la pena bajar la calefacción el invierno pasado? Muchos inquilinos experimentan esto con su factura de calefacción. Si aún se debe realizar un pago adicional, los inquilinos deben verificar la facturación. Por J. Sagmeister y M. Wenzel.",
-                "fecha": "Sun, 29 Nov 2026 11:17:27 +0100",
-                "titulo_original": "Fehler bei Heizkosten - Wenn Mieter zu viel zahlen müssen",
+                "titulo": "Cargos contra presunto autor intelectual de la red “Pedo Hunter”",
+                "url": "https://www.tagesschau.de/investigativ/swr/pedo-hunter-germany-anklage-100.html",
+                "resumen": "Se dice que miembros de una red nacional de “cazadores de pedófilo” atrajeron a presuntos delincuentes pedófilos a una trampa y los atacaron. El fiscal de Flensburgo ha acusado a un presunto administrador de chat.",
+                "fecha": "Mon, 30 Nov 2026 10:00:03 +0100",
+                "titulo_original": "Anklage gegen mutmaßlichen Drahtzieher von \"Pedo-Hunter\"-Netzwerk",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Más de mil refugiados capturados frente a Creta",
-                "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html",
-                "resumen": "Frente a la isla de Creta, la guardia costera griega y la agencia de protección fronteriza Frontex recogieron y rescataron a unos 1.200 inmigrantes en dos días. El gobierno de Atenas culpa a Libia. Por Moritz Pompl",
-                "fecha": "Sun, 29 Nov 2026 11:00:15 +0100",
-                "titulo_original": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
+                "titulo": "El ejército de Myanmar lleva a cabo ataques aéreos contra objetivos civiles: muchas muertes",
+                "url": "https://www.tagesschau.de/ausland/asien/myanmar-luftangriffe-tote-100.html",
+                "resumen": "El ejército de Myanmar ataca repetidamente objetivos civiles en el conflicto con los rebeldes. En los últimos días se ha celebrado una boda y un servicio religioso. Se habla de 70 muertes, incluidos niños.",
+                "fecha": "Mon, 30 Nov 2026 09:23:44 +0100",
+                "titulo_original": "Myanmars Militär fliegt Luftangriffe auf zivile Ziele - viele Tote",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Decenas de miles de personas protestan en Georgia contra el acercamiento con Rusia",
-                "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
-                "resumen": "En Georgia, decenas de miles de personas salieron a las calles contra el gobierno. La gente teme que el país se esté acercando nuevamente a Rusia después de las controvertidas elecciones de hace dos años. Por Stephan Laack.",
-                "fecha": "Sun, 29 Nov 2026 10:14:56 +0100",
-                "titulo_original": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
-                "tags": [
-                  "#Geopolítica",
-                  "#GuerraUcrania",
-                  "#Defensa"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 5
+                "titulo": "Canciller Merz en Roma: A la audiencia papal le sigue un encuentro con Meloni",
+                "url": "https://www.tagesschau.de/ausland/europa/merz-papstaudienz-leo-100.html",
+                "resumen": "Después de Helmut Kohl hace casi 30 años, Friedrich Merz, un canciller católico, será recibido ahora en una audiencia privada en el Vaticano. Merz se reúne más tarde con el primer ministro italiano Meloni.",
+                "fecha": "Mon, 30 Nov 2026 08:51:29 +0100",
+                "titulo_original": "Kanzler Merz in Rom: Nach Papstaudienz folgt Treffen mit Meloni",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -1040,51 +1040,44 @@
             "perfil": "Público / Global",
             "noticias": [
               {
-                "titulo": "Rivales del liderazgo israelí mantienen conversaciones para romper el estancamiento electoral",
-                "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-                "resumen": "El primer ministro interino Benjamín Netanyahu y Gadi Eisenkot se reunieron después de que el primero propusiera un gobierno de unidad.",
-                "fecha": "Sun, 29 Nov 2026 09:15:55 GMT",
-                "titulo_original": "Israeli leadership rivals hold talks to break election deadlock",
-                "tags": [
-                  "#OrienteMedio",
-                  "#Geopolítica",
-                  "#Seguridad"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
-              },
-              {
-                "titulo": "'Simplemente siguieron matando': el juicio por asesinato del ex presidente reabrirá recuerdos de la violenta guerra contra las drogas",
-                "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-                "resumen": "Ofrece a miles de víctimas de la campaña antidrogas de Rodrigo Duterte la responsabilidad que se les negó desde que comenzaron los asesinatos.",
-                "fecha": "Sat, 28 Nov 2026 23:14:55 GMT",
-                "titulo_original": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+                "titulo": "La extrema derecha española busca un papel en el poder por primera vez en 51 años",
+                "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+                "resumen": "El Partido Popular español y el partido de extrema derecha Vox están en camino de obtener la mayoría de escaños si acuerdan formar una coalición.",
+                "fecha": "Mon, 30 Nov 2026 06:03:19 GMT",
+                "titulo_original": "Spain's far right eyeing role in power for first time in 51 years",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Los españoles votan en las elecciones generales con el presidente Sánchez en una reñida carrera",
-                "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-                "resumen": "El primer ministro convocó elecciones anticipadas después de que los parlamentarios rechazaran los cambios previstos en las leyes de vivienda del país.",
-                "fecha": "Sun, 29 Nov 2026 08:04:28 GMT",
-                "titulo_original": "Spaniards vote in general election with PM Sanchez in tight race",
-                "tags": [
-                  "#Vivienda",
-                  "#Economía"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Crisis de Vivienda e Inmobiliario",
-                "coincidencias_count": 3
+                "titulo": "Kim Jong Un visitará China, según medios estatales",
+                "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+                "resumen": "Este viaje marcaría la segunda reunión de Kim con Xi este año, tras la visita de Xi a Pyongyang en junio.",
+                "fecha": "Mon, 30 Nov 2026 06:37:43 GMT",
+                "titulo_original": "Kim Jong Un to visit China, says state media",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
-                "titulo": "La oposición de Taiwán se defiende de los críticos de Beijing para ocupar la alcaldía de Taipei",
-                "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-                "resumen": "Pero el gobernante PPD, un partido que Beijing considera separatista, ganó en otras áreas consideradas bastiones de la oposición.",
-                "fecha": "Sun, 29 Nov 2026 02:17:31 GMT",
-                "titulo_original": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+                "titulo": "Chile arresta a 14 deportistas franceses por presunta profanación de sitio arqueológico",
+                "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+                "resumen": "Se cree que el Gigante de Atacama, que se encuentra en una zona protegida del desierto de Atacama, tiene entre 600 y 1.000 años.",
+                "fecha": "Mon, 30 Nov 2026 06:29:34 GMT",
+                "titulo_original": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Musetti lleva a Italia a su cuarta Copa Davis consecutiva",
+                "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+                "resumen": "Italia extiende su extraordinario dominio reciente en la Copa Davis al vencer a la España de Carlos Alcaraz en un decisivo partido de dobles para ganar un cuarto título consecutivo.",
+                "fecha": "Sun, 29 Nov 2026 23:53:23 GMT",
+                "titulo_original": "Musetti leads Italy to fourth straight Davis Cup",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1099,6 +1092,22 @@
             "perfil": "Progresista / Investigación",
             "noticias": [
               {
+                "titulo": "Según informes, civiles muertos en una ola de ataques encubiertos de Emiratos Árabes Unidos y Estados Unidos en Somalia",
+                "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+                "resumen": "La investigación de The Guardian revela ataques no declarados de los Emiratos Árabes Unidos contra el Estado Islámico desde una base aérea compartida con los EE. UU., que parecen haber causado la muerte de personas inocentes. Los EE. UU. y los Emiratos Árabes Unidos (EAU) parecen estar coordinando una campaña intensiva de “fantasmas” con drones.",
+                "fecha": "Mon, 30 Nov 2026 05:00:30 GMT",
+                "titulo_original": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+                "tags": [
+                  "#Drones(militares)",
+                  "#EmiratosÁrabesUnidos",
+                  "#EjércitoEstadounidense",
+                  "#Somalia"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 4
+              },
+              {
                 "titulo": "Loco por la mara: el movimiento de danza DIY que ayuda a los jóvenes nigerianos a escapar de la rutina diaria",
                 "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
                 "resumen": "Lo que comenzó como la respuesta de un artista al ser eliminado de un vídeo musical se ha disparado y se ha convertido en una fuerza impulsora del panorama cultural de Nigeria. Cuando era estudiante en la ciudad de Ilorin, en el centro de Nigeria, a Lawal Habeeb Kola le encantaba quedarse en la habitación de su albergue para producir ritmos en lugar de reproducirlos.",
@@ -1111,7 +1120,7 @@
                   "#África"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "África",
+                "cluster_tema": "Nigeria",
                 "coincidencias_count": 2
               },
               {
@@ -1128,7 +1137,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 5
+                "coincidencias_count": 4
               },
               {
                 "titulo": "Al menos 31 muertos cuando un accidente de camión cisterna provoca un gran incendio en una carretera de El Cairo",
@@ -1144,23 +1153,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Accidente Ferroviario / Red de Transporte",
-                "coincidencias_count": 4
-              },
-              {
-                "titulo": "Turista suizo muerto y británicos y estadounidenses heridos por elefantes en Camerún",
-                "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
-                "resumen": "Alain Throo, ejecutivo de seguros con sede en Londres, supuestamente fue corneado y luego murió durante una caminata cerca del parque nacional del Monte Camerún. Un turista suizo murió y turistas británicos y estadounidenses resultaron heridos cuando un grupo de excursionistas se encontró con una manada de elefantes en Camerún. El",
-                "fecha": "Wed, 25 Nov 2026 14:03:18 GMT",
-                "titulo_original": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
-                "tags": [
-                  "#Fauna",
-                  "#Camerún",
-                  "#África",
-                  "#Animales"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "África",
-                "coincidencias_count": 2
+                "coincidencias_count": 6
               }
             ],
             "estado": "OK",
@@ -1171,11 +1164,11 @@
             "perfil": "Televisión / Actualidad en Directo",
             "noticias": [
               {
-                "titulo": "Benjamín Netanyahu se ofrece a dimitir",
+                "titulo": "Netanyahu mantiene conversaciones con su rival tras oferta de alternarse como primer ministro de Israel",
                 "url": "https://news.sky.com/story/netanyahu-offers-to-step-down-and-let-eisenkot-rule-first-13617758",
-                "resumen": "El primer ministro israelí, Benjamín Netanyahu, ha ofrecido renunciar temporalmente al poder en un gobierno de unidad liderado primero por Gadi Eisenkot.",
+                "resumen": "El primer ministro israelí, Benjamin Netanyahu, mantuvo conversaciones con su rival Gadi Eisenkot después de ofrecer renunciar temporalmente al poder en un gobierno de unidad.",
                 "fecha": "Sat, 28 Nov 2026 18:11:00 +0000",
-                "titulo_original": "Benjamin Netanyahu offers to step down",
+                "titulo_original": "Netanyahu holds talks with rival after offer to alternate as Israel's PM",
                 "tags": [
                   "#OrienteMedio",
                   "#Geopolítica",
@@ -1183,7 +1176,18 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
+                "coincidencias_count": 3
+              },
+              {
+                "titulo": "SpaceX rechaza informe de que Irán utilizó Starlink contra fuerzas estadounidenses",
+                "url": "https://news.sky.com/story/spacex-rejects-report-starlink-was-used-by-iran-against-us-forces-13618113",
+                "resumen": "SpaceX ha rechazado enérgicamente un informe del Washington Post que afirma que Irán utilizó los servicios de Internet por satélite Starlink de la compañía en ataques contra las fuerzas estadounidenses, describiendo el artículo como \"evidentemente falso\" y \"extremadamente inexacto\".",
+                "fecha": "Sun, 29 Nov 2026 18:09:00 +0000",
+                "titulo_original": "SpaceX rejects report Starlink was used by Iran against US forces",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
                 "titulo": "Bebé recién nacido que perdió a su madre a causa del ébola sobrevive a la enfermedad",
@@ -1195,9 +1199,9 @@
                   "#Clima",
                   "#Emergencias"
                 ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "tema_repetido": true,
+                "cluster_tema": "Emergencia Climática y Fenómenos Extremos",
+                "coincidencias_count": 2
               },
               {
                 "titulo": "Médicos Sin Fronteras está \"indignada\" por la muerte de su personal en Gaza",
@@ -1212,22 +1216,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
-              },
-              {
-                "titulo": "Italia lanza una advertencia a Zelenskyy tras el ataque ucraniano a barcos rusos en Libia",
-                "url": "https://news.sky.com/story/keep-russia-ukraine-war-out-of-the-mediterranean-italys-giorgia-meloni-tells-volodymyr-zelenskyy-13617434",
-                "resumen": "El primer ministro italiano advirtió a Ucrania que no permita que su conflicto con Rusia se extienda al Mediterráneo después de que Kiev atacara dos barcos rusos en Libia.",
-                "fecha": "Sat, 28 Nov 2026 10:01:00 +0000",
-                "titulo_original": "Italy issues warning to Zelenskyy after Ukrainian attack on Russian ships in Libya",
-                "tags": [
-                  "#Geopolítica",
-                  "#GuerraUcrania",
-                  "#Defensa"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 5
+                "coincidencias_count": 3
               }
             ],
             "estado": "OK",
@@ -1244,48 +1233,48 @@
             "perfil": "Comunitario / Multilingüe",
             "noticias": [
               {
-                "titulo": "Últimas noticias | 29 noviembre 2026 - Mediodía",
-                "url": "https://es.euronews.com/video/2026/11/29/ultimas-noticias-29-noviembre-2026-mediodia",
-                "resumen": "Ponte al día con las noticias más importantes de Europa y el mundo este 29 noviembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, viajes.",
-                "fecha": "Sun, 29 Nov 2026 12:00:28 +0100",
-                "titulo_original": "Últimas noticias | 29 noviembre 2026 - Mediodía",
+                "titulo": "Detienen en Chile a 14 franceses por intrusión en el sitio arqueológico del Gigante de Tarapacá",
+                "url": "https://es.euronews.com/2026/11/30/detienen-chile-14-franceses-intrusion-sitio-arqueologico-gigante-tarapaca-atacama",
+                "resumen": "Los deportistas fueron arrestados el sábado tras acceder sin permiso al sitio arqueológico del Gigante de Tarapacá, en el desierto de Atacama, un incidente que ha desatado una fuerte polémica en Chile y que ya siguen las autoridades diplomáticas francesas.",
+                "fecha": "Mon, 30 Nov 2026 10:30:08 +0100",
+                "titulo_original": "Detienen en Chile a 14 franceses por intrusión en el sitio arqueológico del Gigante de Tarapacá",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Cristales rotos en el aeropuerto de Los Ángeles tras un terremoto de magnitud 5",
-                "url": "https://es.euronews.com/video/2026/11/29/terremoto-de-magnitud-50-dana-terminal-del-aeropuerto-de-los-angeles-pero-los-vuelos-sigue",
-                "resumen": "Un terremoto de magnitud 5,0 frente a la costa de California deja ventanas destrozadas y cristales esparcidos en la Terminal 7 del Aeropuerto Internacional de Los Ángeles.",
-                "fecha": "Sun, 29 Nov 2026 11:55:40 +0100",
-                "titulo_original": "Cristales rotos en el aeropuerto de Los Ángeles tras un terremoto de magnitud 5",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Una masa de aire ártico congela el sur de Polonia dejando temperaturas de -17ºC",
-                "url": "https://es.euronews.com/2026/11/29/una-masa-de-aire-artico-congela-el-sur-de-polonia-dejando-temperaturas-de-17c",
-                "resumen": "Polonia sigue bajo la influencia de una masa de aire ártico. El domingo 29 de noviembre traerá temperaturas bajas en casi todo el país, y en la noche del domingo al lunes los termómetros en las cuencas carpáticas podrán marcar hasta -17 ºC.",
-                "fecha": "Sun, 29 Nov 2026 11:52:21 +0100",
-                "titulo_original": "Una masa de aire ártico congela el sur de Polonia dejando temperaturas de -17ºC",
+                "titulo": "Cadena perpetua en Irak para otros 7 franceses miembros del Estado Islámico",
+                "url": "https://es.euronews.com/2026/11/30/cadena-perpetua-irak-para-otros-7-franceses-miembros-estado-islamico",
+                "resumen": "El grupo yihadista arrasó amplias zonas de Siria e Irak en 2014, perpetrando masacres y sometiendo a mujeres y niñas a esclavitud sexual, un periodo en el que miles de combatientes extranjeros viajaron desde Europa para unirse a sus filas.",
+                "fecha": "Mon, 30 Nov 2026 10:11:10 +0100",
+                "titulo_original": "Cadena perpetua en Irak para otros 7 franceses miembros del Estado Islámico",
                 "tags": [
-                  "#Justicia",
-                  "#Instituciones",
-                  "#Polonia"
+                  "#OrienteMedio",
+                  "#Geopolítica",
+                  "#Seguridad"
                 ],
+                "tema_repetido": true,
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
+                "coincidencias_count": 3
+              },
+              {
+                "titulo": "Viajes de lujo: los 5 destinos con mayor aumento de reservas para 2027",
+                "url": "https://es.euronews.com/2026/11/30/viajes-de-lujo-los-5-destinos-con-mayor-aumento-de-reservas-para-2027",
+                "resumen": "Nuevos datos de reservas muestran un fuerte aumento de la demanda de destinos como Ruanda, Zimbabue y Argentina, mientras turistas adinerados buscan su próxima gran aventura más allá de los clásicos lugares de lujo.",
+                "fecha": "Mon, 30 Nov 2026 09:57:47 +0100",
+                "titulo_original": "Viajes de lujo: los 5 destinos con mayor aumento de reservas para 2027",
+                "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Sánchez y Feijóo votan en Madrid en las elecciones del 29N entre llamadas a acudir en masa",
-                "url": "https://es.euronews.com/2026/11/29/sanchez-feijoo-votan-madrid-elecciones-del-29n-entre-llamadas-acudir-en-masa",
-                "resumen": "Pedro Sánchez y Alberto Núñez-Feijóo ya han votado en las elecciones del 29N. Ambos candidatos animan a participar masivamente y destacan la importancia de aceptar el resultado electoral. Sánchez augura una participación histórica y Feijóo pide votar \"sin miedo\" y \"con memoria\":",
-                "fecha": "Sun, 29 Nov 2026 11:20:28 +0100",
-                "titulo_original": "Sánchez y Feijóo votan en Madrid en las elecciones del 29N entre llamadas a acudir en masa",
+                "titulo": "Al menos 24 muertos al caer un autobús con estudiantes y profesores por un barranco en Myanmar",
+                "url": "https://es.euronews.com/2026/11/30/al-menos-24-muertos-al-caer-un-autobus-con-estudiantes-y-profesores-por-un-barranco-en-mya",
+                "resumen": "Un autobús que regresaba a Mandalay con estudiantes de secundaria y profesores se salió de la carretera de montaña Pyin Oo Lwin-Mandalay y cayó a un barranco. Los equipos de rescate cifran el balance en al menos 24 fallecidos y 14 heridos, siete de ellos en estado crítico.",
+                "fecha": "Mon, 30 Nov 2026 09:53:15 +0100",
+                "titulo_original": "Al menos 24 muertos al caer un autobús con estudiantes y profesores por un barranco en Myanmar",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1300,68 +1289,65 @@
             "perfil": "Regulatorio / Políticas UE",
             "noticias": [
               {
-                "titulo": "Domingo de seguridad: el problema de defensa de miles de millones de dólares de Europa - con Moritz Schularick",
-                "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-europas-milliardenproblem-bei-der-verteidigung-mit-moritz-schularick/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-                "resumen": "Desarrollado por YouTube.",
-                "fecha": "Sun, 29 Nov 2026 04:01:00 +0000",
-                "titulo_original": "Security Sunday: Europas Milliardenproblem bei der Verteidigung – mit Moritz Schularick",
+                "titulo": "Revelado: Burnham se dirige a su mayor batalla de 2027",
+                "url": "https://www.politico.eu/podcast/politics-at-sam-and-annes/revealed-burnham-heading-for-his-biggest-battle-of-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+                "resumen": "Presentado por TikTok",
+                "fecha": "Mon, 30 Nov 2026 08:25:22 +0000",
+                "titulo_original": "Revealed: Burnham heading for his biggest battle of 2027",
                 "tags": [
-                  "#Defensa",
-                  "#PresupuestosDefensa",
-                  "#Podcast",
-                  "#DefensaEuropea"
+                  "#PolíticaBritánica",
+                  "#PolíticaCasaSam"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Defensa",
-                "coincidencias_count": 4
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
-                "titulo": "El Día de la Independencia de Albania sacudido por violentas protestas por la corrupción",
-                "url": "https://www.politico.eu/article/albania-independence-day-rocked-by-violent-protests-over-corruption/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-                "resumen": "Varios manifestantes y periodistas han resultado heridos, así como agentes de policía.",
-                "fecha": "Sat, 28 Nov 2026 17:23:47 +0000",
-                "titulo_original": "Albania’s Independence Day rocked by violent protests over corruption",
+                "titulo": "España se desplaza hacia la derecha: ¿qué significa eso para Europa?",
+                "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/spain-shifts-to-the-right-what-does-that-mean-for-europe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+                "resumen": "Presentado por TikTok.",
+                "fecha": "Mon, 30 Nov 2026 05:05:00 +0000",
+                "titulo_original": "Spain shifts to the right — what does that mean for Europe?",
                 "tags": [
-                  "#Corrupción",
-                  "#Democracia",
-                  "#Desarrollo",
-                  "#Drones"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "El candidato a primer ministro español, Feijóo, visita Ceuta durante el día del apagón electoral",
-                "url": "https://www.politico.eu/article/spanish-pm-candidate-alberto-nunez-feijoo-visits-ceuta-during-election-blackout-day/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-                "resumen": "El favorito de centroderecha dijo que estaba \"cumpliendo un compromiso personal\" con el enclave y su alcalde en un día en el que está prohibido hacer campaña.",
-                "fecha": "Sat, 28 Nov 2026 15:49:49 +0000",
-                "titulo_original": "Spanish PM candidate Feijóo visits Ceuta during election blackout day",
-                "tags": [
+                  "#PodcastLibroEstrategias",
                   "#Elecciones",
                   "#EleccionesEuropa",
-                  "#ExtremaDerecha",
-                  "#MediosComunicación"
+                  "#PolíticaEuropea"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Elecciones",
-                "coincidencias_count": 3
+                "coincidencias_count": 6
               },
               {
-                "titulo": "El subministro griego dimite en medio de la controversia sobre los contratos públicos",
-                "url": "https://www.politico.eu/article/greek-junior-minister-vangelis-liakos-forced-to-resign-over-corruption-allegations/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-                "resumen": "Vangelis Liakos fue nombrado hace dos semanas después de que otro escándalo provocara la dimisión de un ministro del gobierno de Kyriakos Mitsotakis.",
-                "fecha": "Sat, 28 Nov 2026 13:08:02 +0000",
-                "titulo_original": "Greek junior minister resigns amid public contracts controversy",
+                "titulo": "ENCUESTA EXCLUSIVA 2027. Lisnard más fuerte que Philippe",
+                "url": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+                "resumen": "En una encuesta del Grupo 17 para POLITICO, el alcalde de Cannes, David Lisnard, confirma su gran avance en otoño y parece estar ganando terreno entre el electorado RN.",
+                "fecha": "Mon, 30 Nov 2026 04:40:08 +0000",
+                "titulo_original": "SONDAGE EXCLUSIF 2027. Lisnard plus fort que Philippe",
                 "tags": [
-                  "#Empresas",
-                  "#Parlamento",
-                  "#Juventud",
-                  "#Política"
+                  "#EnergíaClimaFrancia",
+                  "#InfluenciaParís",
+                  "#TecnologíaFrancia"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Empresas",
-                "coincidencias_count": 2
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Por qué invertir en enfermedades raras marca la diferencia",
+                "url": "https://www.politico.eu/sponsored-content/why-investing-in-rare-diseases-makes-a-difference/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+                "resumen": "La ciencia avanza más rápido que la política sobre enfermedades raras. Los pacientes están pagando el precio.",
+                "fecha": "Mon, 30 Nov 2026 04:00:00 +0000",
+                "titulo_original": "Why investing in rare diseases makes a difference",
+                "tags": [
+                  "#Responsabilidad",
+                  "#PuntosReferencia",
+                  "#Cáncer",
+                  "#Cooperación"
+                ],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -1372,63 +1358,58 @@
             "perfil": "Políticas Comunitarias / Institucional Bruselas",
             "noticias": [
               {
-                "titulo": "Sánchez lucha por sobrevivir mientras España mira hacia un giro a la derecha",
-                "url": "https://www.rapporteur.com/news/sanchez-fights-for-survival-as-spain-eyes-a-rightward-turn/",
-                "resumen": "Las elecciones del domingo podrían dar a la extrema derecha Vox una cuota de poder",
-                "fecha": "Sun, 29 Nov 2026 06:00:15 +0000",
-                "titulo_original": "Sánchez fights for survival as Spain eyes rightward turn",
+                "titulo": "Drones, médicos y negociadores: ¿puede Europa financiar la nueva forma de guerra? [Contenido del socio]",
+                "url": "https://www.rapporteur.com/news/drones-doctors-and-dealmakers-can-europe-fund-the-new-way-of-war/",
+                "resumen": "Cuatro años después de la invasión a gran escala de Rusia, Ucrania se ha convertido en el laboratorio mundial de guerra con drones, con lecciones que van mucho más allá de las tácticas.",
+                "fecha": "Mon, 30 Nov 2026 08:45:09 +0000",
+                "titulo_original": "Drones, doctors and dealmakers: can Europe fund the new way of war? [Partner Content]",
                 "tags": [
-                  "#TodaEuropa",
-                  "#AlbertoNúñezFeijóo",
-                  "#Elección",
-                  "#PedroSánchez"
+                  "#Defensa",
+                  "#Zumbido",
+                  "#PlanAcciónUe",
+                  "#GuerraHíbrida"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "AlbertoNúñezFeijóo",
-                "coincidencias_count": 3
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 4
               },
               {
-                "titulo": "Google detiene la construcción de un centro de datos belga por orden de las autoridades",
-                "url": "https://www.rapporteur.com/news/google-halts-construction-of-belgian-data-centre-on-authorities-order/",
-                "resumen": "Una disputa sobre el uso del agua ha afectado al proyecto en medio de temores de sequía local.",
-                "fecha": "Sat, 28 Nov 2026 14:47:07 +0000",
-                "titulo_original": "Google halts construction of Belgian data centre on authorities’ order",
+                "titulo": "Los líderes farmacéuticos griegos instan al primer ministro a tomar medidas inmediatas sobre la política de medicamentos [Partner Content]",
+                "url": "https://www.rapporteur.com/news/greek-pharma-leaders-urge-pm-to-take-immediate-action-on-medicines-policy/",
+                "resumen": "Sólo uno de cada cinco nuevos medicamentos llega a los pacientes a través del reembolso estándar, mientras los líderes de la industria advierten sobre la disminución de la inversión y posibles retiros de tratamientos.",
+                "fecha": "Mon, 30 Nov 2026 08:30:21 +0000",
+                "titulo_original": "Greek pharma leaders urge PM to take immediate action on medicines policy [Partner Content]",
                 "tags": [
-                  "#TodaEuropa",
-                  "#GranTecnología",
-                  "#CentrosDatos",
-                  "#Google"
+                  "#Grecia",
+                  "#PresupuestosSanitarios",
+                  "#KyriakosMitsotakis",
+                  "#IndustriaFarmaceutica"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Mercados de Divisas y Finanzas",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Adiós, Sánchez",
+                "url": "https://www.rapporteur.com/news/rapporteur-am-adios-sanchez/",
+                "resumen": "Además, en la edición del lunes: los verdaderos ganadores de las elecciones nacionales en España",
+                "fecha": "Mon, 30 Nov 2026 06:24:45 +0000",
+                "titulo_original": "Adiós, Sánchez",
+                "tags": [
+                  "#RelatorAm"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Informe económico: los plazos mortales de Europa",
-                "url": "https://www.rapporteur.com/news/europes-deadly-deadlines/",
-                "resumen": "Los líderes de la UE se apresuran a aprobar una serie de acuerdos antes de enero. ¿De dónde viene la prisa?",
-                "fecha": "Sat, 28 Nov 2026 07:00:55 +0000",
-                "titulo_original": "Economy Brief: Europe’s deadly deadlines",
+                "titulo": "Europa incumple el objetivo de adopción de medicamentos para la prevención del VIH",
+                "url": "https://www.rapporteur.com/news/europe-misses-target-for-hiv-prevention-drug-uptake/",
+                "resumen": "La tasa de diagnóstico de VIH en Europa cayó un 14,8% de 2016 a 2025",
+                "fecha": "Mon, 30 Nov 2026 05:01:11 +0000",
+                "titulo_original": "Europe misses target for HIV prevention drug uptake",
                 "tags": [
-                  "#AntonioCosta",
-                  "#UniónMercadosCapitales",
-                  "#ResumenEconomía",
-                  "#EmanuelMacron"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Las tasas de vacunación contra el sarampión en Europa siguen siendo insuficientes, advierte la OMS",
-                "url": "https://www.rapporteur.com/news/europes-measles-vaccination-rates-still-fall-short-who-warns/",
-                "resumen": "Se estima que las muertes por sarampión en Europa cayeron un 96% entre 2000 y 2025",
-                "fecha": "Fri, 27 Nov 2026 17:01:31 +0000",
-                "titulo_original": "Europe’s measles vaccination rates still fall short, WHO warns",
-                "tags": [
-                  "#Sarampión",
-                  "#SaludPública",
-                  "#PolíticaSaludPública"
+                  "#VihSida"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1449,68 +1430,68 @@
             "perfil": "Liberal / Establishment",
             "noticias": [
               {
-                "titulo": "Los precios récord del oro están alimentando brotes de enfermedades mortales",
-                "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
-                "resumen": "La minería ilegal ha experimentado un auge para satisfacer una demanda récord del metal precioso. Las minas se han convertido en incubadoras de algunas de las enfermedades más mortales del mundo.",
-                "fecha": "Sun, 29 Nov 2026 11:04:19 +0000",
-                "titulo_original": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
+                "titulo": "El partido Vox gana mientras España gira hacia la derecha, poniendo a prueba la política europea",
+                "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+                "resumen": "El sólido desempeño de la extrema derecha el domingo podría ser el preludio de victorias nacionalistas más importantes en Europa durante el próximo año. Pero el panorama sigue siendo complejo.",
+                "fecha": "Mon, 30 Nov 2026 08:49:44 +0000",
+                "titulo_original": "Vox Party Gains as Spain Swings Right, Testing European Politics",
                 "tags": [
-                  "#Tuberculosis",
-                  "#Oro",
-                  "#TasasEnfermedades",
-                  "#MinasMinería"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Soberanía de Recursos, Minería y Energía",
-                "coincidencias_count": 3
-              },
-              {
-                "titulo": "La extrema derecha española podría abrirse paso en las elecciones del domingo: lo que hay que saber",
-                "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
-                "resumen": "Después de ocho años en el poder, Pedro Sánchez, el primer ministro de izquierda de España, enfrenta un fuerte desafío por parte de un bloque conservador y de extrema derecha.",
-                "fecha": "Sun, 29 Nov 2026 10:30:36 +0000",
-                "titulo_original": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
-                "tags": [
-                  "#España",
                   "#Europa",
-                  "#Abascal",
-                  "#Santiago"
+                  "#España",
+                  "#SánchezPérezCastejo",
+                  "#Pedro(1972)"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Europa",
-                "coincidencias_count": 2
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
-                "titulo": "Los afrikaners lamentan las acusaciones de supremacía blanca",
-                "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
-                "resumen": "Algunos sudafricanos blancos dicen que fueron rechazados del programa especial de refugiados del presidente Trump después de haber sido evaluados injustamente como extremistas.",
-                "fecha": "Sun, 29 Nov 2026 05:01:14 +0000",
-                "titulo_original": "Afrikaners Cry Foul Over White Supremacy Accusations",
+                "titulo": "El plan de Modi para aumentar el tamaño del Parlamento de la India se somete a votación",
+                "url": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
+                "resumen": "El Parlamento de la India considerará ampliar la cámara baja de 543 a 850 escaños y garantizar un tercio de ellos a mujeres. Están ardiendo viejas rivalidades y resentimientos.",
+                "fecha": "Mon, 30 Nov 2026 05:07:24 +0000",
+                "titulo_original": "Modi’s Plan to Supersize India’s Parliament Heads to a Vote",
                 "tags": [
-                  "#Triunfo",
-                  "#DonaldJ.",
-                  "#Sudáfrica",
-                  "#Alemania"
+                  "#LegislaturasParlamentos",
+                  "#PolíticaGobierno",
+                  "#Población",
+                  "#Constituciones"
+                ],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Un riff de la vida real en 'El show de Truman' conmociona a Dinamarca",
+                "url": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
+                "resumen": "Un comediante pensó que sus sueños cinematográficos se habían hecho realidad. Había sido engañado durante meses por un elenco de casi 150 personas.",
+                "fecha": "Mon, 30 Nov 2026 05:01:06 +0000",
+                "titulo_original": "A Real-Life Riff on ‘The Truman Show’ Shocks Denmark",
+                "tags": [
+                  "#Televisión",
+                  "#ÉticaMalaConducta",
+                  "#Matones",
+                  "#Frederiksen"
+                ],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "El líder norcoreano Kim Jong Un visitará China",
+                "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html",
+                "resumen": "El líder norcoreano, que rechazó las ofertas de reunirse con el presidente Trump, aceptó la invitación del líder chino Xi Jinping para una visita de Estado “pronto”.",
+                "fecha": "Mon, 30 Nov 2026 06:50:48 +0000",
+                "titulo_original": "North Korean Leader Kim Jong Un to Visit China",
+                "tags": [
+                  "#KimJong",
+                  "#Porcelana",
+                  "#CoreaNorte",
+                  "#Dandong(china)"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Le tomó años conseguir un trabajo en el gobierno de la India. Luego fue cancelado.",
-                "url": "https://www.nytimes.com/2026/11/29/world/asia/india-youth-jobs-exams-protests-jharkhand.html",
-                "resumen": "Shivani Tirkey estaba entre las 3.000 personas cuyo futuro se vio sumido en la incertidumbre en un estado indio después de protestas por irregularidades en las pruebas realizadas por los solicitantes.",
-                "fecha": "Sun, 29 Nov 2026 06:06:16 +0000",
-                "titulo_original": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
-                "tags": [
-                  "#Juventud",
-                  "#EmpleadosGobierno",
-                  "#PruebasExámenes",
-                  "#ContrataciónPromoción"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 9
+                "coincidencias_count": 5
               }
             ],
             "estado": "OK",
@@ -1521,48 +1502,49 @@
             "perfil": "Público / Nacional",
             "noticias": [
               {
-                "titulo": "Cinco formas en que los estados podrían ampliar el acceso al voto después de los avances electorales de los demócratas",
-                "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
-                "resumen": "Las victorias demócratas en estados como Arizona, Pensilvania y Wisconsin podrían marcar el comienzo de esfuerzos para ampliar los derechos de voto y el acceso a las boletas en todo el país.",
-                "fecha": "Sun, 29 Nov 2026 05:00:00 -0500",
-                "titulo_original": "5 ways states could expand voting access after Democrats' election gains",
+                "titulo": "Los autobuses escolares y los materiales peligrosos no tendrían que detenerse en muchos cruces ferroviarios según el plan del DOT",
+                "url": "https://www.npr.org/2026/11/30/nx-s1-6051020/schoool-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+                "resumen": "El Departamento de Transporte de Estados Unidos está considerando eliminar el requisito de que los autobuses escolares, otros autobuses de pasajeros y camiones que transportan materiales peligrosos se detengan en más de 70.000 cruces ferroviarios en todo el país. Eso incluye camiones que transportan cloro, gases venenosos y esteras inflamables.",
+                "fecha": "Mon, 30 Nov 2026 04:37:22 -0500",
+                "titulo_original": "Schoool buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
                 "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
+                  "#Transporte",
+                  "#Ferrocarril",
+                  "#Accidente",
+                  "#Infraestructuras"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 2
+                "cluster_tema": "Accidente Ferroviario / Red de Transporte",
+                "coincidencias_count": 6
               },
               {
-                "titulo": "Los españoles votan en unas elecciones polémicas en las que la extrema derecha podría ganar",
-                "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-                "resumen": "El asediado presidente de izquierda, Pedro Sánchez, está luchando por su supervivencia política.",
-                "fecha": "Sun, 29 Nov 2026 04:38:16 -0500",
-                "titulo_original": "Spaniards vote in contentious election that could see far-right gains",
+                "titulo": "Xi Jinping de China recibirá a Kim Jong Un de Corea del Norte en visita de Estado",
+                "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+                "resumen": "El líder norcoreano, Kim Jong Un, visitará China por invitación del presidente Xi Jinping, anunciaron ambos países el lunes, un viaje que se espera se centre en ampliar aún más su cooperación.",
+                "fecha": "Mon, 30 Nov 2026 03:40:34 -0500",
+                "titulo_original": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Muere el cofundador de los Beach Boys, Mike Love",
-                "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
-                "resumen": "Love cantó la voz principal en canciones como \"Surfin' U.S.A.\" y \"California Girls\" para los Beach Boys. Tenía 85 años.",
-                "fecha": "Sun, 29 Nov 2026 01:29:30 -0500",
-                "titulo_original": "Beach Boys co-founder Mike Love dies",
+                "titulo": "Se espera que continúen las réplicas después de los terremotos de California, dicen las autoridades",
+                "url": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
+                "resumen": "Las autoridades advirtieron que los residentes del sur de California deberían esperar réplicas continuas pero atenuadas del terremoto más grande de la región en más de una década.",
+                "fecha": "Mon, 30 Nov 2026 01:11:20 -0500",
+                "titulo_original": "Aftershocks expected to continue following California's earthquakes, authorities say",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Los reguladores federales cierran United Fidelity en el mayor cierre de bancos de EE. UU. desde 2024",
-                "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-                "resumen": "United Fidelity Bank es el séptimo banco estadounidense que quiebra este año, según la FDIC.",
-                "fecha": "Sat, 28 Nov 2026 21:03:19 -0500",
-                "titulo_original": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+                "titulo": "El partido conservador español gana, pero necesitará la extrema derecha para gobernar",
+                "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+                "resumen": "Un partido de extrema derecha está preparado para desempeñar un papel clave a la hora de decidir quién controla el gobierno de España tras lo que muchos ven como las elecciones más polémicas de los últimos tiempos.",
+                "fecha": "Sun, 29 Nov 2026 17:23:49 -0500",
+                "titulo_original": "Spain's conservative party wins, but will need far-right to govern",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1590,7 +1572,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
+                "coincidencias_count": 3
               },
               {
                 "titulo": "El principal promotor inmobiliario de China informa enormes pérdidas, en señal de crecientes problemas inmobiliarios",
@@ -1605,7 +1587,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Crisis de Vivienda e Inmobiliario",
-                "coincidencias_count": 3
+                "coincidencias_count": 2
               },
               {
                 "titulo": "Los rehenes israelíes liberados todavía tenían metralla en el cuerpo del ataque del 7 de octubre",
@@ -1634,7 +1616,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 5
+                "coincidencias_count": 4
               }
             ],
             "estado": "OK",
@@ -1651,22 +1633,11 @@
             "perfil": "Cobertura continental / Análisis pan-regional",
             "noticias": [
               {
-                "titulo": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese - EL PAÍS",
-                "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOa2lDLWxRYW1LcHZZM1dqSTJaUUhZci1jMUM2V3cwT2lUVEhqeHp3MVM2WDdxOXpCdlpHNVAtSjVUa1h4TjBsUUw4OV9mVmdTNEhJS3VwSVVBWUZKam9hbXJRc3ZXUG9aUFJfSFVvN0oyWVZ2b0Zxb1JYU1JLU05Wd1ZzejctQkZZZTF1NkRLYm54bkx3S1Q1SC1kUmR5VUdzRE9rUGVzdXdUcm85aF9oUGVjaHBNM2N5RHNYNTAyMkFkOUlULUI4SFRnc25sVmZQd3dDb2pucF8wbVdFZHJDMlRaS0ZQTUdU0gH8AUFVX3lxTE5ld1pHYUx0UnNIX0Y2OXBqYlZQNVBLQWFNalNTbUp3YmJKOVhFRENtX2VFNDRoc1BkZlJkZk8wUnQyYW42R3Z5c2NOWDdnMHdOMDlBVDJKVXRJRTZiWGt2bUNDODJQR0xzMjY5UWxTd1JyaWJvV2dhOHNjS1YtN0duZ0gwTjN4MU9TU1JvTGxIMEpoX0dSYzVwbUZMb3BrZm8wQThpUy1zbTZGaFNZcXZPc21NV1NkaHNVOHJTT085YUhWckYzbDdPOFZaUS1FMTJmaGpYNE52WS0ycDZSSThCZGRtSkpnbFk0VzVDTkp3OFVrSGJ1UWJTNVMwRA?oc=5",
-                "resumen": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese EL PAÍS",
-                "fecha": "Sat, 28 Nov 2026 09:30:00 GMT",
-                "titulo_original": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese - EL PAÍS",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Costa Rica niega el ingreso a Francesca Albanese, relatora de la ONU: “Nunca me había sentido tan humillada” - EL PAÍS",
-                "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON0FfQUZuNHFvSV9KeUYyR2RSSU92YkpkSW5VME5GZE90SEtISkpmZmFiUzVKZEZtREM5T0RJb1ZDM2x5RS1zblVJb2ctVzU5T3BObUhXamxHRzBlcTFXbV9NVGd1SlhXRVp6NXRObVdXVDQ4YWZOZFp2ZzdhYzlqbVpQVTVLY2ZvQTg0RUhaa2NwazVQbTBudU9iSGl6NXV4NmFVUTNWTzFtS3NDUDVTUWNxbnQ3bkF0d3VEZ2VwN1I4Tk4xNU40MW5lbGxTSWZUYXhYedIB6AFBVV95cUxPYTNnUmZIMEpZcEZ0b3ZlVXV3cHNiQUEwOURKaEZnbFBwcXJBcExkR3JWdS1BaWdiYW93LV9vQlROY1hOclg0V1hvWXlYMnFpMktkWElUNm5UdnRHYkxLcVhDYzUzWHY4cjg0UnZnMEtsQldSU2Z4ZGVVOXhuTUlPcUVldC1oLXJXMG1EVjNVLTk0dmozNTFIbnpZMVY5QS0zbXZGZk4ybWtkRDRQMWdYUURPNUJCRFZpSWN6dWV4M0ludGVoek5RUzNFQWRhb3Z3UU5oMWVyVFItanRkbDhsS1h6WGdYRG1T?oc=5",
-                "resumen": "Costa Rica niega el ingreso a Francesca Albanese, relatora de la ONU: “Nunca me había sentido tan humillada” EL PAÍS",
-                "fecha": "Fri, 27 Nov 2026 03:19:22 GMT",
-                "titulo_original": "Costa Rica niega el ingreso a Francesca Albanese, relatora de la ONU: “Nunca me había sentido tan humillada” - EL PAÍS",
+                "titulo": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación” - EL PAÍS",
+                "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxObWplQVhrMnVFRnAxLXV0RXpQS09MUVVoSVZCR3Rla3VKTDlJeFM2ZkJDb0g3TkRCSS1QS2NxYVlnWU94dnRWTWNDYkJwcHY1VUdsMmJHR1RxMU5zMG9oMk4wck4zbjhiVTliQ3R0NlFjTFdvVjFHc1JrRXBidUVLUWdZdTJsUlExQWJ5OUs1aHloVlNZRHRJc2dVczVnNlFNeXlINGxyN0JwdkVybHBzbkw0T0l4NnRpSkdqM0FEWDRlM1hjbDdEdjJZTzUwRzhFNGFreERrREl1aTFuekRIZHlMd2pRTDl2cmxvNDBCejFFU3Bka0HSAYoCQVVfeXFMT3l5YmZUSDlnTWd0NkZiMnAxVUwtcHJpRVBXTlB5cGlWRnpEQURvcnEtQWo3aVhjaVJBaElWazg0aXdLRkpvZk1jMy01d3ZvbGJlbDRCbVZrSnpaRE1GOG9Fc242dDljNXh2M3Z3VHRhUlVtbFNldkpuUUZkXzkxTkNvY3c0Sk1HZ21QdVlxZ01TVkY2dzJlOGNYNHlDQlIzZ3dWU2RKdnp3Q015cVg1X2hxWUJqSjM2V1NfZlQ3cjREZHN2Y3kxWlRtaEp5OUZBRWhyNTJlM0txNmxvWjhvd2E2bkw3LUxWUEFmX2NObjQzdXJZR1ptbS1ETWlZbDBHcEdZWU51NTJEbHc?oc=5",
+                "resumen": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación” EL PAÍS",
+                "fecha": "Sat, 28 Nov 2026 23:14:38 GMT",
+                "titulo_original": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación” - EL PAÍS",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1693,6 +1664,17 @@
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
+              },
+              {
+                "titulo": "EL PAÍS América Colombia: el periódico global - EL PAÍS",
+                "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93WWtQUnZPWk5vTnlxVk15N202SGR2dl9kUXlRY2NGYmJDX3Blbmo4ekJRdGNYWktMcGEtblZ3dTZyamo3czk2YV9Xclo?oc=5",
+                "resumen": "EL PAÍS América Colombia: el periódico global EL PAÍS",
+                "fecha": "Mon, 25 Apr 2022 09:13:19 GMT",
+                "titulo_original": "EL PAÍS América Colombia: el periódico global - EL PAÍS",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -1703,44 +1685,44 @@
             "perfil": "Cobertura continental / Noticias en directo",
             "noticias": [
               {
-                "titulo": "Irene Montero llama \"a votar con el corazón\" para construir un país \"en el que sea más fácil y más feliz vivir\"",
-                "url": "https://www.infobae.com/espana/agencias/2026/11/29/irene-montero-llama-a-votar-con-el-corazon-para-construir-un-pais-en-el-que-sea-mas-facil-y-mas-feliz-vivir/",
-                "resumen": "",
-                "fecha": "Sun, 29 Nov 2026 11:30:58 +0000",
-                "titulo_original": "Irene Montero llama \"a votar con el corazón\" para construir un país \"en el que sea más fácil y más feliz vivir\"",
+                "titulo": "La Trilogía del Kaos regresa: fecha, cartel y todo sobre su segunda edición en Ecatepec",
+                "url": "https://www.infobae.com/mexico/2026/11/30/la-trilogia-del-kaos-regresa-fecha-cartel-y-todo-sobre-su-segunda-edicion-en-ecatepec/",
+                "resumen": "El Centro Cívico recibe seis bandas de ska el próximo 5 de diciembre tras el éxito de la primera edición",
+                "fecha": "Mon, 30 Nov 2026 09:35:26 +0000",
+                "titulo_original": "La Trilogía del Kaos regresa: fecha, cartel y todo sobre su segunda edición en Ecatepec",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Johannes Klaebo iguala el récord de victorias en la Copa del Mundo de Marit Bjoergen",
-                "url": "https://www.infobae.com/espana/agencias/2026/11/29/johannes-klaebo-iguala-el-record-de-victorias-en-la-copa-del-mundo-de-marit-bjoergen/",
-                "resumen": "",
-                "fecha": "Sun, 29 Nov 2026 11:30:54 +0000",
-                "titulo_original": "Johannes Klaebo iguala el récord de victorias en la Copa del Mundo de Marit Bjoergen",
+                "titulo": "Elecciones generales España 2026, en directo | Feijóo anuncia este lunes las líneas maestras de su futuro gobierno: “Prometo gestión, seriedad y trabajo”",
+                "url": "https://www.infobae.com/espana/2026/11/30/elecciones-generales-espana-2026-en-directo-ultima-hora-resultados-mapas-graficos-y-reacciones-nacionales-e-internacionales-a-la-victoria-de-feijoo/",
+                "resumen": "Contamos el día 1 después de Pedro Sánchez. PP y Vox gobernarán España con una incontestable mayoría absoluta",
+                "fecha": "Mon, 30 Nov 2026 09:33:23 +0000",
+                "titulo_original": "Elecciones generales España 2026, en directo | Feijóo anuncia este lunes las líneas maestras de su futuro gobierno: “Prometo gestión, seriedad y trabajo”",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Santiago Abascal insta a los ciudadanos a votar “con toda la esperanza que España merece” para que “no haya que arrepentirse mañana”",
-                "url": "https://www.infobae.com/espana/2026/11/29/abascal-llama-a-votar-con-toda-la-esperanza-que-espana-merece-animo-a-una-participacion-masiva-para-que-no-haya-que-arrepentirse-manana/",
-                "resumen": "El candidato de Vox a la Presidencia del Gobierno ha pedido a los electores que acudan a votar “sin miedo” y “sin pesimismo”",
-                "fecha": "Sun, 29 Nov 2026 11:30:52 +0000",
-                "titulo_original": "Santiago Abascal insta a los ciudadanos a votar “con toda la esperanza que España merece” para que “no haya que arrepentirse mañana”",
+                "titulo": "La norma que prohíbe los sabores y aromas de los vapeadores entra mañana en vigor",
+                "url": "https://www.infobae.com/espana/agencias/2026/11/30/la-norma-que-prohibe-los-sabores-y-aromas-de-los-vapeadores-entra-manana-en-vigor/",
+                "resumen": "",
+                "fecha": "Mon, 30 Nov 2026 09:32:02 +0000",
+                "titulo_original": "La norma que prohíbe los sabores y aromas de los vapeadores entra mañana en vigor",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "La RAE celebra elecciones el próximo miércoles para elegir a su director o directora para los próximos cuatro años",
-                "url": "https://www.infobae.com/america/agencias/2026/11/29/la-rae-celebra-elecciones-el-proximo-miercoles-para-elegir-a-su-director-o-directora-para-los-proximos-cuatro-anos/",
+                "titulo": "Colau insta a la izquierda a ofrecer un \"proyecto ilusionante\" y no limitarse a \"resistir\"",
+                "url": "https://www.infobae.com/espana/agencias/2026/11/30/colau-insta-a-la-izquierda-a-ofrecer-un-proyecto-ilusionante-y-no-limitarse-a-resistir/",
                 "resumen": "",
-                "fecha": "Sun, 29 Nov 2026 11:30:39 +0000",
-                "titulo_original": "La RAE celebra elecciones el próximo miércoles para elegir a su director o directora para los próximos cuatro años",
+                "fecha": "Mon, 30 Nov 2026 09:31:46 +0000",
+                "titulo_original": "Colau insta a la izquierda a ofrecer un \"proyecto ilusionante\" y no limitarse a \"resistir\"",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1755,44 +1737,51 @@
             "perfil": "Cobertura continental / Televisión Panamericana",
             "noticias": [
               {
-                "titulo": "Numerosas réplicas se sienten tras un sismo de magnitud preliminar 5,0 frente a la costa cerca de Los Ángeles - CNN en Español",
+                "titulo": "Los Ángeles enfrenta esta semana una inusual amenaza de inundaciones potencialmente mortales - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbUtmOUVTTktNMkladXg5S2dzMVdERmxndjBJcU50c3hUYXJQam9Kc0VkTXBhUnh2cGdCU0MtaTJzWjlvYW9kTEdOc0JfdGdoa0QtbXhwODRWZDJBMElHUkRCb3lBZ0t5Zy1Ea2tkc2JzbXE5QW1HVl9fcTVXU2NVLUt1MXNQaTR5QnlCS3U1ZkpnTnNJcDB6TXpYQXYzdk0?oc=5",
+                "resumen": "Los Ángeles enfrenta esta semana una inusual amenaza de inundaciones potencialmente mortales CNN en Español",
+                "fecha": "Mon, 30 Nov 2026 00:25:00 GMT",
+                "titulo_original": "Los Ángeles enfrenta esta semana una inusual amenaza de inundaciones potencialmente mortales - CNN en Español",
+                "tags": [
+                  "#Clima",
+                  "#Emergencias"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Emergencia Climática y Fenómenos Extremos",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "“Hoy es una una noche triste para nuestro país”: Pedro Sánchez habla tras perder las elecciones generales - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTjBJT05KWEtUOGZuRG12U0UyZDVjSk5oQmxTTl9WdHFOU0ZyVnlBbG0wMFZ1MjhvT0JsRnZDZFAxb3p1elJUNTZqVTJCMUJrdEZCb01hejhmSk9iVVF1SFJUak5IUDc0YzBxOUoweG1uWEljMzlqVTJwNk1pWkJCYWZoUkxscl9OUWYyRzNycUFLUXlHLXhYeDU4NngwZw?oc=5",
+                "resumen": "“Hoy es una una noche triste para nuestro país”: Pedro Sánchez habla tras perder las elecciones generales CNN en Español",
+                "fecha": "Sun, 29 Nov 2026 23:47:33 GMT",
+                "titulo_original": "“Hoy es una una noche triste para nuestro país”: Pedro Sánchez habla tras perder las elecciones generales - CNN en Español",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Trump reacciona a los resultados electorales en España y dice que el primer ministro socialista “merecía perder” - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRDQyUG5sRFJDX3NNZUVxS1owSmtSS0lqY1Fpcjl2WERvXzg2WWFEYmh5MXNUSm50NExTOUVoeXJxTVdrR19fYjBSeXVLYXlnUDl1OE1lRldnVDAzVlRBLVlOUW0xUUpGdHVYN3ZvaTFtUjI4VUdka2NFM2laNFRxSHUwMk52b1J5YUV3TE56Uy1mM2RnZ3c?oc=5",
+                "resumen": "Trump reacciona a los resultados electorales en España y dice que el primer ministro socialista “merecía perder” CNN en Español",
+                "fecha": "Sun, 29 Nov 2026 23:00:02 GMT",
+                "titulo_original": "Trump reacciona a los resultados electorales en España y dice que el primer ministro socialista “merecía perder” - CNN en Español",
+                "tags": [
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 5
+              },
+              {
+                "titulo": "Más de 100 réplicas sacuden la zona tras un terremoto de magnitud 5 frente a la costa cerca de Los Ángeles - CNN en Español",
                 "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EcTQ1ZXZfTG85UHV5MmlzZWZIdjNSUWhGcHlzUGJ6eVhJSFY1bUlwbW0zdXZjel9pWGZjZzhHUEo0WC1ZNkhWV3F4RVF0emhNY1JUWnZtWVB5TjdFbzN1REpFMW5xVE9nakdoazViVXJBVTBVTFFFbUpmcjU?oc=5",
-                "resumen": "Numerosas réplicas se sienten tras un sismo de magnitud preliminar 5,0 frente a la costa cerca de Los Ángeles CNN en Español",
-                "fecha": "Sun, 29 Nov 2026 01:56:00 GMT",
-                "titulo_original": "Numerosas réplicas se sienten tras un sismo de magnitud preliminar 5,0 frente a la costa cerca de Los Ángeles - CNN en Español",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Milei dice que no felicitaría a Pedro Sánchez si gana las elecciones en España - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORF9ZUnE1LThIU1padGdybWxDc3d4d19ySVYwUGVLSjlZWVd3eXFad2d3eXd6LUNOZUxJUWZYenRVaFkzNGY3VEloZFBZTXVtTE5kdUVvTW9nc1pjRF9md3I2RnRURTNFQ2w0cWxteGlWU0Y2bE5QRHo0MzJqdWNwWkhkbVZXdzd6a1I3VWxteWpTeHhobDhNOGNyNEVKOTdUR1FQUW42VWNXYzVHNEE?oc=5",
-                "resumen": "Milei dice que no felicitaría a Pedro Sánchez si gana las elecciones en España CNN en Español",
-                "fecha": "Sat, 28 Nov 2026 04:59:30 GMT",
-                "titulo_original": "Milei dice que no felicitaría a Pedro Sánchez si gana las elecciones en España - CNN en Español",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Un político indio invitó a todos a la boda de su hija y hasta 400.000 personas llegaron a las celebraciones - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUVRQbzhwWjJESUR4THhSbm85cVVHcG8xVWFmWExEbFl4R2tWNXQ4ZDZORTZ1TUgzV0QwTW84ZlZJQm9KcVBKZlJPWndBNkpqUEZndDN0ZkN3NDJTZlo4bThIeXgtMVl2M1pybDRaNWk4bDMyX25iWkRVZm1RSmc0aElqNkwxd2RabTAw?oc=5",
-                "resumen": "Un político indio invitó a todos a la boda de su hija y hasta 400.000 personas llegaron a las celebraciones CNN en Español",
-                "fecha": "Fri, 27 Nov 2026 14:41:01 GMT",
-                "titulo_original": "Un político indio invitó a todos a la boda de su hija y hasta 400.000 personas llegaron a las celebraciones - CNN en Español",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "J. D. Vance afronta una nueva e incómoda realidad de cara a 2028 - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdG5ERU5jY1VSX2RuWjVlN2ZENmgyakNxb0dhUUk0VkE2WU5SQl9SQ29KdWRKeWMxZ0N1UFJlV2VyeldVeUhTSlRwTkdCcEpjbHBlLTZuQWZnT0ViUENFcG1ERXhkRHd6WXdlanh1Njh5aXduMEJyMlFJSkZId21EOTU4RDdyUWJESkVWaTFLUQ?oc=5",
-                "resumen": "J. D. Vance afronta una nueva e incómoda realidad de cara a 2028 CNN en Español",
-                "fecha": "Sat, 28 Nov 2026 23:56:00 GMT",
-                "titulo_original": "J. D. Vance afronta una nueva e incómoda realidad de cara a 2028 - CNN en Español",
+                "resumen": "Más de 100 réplicas sacuden la zona tras un terremoto de magnitud 5 frente a la costa cerca de Los Ángeles CNN en Español",
+                "fecha": "Mon, 30 Nov 2026 01:06:00 GMT",
+                "titulo_original": "Más de 100 réplicas sacuden la zona tras un terremoto de magnitud 5 frente a la costa cerca de Los Ángeles - CNN en Español",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1823,7 +1812,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Política",
-                "coincidencias_count": 4
+                "coincidencias_count": 6
               },
               {
                 "titulo": "Kidist Tesfaye: el etíope-estadounidense cuyo viaje a casa condujo a la primera startup femtech de Etiopía",
@@ -1849,7 +1838,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Política",
-                "coincidencias_count": 4
+                "coincidencias_count": 6
               },
               {
                 "titulo": "S&P dice que el debate sobre la calificación de África ha cambiado a medida que AfCRA y AfDB dan un paso al frente",
@@ -1873,56 +1862,52 @@
             "perfil": "África Francófona / Magreb",
             "noticias": [
               {
-                "titulo": "Petróleo en Níger: serie de sanciones contra tres empresas chinas",
-                "url": "https://www.jeuneafrique.com/1866631/economie-entreprises/petrole-au-niger-serie-de-sanctions-contre-trois-societes-chinoises/",
-                "resumen": "El ministro nigerino de Asuntos Exteriores, Bakary Yaou Sangaré, anunció que Niamey había tenido que tomar \"medidas\", incluidas sanciones y la retirada de depósitos no explotados, acusando a estas empresas de no haber respetado varios compromisos.",
-                "fecha": "2026-11-29T11:23:41+00:00",
-                "titulo_original": "Pétrole au Niger : série de sanctions contre trois sociétés chinoises",
-                "tags": [
-                  "#Minería",
-                  "#Energía",
-                  "#Recursos"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Soberanía de Recursos, Minería y Energía",
-                "coincidencias_count": 3
-              },
-              {
-                "titulo": "Tras la retirada de Uber, Yango redobla sus ambiciones en el continente",
-                "url": "https://www.jeuneafrique.com/1865878/economie-entreprises/apres-le-retrait-duber-yango-redouble-dambitions-sur-le-continent/",
-                "resumen": "Con una tasa de crecimiento anual del 50%, Yango quiere ampliar sus servicios VTC pero también diversificar sus actividades. Apuesta en particular por la logística, el comercio electrónico y la publicidad. En la mira: Nigeria.",
-                "fecha": "2026-11-29T10:02:07+00:00",
-                "titulo_original": "Après le retrait d’Uber, Yango redouble d’ambitions sur le continent",
+                "titulo": "Construcción, salud, defensa: cómo Turquía despliega a sus campeones en África",
+                "url": "https://www.jeuneafrique.com/1858548/economie-entreprises/btp-sante-defense-comment-la-turquie-deploie-ses-champions-en-afrique/",
+                "resumen": "Los grupos y PYME turcos, firmemente establecidos en el Magreb y en África Oriental, están ganando cuota de mercado en África Occidental. En un contexto de competencia cada vez mayor, destacan sus puntos fuertes, en particular su diversidad sectorial y su flexibilidad.",
+                "fecha": "2026-11-30T08:07:28+00:00",
+                "titulo_original": "BTP, santé, défense : comment la Turquie déploie ses champions en Afrique",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Sudán: informe desde El-Obeid, donde el ejército quiere retomar la ofensiva",
-                "url": "https://www.jeuneafrique.com/1865158/politique/soudan-reportage-a-el-obeid-ou-larmee-veut-reprendre-loffensive/",
-                "resumen": "Después de casi tres años de combates e intentos de cerco por parte de las Fuerzas de Apoyo Rápido (FSR), esta ciudad del Kordofán está volviendo poco a poco a la actividad normal. Pero la proximidad del frente sigue pesando, mientras el ejército sudanés quiere depender de la ciudad",
-                "fecha": "2026-11-29T07:59:00+00:00",
-                "titulo_original": "Soudan : reportage à El-Obeid, où l’armée veut reprendre l’offensive",
+                "titulo": "Senegal: René Capain Bassène, otra historia del conflicto de Casamance",
+                "url": "https://www.jeuneafrique.com/1866034/politique/senegal-rene-capain-bassene-une-autre-histoire-du-conflit-casamancais/",
+                "resumen": "Condenado a cadena perpetua por los asesinatos de Boffa-Bayote, el periodista fue indultado en mayo. De vuelta en Casamance, sigue proclamando su inocencia y denuncia el tráfico que desestabiliza la región.",
+                "fecha": "2026-11-30T07:58:41+00:00",
+                "titulo_original": "Sénégal : René Capain Bassène, une autre histoire du conflit casamançais",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Obi, Katumbi, Sifuna : les présidentiables africains convergent vers Washington après les Midterms",
-                "url": "https://www.jeuneafrique.com/1865531/politique/obi-katumbi-sifuna-les-presidentiables-africains-convergent-vers-washington-apres-les-midterms/",
-                "resumen": "De la República Democrática del Congo a Kenia, pasando por Nigeria, los líderes de la oposición africana se dirigen a la capital estadounidense. Un paso político importante con objetivos variados, entre el lobby en el Capitolio y la movilización electoral de la diáspora.",
-                "fecha": "2026-11-28T17:03:24+00:00",
-                "titulo_original": "Obi, Katumbi, Sifuna : les présidentiables africains convergent vers Washington après les Midterms",
+                "titulo": "“Quiero recuperar a mi hijo”: en Camerún, la consternación de las familias de los soldados alistados por Moscú",
+                "url": "https://www.jeuneafrique.com/1852085/politique/je-veux-quon-me-ramene-mon-fils-au-cameroun-le-desarroi-des-familles-de-soldats-enroles-par-moscou/",
+                "resumen": "Tras partir a Rusia para vivir o trabajar, muchos cameruneses se alistaron en el ejército ruso. Algunos murieron, otros desaparecieron. Sus familiares se encuentran con el silencio de las autoridades rusas y camerunesas. Y estos no son casos aislados.",
+                "fecha": "2026-11-30T06:59:00+00:00",
+                "titulo_original": "« Je veux qu’on me ramène mon fils » : au Cameroun, le désarroi des familles de soldats enrôlés par Moscou",
                 "tags": [
-                  "#Sociedad",
-                  "#Manifestaciones",
-                  "#Protestas"
+                  "#Geopolítica",
+                  "#GuerraUcrania",
+                  "#Defensa"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 9
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 4
+              },
+              {
+                "titulo": "El Magreb, nueva frontera de rivalidades entre las monarquías del Golfo",
+                "url": "https://www.jeuneafrique.com/1864008/politique/le-maghreb-nouvelle-frontiere-des-rivalites-entre-les-monarchies-du-golfe/",
+                "resumen": "Si los países del Golfo –Arabia Saudita y los Emiratos Árabes Unidos a la cabeza– llevan mucho tiempo interesados ​​en el norte de África, sus relaciones con Rabat, Argel, Túnez y Trípoli son muy diferentes. De todos modos, un punto común: el Magreb debe elegir socios que le beneficien",
+                "fecha": "2026-11-29T17:04:16+00:00",
+                "titulo_original": "Le Maghreb, nouvelle frontière des rivalités entre les monarchies du Golfe",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -1933,66 +1918,65 @@
             "perfil": "Panafricano / Noticias directas",
             "noticias": [
               {
-                "titulo": "Malí: Malí sigue siendo estratégico para Rusia a pesar de las grandes pérdidas, dice un investigador",
-                "url": "https://allafrica.com/stories/202611270334.html",
-                "resumen": "[RFI] Es poco probable que Rusia se retire de Mali a pesar de perder más del 10 por ciento de sus fuerzas allí, dijo a RFI un investigador que rastrea los despliegues militares rusos. Lou Osbourn cofundó All Eyes On Wagner, un colectivo de periodistas y analistas de ciberseguridad. ella dijo el",
-                "fecha": "Fri, 27 Nov 2026 12:08:54 GMT",
-                "titulo_original": "Mali: Mali Remains Strategic for Russia Despite Heavy Losses, Investigator Says",
+                "titulo": "Congo-Kinshasa: ¿Puede África lograr una mayor soberanía sanitaria?",
+                "url": "https://allafrica.com/stories/202611300152.html",
+                "resumen": "[allAfrica] El impulso de África hacia una mayor soberanía sanitaria está aumentando a medida que los países buscan reducir la dependencia del financiamiento externo, las vacunas importadas y el apoyo internacional en emergencias de salud pública.",
+                "fecha": "Mon, 30 Nov 2026 08:18:24 GMT",
+                "titulo_original": "Congo-Kinshasa: Can Africa Achieve Greater Health Sovereignty?",
                 "tags": [
-                  "#Gobernancia",
-                  "#Malí",
-                  "#ÁfricaOccidental",
-                  "#Geopolítica"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 5
-              },
-              {
-                "titulo": "África austral: aguas abarrotadas: ¿puede África austral dirigir la seguridad del canal de Mozambique?",
-                "url": "https://allafrica.com/stories/202611270333.html",
-                "resumen": "[ISS] El creciente interés internacional y la actividad insurgente en el mar deberían empujar a los estados regionales a reevaluar sus compromisos y capacidades marítimas.",
-                "fecha": "Fri, 27 Nov 2026 12:05:37 GMT",
-                "titulo_original": "Southern Africa: Crowded Waters - Can Southern Africa Steer Mozambique Channel Security?",
-                "tags": [
-                  "#África",
-                  "#Mozambique"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "África",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Kenia: DNI ayudará a investigar y desmantelar las redes de dopaje",
-                "url": "https://allafrica.com/stories/202611270600.html",
-                "resumen": "[Capital FM] Nairobi -- La Dirección de Investigaciones Criminales trabajará con la Agencia Antidopaje de Kenia para identificar y desmantelar redes involucradas en el dopaje.",
-                "fecha": "Fri, 27 Nov 2026 17:53:23 GMT",
-                "titulo_original": "Kenya: DCI to Help Investigate and Dismantle Doping Networks",
-                "tags": [
-                  "#Atletismo",
-                  "#ÁfricaOriental",
-                  "#Kenia",
-                  "#Deporte"
+                  "#ÁfricaCentral",
+                  "#CongoKinshasa",
+                  "#Ébola",
+                  "#RelacionesExternas"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Mozambique: Prohibir una película sobre personas que dicen ser impotentes pone de relieve lo que dicen",
-                "url": "https://allafrica.com/stories/202611270424.html",
-                "resumen": "[Reportajes y recortes de noticias de Mozambique] El juicio por traición de Venancio Mondlane pretende preguntar quién es el responsable de la violencia en las manifestaciones postelectorales. La respuesta de la gente corriente filmada en manifestaciones y entrevistas se encuentra en la película prohibida OMR ''¿No es esto?",
-                "fecha": "Fri, 27 Nov 2026 13:57:30 GMT",
-                "titulo_original": "Mozambique: Banning a Film of People Saying They Are Powerless Stresses What They Are Saying",
+                "titulo": "Sudáfrica: Reducción del precio de la gasolina en las tarjetas para automovilistas - Noticias breves de Sudáfrica - 30 de noviembre de 2026",
+                "url": "https://allafrica.com/stories/202611300131.html",
+                "resumen": "[allAfrica] Reducción del precio de la gasolina en las tarjetas para los automovilistas",
+                "fecha": "Mon, 30 Nov 2026 04:06:29 GMT",
+                "titulo_original": "South Africa: Petrol Price Cut on Cards for Motorists - South African News Briefs - November 30, 2026",
                 "tags": [
-                  "#Gobernancia",
-                  "#DerechosHumanos",
-                  "#Mozambique",
+                  "#Sudáfrica",
                   "#África"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 9
+                "cluster_tema": "África",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Nigeria: INEC reniega de sitio web y advierte contra resultados electorales falsos y simulados",
+                "url": "https://allafrica.com/stories/202611300126.html",
+                "resumen": "[Este día] La Comisión Electoral Nacional Independiente (INEC) ha repudiado un sitio web, neis.ng, que publica supuestos resultados de su simulacro de acreditación y ejercicio electoral, advirtiendo a los nigerianos que no acepten ni compartan las cifras.",
+                "fecha": "Mon, 30 Nov 2026 03:51:57 GMT",
+                "titulo_original": "Nigeria: INEC Disowns Website, Warns Against Fake Mock Election Results",
+                "tags": [
+                  "#Gobernancia",
+                  "#Nigeria",
+                  "#ÁfricaOccidental"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Nigeria",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Sudán: Adlan Yousif: el escultor sudanés que convierte el 'hierro de la tragedia' en retratos globales de resiliencia",
+                "url": "https://allafrica.com/stories/202611300092.html",
+                "resumen": "[Dabanga] Nairobi -- De los escombros de la guerra, el artista y escultor sudanés Adlan Yousif recupera chatarra y la transforma en obras de arte que transmiten recuerdos de dolor y cuentan historias de desplazamiento, pérdida y resiliencia. En sus esculturas y pinturas, el metal se convierte en un w",
+                "fecha": "Mon, 30 Nov 2026 03:00:40 GMT",
+                "titulo_original": "Sudan: Adlan Yousif - the Sudanese Sculptor Turning 'Iron of Tragedy' Into Global Portraits of Resilience",
+                "tags": [
+                  "#Letras",
+                  "#CulturaEntretenimiento",
+                  "#ÁfricaOriental",
+                  "#Sudán"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Sudán",
+                "coincidencias_count": 2
               }
             ],
             "estado": "OK",
@@ -2009,48 +1993,52 @@
             "perfil": "Regional / Negocios e Internacional",
             "noticias": [
               {
-                "titulo": "Extranjeros en Shenzhen: los forasteros dentro de la ciudad hipermoderna de China",
-                "url": "https://www.scmp.com/news/china/politics/article/3376174/foreigners-shenzhen-outsiders-inside-chinas-hyper-modern-city",
-                "resumen": "Después de 15 años en China, el empresario Yoann Boudou sigue siendo muy francés. Bebe un espresso doble por las mañanas, sin aderezos extravagantes. En su Tim Hortons habitual de Shenzhen, el barista ha creado esta opción en el ordenador sólo para él. Pero también es muy chino.",
-                "fecha": "Sun, 29 Nov 2026 11:00:16 +0000",
-                "titulo_original": "Foreigners in Shenzhen: the outsiders inside China’s hyper-modern city",
+                "titulo": "Madre arrestada después de que su hijo presuntamente obligara a mendigar por cristales rotos de 2.160 dólares de Hong Kong",
+                "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376299/mother-arrested-after-son-allegedly-made-beg-over-hk2160-broken-crystals",
+                "resumen": "Una madre de Hong Kong ha sido arrestada bajo sospecha de malos tratos infantiles después de supuestamente obligar a su hijo de 11 años a mendigar en Causeway Bay para recaudar dinero para adornos de cristal que había roto en unos grandes almacenes de lujo. El caso salió a la luz luego de que circularan videos en internet que muestran",
+                "fecha": "Mon, 30 Nov 2026 09:31:24 +0000",
+                "titulo_original": "Mother arrested after son allegedly made to beg over HK$2,160 broken crystals",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Se produce un gran incendio en un almacén en Tsing Yi de Hong Kong",
-                "url": "https://www.scmp.com/news/hong-kong/society/article/3376187/large-fire-breaks-out-warehouse-hong-kongs-tsing-yi",
-                "resumen": "Se ha producido un gran incendio en un almacén de láminas de hojalata en el barrio Tsing Yi de Hong Kong, provocando columnas de espeso humo negro hacia el cielo. La policía recibió numerosos informes a las 17:36 del domingo de que se había producido un incendio en un almacén perteneciente a una empresa de logística en Tsing Yi.",
-                "fecha": "Sun, 29 Nov 2026 10:49:56 +0000",
-                "titulo_original": "Large fire breaks out at warehouse in Hong Kong’s Tsing Yi",
+                "titulo": "Una interfaz cerebro-computadora en chino ayuda a un paciente con ELA a \"hablar\" en tiempo real",
+                "url": "https://www.scmp.com/business/article/3376249/chinese-language-brain-computer-interface-helps-als-patient-speak-real-time",
+                "resumen": "China’s best-known amyotrophic lateral sclerosis (ALS) patient, Cai Lei, former vice-president of e-commerce giant JD.com, has lived with the disease for seven years since his diagnosis. Ahora paralizado e incapaz de hablar, se ha convertido en uno de los defensores más destacados del país.",
+                "fecha": "Mon, 30 Nov 2026 09:00:11 +0000",
+                "titulo_original": "Chinese-language brain-computer interface helps ALS patient ‘speak’ in real time",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Cómo los Emiratos Árabes Unidos desafían y se asocian con China en la carrera portuaria de alto riesgo en África",
-                "url": "https://www.scmp.com/news/china/diplomacy/article/3376175/how-uae-both-challenging-and-partnering-china-africas-high-stakes-port-race",
-                "resumen": "Cuando el portacontenedores Celsius Edinburgh zarpe de Shanghai a África esta semana, lanzará el nuevo servicio semanal \"Enlace China-África\" ​​de DP World, con sede en Dubai, que conectará Shanghai, Ningbo y Nansha con Dar es Salaam y Maputo. Aunque esto pueda parecer una expansión rutinaria",
-                "fecha": "Sun, 29 Nov 2026 10:00:11 +0000",
-                "titulo_original": "How the UAE is both challenging and partnering China in Africa’s high-stakes port race",
+                "titulo": "Hong Kong establece directrices sobre cómo evaluar y tratar las enfermedades cardiovasculares",
+                "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3376281/hong-kong-healthcare-body-issues-clinical-guidelines-cardiovascular-disease",
+                "resumen": "Un organismo sanitario de Hong Kong respaldado por el gobierno ha publicado dos directrices clínicas sobre enfermedades cardiovasculares para ayudar a los pacientes a comprender mejor sus riesgos y, al mismo tiempo, proporcionar a los profesionales sanitarios referencias para la toma de decisiones. El Instituto para el Avance Médico y CLI",
+                "fecha": "Mon, 30 Nov 2026 08:57:19 +0000",
+                "titulo_original": "Hong Kong sets guidelines on how to assess and treat cardiovascular disease",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Los “limpiadores de secuelas” de China ven un aumento en las muertes solitarias de personas mayores; Sombría tendencia se extiende a los jóvenes",
-                "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376164/china-aftermath-cleaners-see-rise-lonely-deaths-seniors-grim-trend-spreads-youth",
-                "resumen": "En China, una profesión de limpieza especializada ha atraído cada vez más atención en los últimos años en medio del aumento de personas que viven solas. Conocida como “limpieza de traumas” o “limpieza de secuelas”, la profesión ha surgido en China en los últimos años. Estos limpiadores generalmente se llaman en",
-                "fecha": "Sun, 29 Nov 2026 10:00:09 +0000",
-                "titulo_original": "China ‘aftermath cleaners’ see rise in lonely deaths of seniors; grim trend spreads to youth",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "titulo": "Cómo Hong Kong puede agregar valor empresarial en la era de la IA agente",
+                "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3375935/how-hong-kong-can-add-business-value-age-agentic-ai",
+                "resumen": "Cuando los líderes de Asia y el Pacífico se reunieron al otro lado de la frontera en Shenzhen, la inteligencia artificial era el tema que nadie podía evitar. El presidente de Corea del Sur llamó la atención sobre las fábricas de Shenzhen impulsadas por IA. El primer ministro de Australia habló del potencial transformador de la IA y de la",
+                "fecha": "Mon, 30 Nov 2026 08:30:11 +0000",
+                "titulo_original": "How Hong Kong can add business value in the age of agentic AI",
+                "tags": [
+                  "#DeepTech",
+                  "#InteligenciaArtificial",
+                  "#Innovación"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
+                "coincidencias_count": 2
               }
             ],
             "estado": "OK",
@@ -2071,9 +2059,9 @@
                   "#InteligenciaArtificial",
                   "#Innovación"
                 ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "tema_repetido": true,
+                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
+                "coincidencias_count": 2
               },
               {
                 "titulo": "La reunión conmemorativa del Día de la Libertad de Sudáfrica revela su búsqueda de dignidad y gobernanza inclusiva en la era posterior al apartheid",
@@ -2100,7 +2088,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Accidente Ferroviario / Red de Transporte",
-                "coincidencias_count": 4
+                "coincidencias_count": 6
               },
               {
                 "titulo": "Experto chino critica la afirmación del canciller filipino de que la delimitación entre Japón y Filipinas \"no tiene nada que ver\" con China y advierte que la medida sirve para propósitos ulteriores más allá de las conversaciones bilaterales.",
@@ -2135,7 +2123,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 9
+                "coincidencias_count": 2
               },
               {
                 "titulo": "El fracaso de Estados Unidos en nombrar embajador australiano es un \"insulto diplomático\": ex viceprimer ministro",
@@ -2177,7 +2165,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Accidente Ferroviario / Red de Transporte",
-                "coincidencias_count": 4
+                "coincidencias_count": 6
               }
             ],
             "estado": "OK",
