@@ -1,5 +1,5 @@
 {
-  "fechaGeneracion": "2026-12-07T08:56:23.939Z",
+  "fechaGeneracion": "2026-12-07T08:58:13.645Z",
   "fuentesConfig": {
     "ES": {
       "nombre": "España",
@@ -207,31 +207,30 @@
     }
   },
   "noticiasHoy": {
-    "fecha": "2026-12-06",
-    "timestamp": "2026-12-06 14:37:18",
+    "fecha": "2026-12-07",
+    "timestamp": "2026-12-07 08:55:57",
     "analisisEspana": {
-      "porcentaje_domestico": "75% Enfoque Doméstico",
+      "porcentaje_domestico": "83% Enfoque Doméstico",
       "monotema": {
-        "titulo": "Agenda Fragmentada (Sin Monotema Hegemónico • 21% Máximo)",
-        "descripcion": "Dispersión informativa en las 6 cabeceras: la atención se reparte de forma dividida entre 'Elecciones y Pugna Institucional EE.UU.' (5 titulares) y 'AlbertoNúñezFeijóo' (3 aperturas), sin un relato único unánime."
+        "titulo": "Agenda Fragmentada (Sin Monotema Hegemónico • 8% Máximo)",
+        "descripcion": "Dispersión informativa en las 6 cabeceras: la atención se reparte de forma dividida entre 'AlbertoNúñezFeijóo' (2 titulares) y 'Conflicto Oriente Medio (Gaza / Líbano)' (2 aperturas), sin un relato único unánime."
       },
       "polarizacion": {
-        "titulo": "Divergencia de Agenda: Foco Editorial Escindido",
-        "descripcion": "Fractura de selección de apertura: mientras la prensa progresista (El País, elDiario.es) vuelca su portada en 'Elecciones y Pugna Institucional EE.UU.' (3 de 8 titulares), las cabeceras conservadoras (El Mundo, ABC) priorizan 'AlbertoNúñezFeijóo' (2 aperturas), reflejando dos jerarquías informativas contrapuestas."
+        "titulo": "Fractura de Encuadre en torno a 'AlbertoNúñezFeijóo'",
+        "descripcion": "Contraste editorial directo ante el mismo suceso: mientras cabeceras conservadoras (El Mundo, ABC) titulan con foco en 'Las 93 exigencias de Feijóo a Sánchez para el traspaso de po...', los medios progresistas (El País, elDiario.es) replantean el relato destacando 'Feijóo presiona a Abascal para formar una coalición mientras...'."
       },
       "contraste": {
-        "titulo": "Eclipsamiento por Foco Local (75% Doméstico)",
-        "descripcion": "El predominio de la controversia política y social interna relega a un segundo plano acontecimientos internacionales de primer orden cubiertos en el resto del mundo, como Conflicto Oriente Medio (Gaza / Líbano) y Guerra Ucrania / Rusia / Frente Oriental."
+        "titulo": "Eclipsamiento por Foco Local (83% Doméstico)",
+        "descripcion": "El predominio de la controversia política y social interna relega a un segundo plano acontecimientos internacionales de primer orden cubiertos en el resto del mundo, como Guerra Ucrania / Rusia / Frente Oriental y África."
       }
     },
     "puntosCiegos": [
       {
         "id": "PC-01",
-        "titulo": "Conflicto Oriente Medio (Gaza / Líbano)",
-        "titular_noticia": "En directo: Hamás confirma la muerte de su jefe militar en un ataque israelí en Gaza",
-        "impacto": "Asimetría informativa: Mientras 10 cabeceras internacionales en DE, EU, FR, UK, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
+        "titulo": "Guerra Ucrania / Rusia / Frente Oriental",
+        "titular_noticia": "“La guerra en Ucrania agrava las secuelas demográficas del colapso de la URSS, mientras Vladimir Putin pretende borrar sus huellas”",
+        "impacto": "Asimetría informativa: Mientras 8 cabeceras internacionales en EU, FR, UK, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
         "bloques_afectados": [
-          "DE",
           "EU",
           "FR",
           "UK",
@@ -240,24 +239,24 @@
       },
       {
         "id": "PC-02",
-        "titulo": "Guerra Ucrania / Rusia / Frente Oriental",
-        "titular_noticia": "El jefe del MI6 advierte sobre las mentiras rusas armadas impulsadas por la IA durante un año electoral clave",
-        "impacto": "Asimetría informativa: Mientras 6 cabeceras internacionales en EU, LATAM, UK, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
+        "titulo": "África",
+        "titular_noticia": "El arresto del jefe de una reserva de vida silvestre genera un debate sobre la conservación en Kenia",
+        "impacto": "Asimetría informativa: Mientras 5 cabeceras internacionales en AFRICA, UK priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
         "bloques_afectados": [
-          "EU",
-          "LATAM",
-          "UK",
-          "US"
+          "AFRICA",
+          "UK"
         ]
       },
       {
         "id": "PC-03",
-        "titulo": "África",
-        "titular_noticia": "El arresto del jefe de una reserva de vida silvestre genera un debate sobre la conservación en Kenia",
-        "impacto": "Asimetría informativa: Mientras 3 cabeceras internacionales en AFRICA, UK priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
+        "titulo": "Manifestaciones y Protestas Sociales",
+        "titular_noticia": "Manifestantes opositores exigen a Sheinbaum una renovación del INE para las elecciones de 2027",
+        "impacto": "Asimetría informativa: Mientras 4 cabeceras internacionales en AFRICA, CHINA, DE, FR priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
         "bloques_afectados": [
           "AFRICA",
-          "UK"
+          "CHINA",
+          "DE",
+          "FR"
         ]
       }
     ],
@@ -271,68 +270,68 @@
             "perfil": "Centro-Izquierda / Generalista",
             "noticias": [
               {
-                "titulo": "Última hora de la actualidad política, en directo | Feijóo, sobre un Gobierno con Vox: “Una coalición bien acordada da estabilidad a la nación”",
-                "url": "https://elpais.com/espana/2026-12-06/ultima-hora-de-la-actualidad-politica-en-directo.html",
-                "resumen": "Sánchez afirma que el futuro Ejecutivo “encuentra un país mucho mejor” que el que él recibió | Armengol reivindica la Constitución como el mayor “éxito colectivo” de España",
-                "fecha": "Sun, 06 Dec 2026 14:27:38 GMT",
-                "titulo_original": "Última hora de la actualidad política, en directo | Feijóo, sobre un Gobierno con Vox: “Una coalición bien acordada da estabilidad a la nación”",
+                "titulo": "Feijóo presiona a Abascal para formar una coalición mientras Vox guarda sus cartas",
+                "url": "https://elpais.com/espana/2026-12-07/feijoo-presiona-a-abascal-para-formar-una-coalicion-mientras-vox-guarda-sus-cartas.html",
+                "resumen": "El líder del PP se implica en primera persona en la negociación con la extrema derecha, que evita desvelar de momento la fórmula con la que apoyará a los populares",
+                "fecha": "Mon, 07 Dec 2026 04:30:01 GMT",
+                "titulo_original": "Feijóo presiona a Abascal para formar una coalición mientras Vox guarda sus cartas",
                 "tags": [
                   "#España",
-                  "#CongresoDiputados",
-                  "#Psoe",
-                  "#PedroSánchez"
+                  "#AlbertoNúñezFeijóo",
+                  "#Vox",
+                  "#Pp"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "CongresoDiputados",
-                "coincidencias_count": 2
+                "cluster_tema": "AlbertoNúñezFeijóo",
+                "coincidencias_count": 4
               },
               {
-                "titulo": "Armengol apela al espíritu de 1977 para equipararlo al nuevo “cambio de ciclo” libre y legítimo",
-                "url": "https://elpais.com/espana/2026-12-06/armengol-apela-al-espiritu-de-1977-para-equipararlo-al-nuevo-cambio-de-ciclo-libre-y-legitimo.html",
-                "resumen": "Feijóo llega tarde a la celebración del 48 aniversario de la Constitución, de la que se ausenta Santiago Abascal",
-                "fecha": "Sun, 06 Dec 2026 12:28:28 GMT",
-                "titulo_original": "Armengol apela al espíritu de 1977 para equipararlo al nuevo “cambio de ciclo” libre y legítimo",
-                "tags": [
-                  "#España",
-                  "#CongresoDiputados",
-                  "#MesaCongreso",
-                  "#Constitución"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "CongresoDiputados",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”",
-                "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/sanchez-garantiza-un-traspaso-ejemplar-y-reivindica-su-legado-a-lo-largo-de-estos-anos-espana-ha-mejorado.html",
-                "resumen": "El presidente del Gobierno en funciones reaparece en el Congreso tras dejar la dirección del PSOE para reivindicar sus ocho años y medio en La Moncloa",
-                "fecha": "Sun, 06 Dec 2026 11:48:54 GMT",
-                "titulo_original": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”",
+                "titulo": "La derechización ideológica: así es el viraje silencioso que ha impulsado al PP y a Vox",
+                "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/la-derechizacion-ideologica-asi-es-el-viraje-silencioso-que-ha-impulsado-al-pp-y-a-vox.html",
+                "resumen": "Las encuestas muestran un avance de las opiniones derechistas en asuntos clave del debate político. “Los cambios culturales son lentos y no lo abarcan todo, pero es evidente que ha habido un desplazamiento”, resume el sociólogo Paco Camas",
+                "fecha": "Mon, 07 Dec 2026 04:30:01 GMT",
+                "titulo_original": "La derechización ideológica: así es el viraje silencioso que ha impulsado al PP y a Vox",
                 "tags": [
                   "#EleccionesGenerales",
                   "#GobiernoEspaña",
                   "#CongresoDiputados",
                   "#Senado"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
-                "titulo": "Qué dirá la historia sobre Pedro Sánchez",
-                "url": "https://elpais.com/ideas/2026-12-06/que-dira-la-historia-sobre-pedro-sanchez.html",
-                "resumen": "Ha sido un dirigente controvertido como pocos. Erigido en monigote por sus adversarios políticos y en héroe de las remontadas para los suyos, ha protagonizado un periodo marcado por la pandemia, los avances sociales, la corrupción y la polarización. Siete historiadores con distin",
-                "fecha": "Sun, 06 Dec 2026 04:30:00 GMT",
-                "titulo_original": "Qué dirá la historia sobre Pedro Sánchez",
+                "titulo": "Sito Miñanco: lo dejo cuando quiera",
+                "url": "https://elpais.com/espana/2026-12-07/sito-minanco-lo-dejo-cuando-quiera.html",
+                "resumen": "El narco más poderoso de la historia de España esperaba un sábado por la tarde, en chándal, una planeadora cargada con más de cinco toneladas de cocaína en un astillero de Galicia",
+                "fecha": "Mon, 07 Dec 2026 04:30:01 GMT",
+                "titulo_original": "Sito Miñanco: lo dejo cuando quiera",
                 "tags": [
-                  "#PedroSánchez",
-                  "#EleccionesGenerales",
-                  "#Política",
-                  "#Historia"
+                  "#España",
+                  "#Narcotráfico",
+                  "#Narcotraficantes",
+                  "#Galicia"
+                ],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+                "url": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
+                "resumen": "El exjefe del Estado Mayor comunica al presidente, horas antes de concluir el plazo, la formación de un Ejecutivo en minoría “de emergencia”. Cuenta con el apoyo árabe para la investidura y buscará “ampliarlo desde una posición de estabilidad y fuerza”",
+                "fecha": "Sun, 06 Dec 2026 21:06:12 GMT",
+                "titulo_original": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+                "tags": [
+                  "#GadiEisenkot​",
+                  "#Israel",
+                  "#Elecciones",
+                  "#JudaísmoOrtodoxo"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Crisis Institucional y Poder Judicial",
-                "coincidencias_count": 4
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
+                "coincidencias_count": 8
               }
             ],
             "estado": "OK",
@@ -343,11 +342,11 @@
             "perfil": "Centro-Derecha / Generalista",
             "noticias": [
               {
-                "titulo": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
-                "url": "https://www.elmundo.es/espana/2026/12/06/6b1562b5fc6c8323778b4577.html",
-                "resumen": "Feijóo asegura que los equipos negociadores están comenzando ya a elaborar \"un texto\" con las medidas, pero sin repartir aún los sillones Leer",
-                "fecha": "Sun, 06 Dec 2026 14:37:49 +0100",
-                "titulo_original": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
+                "titulo": "Las 93 exigencias de Feijóo a Sánchez para el traspaso de poderes: no tocar el Estado, no indultar y una radiografía total de las cuentas",
+                "url": "https://www.elmundo.es/espana/2026/12/06/6b159cebe4d4d803488b457c.html",
+                "resumen": "EL MUNDO accede al documento que ha enviado el PP a Moncloa, en el que le reclama que no contrate, que no haga operaciones desde la SEPI y que le entregue toda la información presupuestaria Leer",
+                "fecha": "Sun, 06 Dec 2026 22:30:40 +0100",
+                "titulo_original": "Las 93 exigencias de Feijóo a Sánchez para el traspaso de poderes: no tocar el Estado, no indultar y una radiografía total de las cuentas",
                 "tags": [
                   "#España",
                   "#JuanmaLamet",
@@ -356,48 +355,47 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "AlbertoNúñezFeijóo",
-                "coincidencias_count": 2
+                "coincidencias_count": 4
               },
               {
-                "titulo": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
-                "url": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html",
-                "resumen": "Los líderes del PP y Vox han designado a sus equipos negociadores para pactar un programa de Gobierno. En el partido de Feijóo hay optimismo sobre un Gobierno de coalición, pero los de Abascal son más cautos. Leer",
-                "fecha": "Sat, 05 Dec 2026 22:50:59 +0100",
-                "titulo_original": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
+                "titulo": "Feijóo quiere llegar a Moncloa rápido en enero para dirigir a tiempo el cierre contable de 2026 y corregir 'ingeniería' de Sánchez",
+                "url": "https://www.elmundo.es/economia/2026/12/06/6b159ccdfc6c83a9158b4590.html",
+                "resumen": "El PP quiere pilotar los \"ajustes\" en las cuentas que aún se pueden hacer el mes próximo con cargo al año final del actual Gobierno Leer",
+                "fecha": "Sun, 06 Dec 2026 22:30:22 +0100",
+                "titulo_original": "Feijóo quiere llegar a Moncloa rápido en enero para dirigir a tiempo el cierre contable de 2026 y corregir 'ingeniería' de Sánchez",
+                "tags": [
+                  "#Nlpremium",
+                  "#CarlosSegovia"
+                ],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Francisco de la Torre: \"Las cuentas no permiten bajadas masivas de impuestos sin que se note en el déficit público\"",
+                "url": "https://www.elmundo.es/economia/2026/12/06/6b15ad63e4d4d8b66e8b4583.html",
+                "resumen": "El inspector de Hacienda y ex presidente de la Comisión de Presupuestos califica como \"terrorífico\" el panorama al que se enfrentará el equipo que prepare los primeros Presupuestos en cuatro años Leer",
+                "fecha": "Sun, 06 Dec 2026 22:21:22 +0100",
+                "titulo_original": "Francisco de la Torre: \"Las cuentas no permiten bajadas masivas de impuestos sin que se note en el déficit público\"",
+                "tags": [
+                  "#Fondo",
+                  "#CésarUrrutia"
+                ],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Anticorrupción pide a la Audiencia que ordene al juez investigar a Zapatero por malversación con las joyas",
+                "url": "https://www.elmundo.es/espana/2026/12/06/6b1586ede9cf4a66198b4570.html",
+                "resumen": "El Ministerio Público se adhiere al recurso de apelación presentado por la acusación popular y rebate la tesis defendida por el instructor de Plus Ultra Leer",
+                "fecha": "Sun, 06 Dec 2026 22:30:33 +0100",
+                "titulo_original": "Anticorrupción pide a la Audiencia que ordene al juez investigar a Zapatero por malversación con las joyas",
                 "tags": [
                   "#España",
-                  "#LucíaMéndez",
-                  "#AlbertoNúñezFeijóo",
-                  "#SantiagoAbascalConde"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "AlbertoNúñezFeijóo",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Feijóo aboga por un \"Gobierno de coalición consolidado\" que dé \"estabilidad\" a la nación y Sánchez se despide reivindicando el país que deja a su sucesor",
-                "url": "https://www.elmundo.es/espana/2026/12/06/6b152839e4d4d80f3d8b45a3.html",
-                "resumen": "El líder de los 'populares' ha llegado con retraso al Congreso por la cancelación de su vuelo desde A Coruña. El presidente en funciones le ha saludado brevemente y ambos han acordado verse \"un día de estos\" Leer",
-                "fecha": "Sun, 06 Dec 2026 14:38:30 +0100",
-                "titulo_original": "Feijóo aboga por un \"Gobierno de coalición consolidado\" que dé \"estabilidad\" a la nación y Sánchez se despide reivindicando el país que deja a su sucesor",
-                "tags": [
-                  "#España",
-                  "#CongresoDiputados",
-                  "#FrancinaArmengol",
-                  "#MarisaCruz"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "Pedro Sánchez, un presidente silente",
-                "url": "https://www.elmundo.es/espana/2026/12/06/6b155a8afc6c8318048b458d.html",
-                "resumen": "El presidente del Gobierno en funciones aguanta ante la prensa sin responder a sus preguntas. No quiere interferir ni en el PSOE ni en el traspaso de poderes Leer",
-                "fecha": "Sun, 06 Dec 2026 13:58:09 +0100",
-                "titulo_original": "Pedro Sánchez, un presidente silente",
-                "tags": [
-                  "#RaúlPiña"
+                  "#ÁngelaMartialay",
+                  "#JoséLuisRodríguez",
+                  "#Psoe"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -412,22 +410,26 @@
             "perfil": "Conservador / Tradicional",
             "noticias": [
               {
-                "titulo": "«Mi nombre es lo único que me queda y también quieren quitármelo»",
-                "url": "https://www.abc.es/internacional/nombre-unico-queda-quieren-quitarmelo-20261206012051-nt.html",
-                "resumen": "La lista de restricciones que los talibanes han impuesto sobre las mujeres afganas es tan larga como despreciable. Comenzaron con la educación: impidieron que las alumnas de sexto curso en adelante regresaran a las aulas. Suspendieron también la formación universitaria para las m",
-                "fecha": "Sun, 06 Dec 2026 15:21:46 +0100",
-                "titulo_original": "«Mi nombre es lo único que me queda y también quieren quitármelo»",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "titulo": "Eisenkot forma un «gobierno de emergencia» en Israel para desalojar a Netanyahu",
+                "url": "https://www.abc.es/internacional/eisenkot-anuncia-formara-gobierno-israel-desalojar-netanyahu-20261206203241-nt.html",
+                "resumen": "«Señor presidente, tengo el honor de informarle de que he decidido presentar ante la Knesset, para su aprobación, el 38.º Gobierno del Estado de Israel», trasladó este domingo por la noche el líder opositor Gadi Eisenkot a Isaac Herzog, según un comunicado difundido por el partid",
+                "fecha": "Mon, 07 Dec 2026 09:41:39 +0100",
+                "titulo_original": "Eisenkot forma un «gobierno de emergencia» en Israel para desalojar a Netanyahu",
+                "tags": [
+                  "#OrienteMedio",
+                  "#Geopolítica",
+                  "#Seguridad"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
+                "coincidencias_count": 8
               },
               {
-                "titulo": "Feijóo prioriza la coalición con Vox y quiere cerrar el programa de Gobierno antes del 23 de diciembre",
-                "url": "https://www.abc.es/espana/feijoo-prioriza-coalicion-vox-asume-investidura-despues-20261206141923-nt.html",
-                "resumen": "PP y Vox negocian ya un texto común que acabe traduciéndose en el programa del próximo Gobierno. El objetivo es que ese primer acuerdo programático esté listo para el día 23 de diciembre, cuando se constituyan las Cortes Generales. Las presidencias del Congreso y el Senado serán ",
-                "fecha": "Sun, 06 Dec 2026 15:21:23 +0100",
-                "titulo_original": "Feijóo prioriza la coalición con Vox y quiere cerrar el programa de Gobierno antes del 23 de diciembre",
+                "titulo": "Ángel Gabilondo, 77 años: «Desayuno café con leche, pan tostado con aceite y un zumo de naranja»",
+                "url": "https://www.abc.es/gente/angel-gabilondo-desayuno-cafe-leche-poquito-aceite-naranja-20261207080000-nt.html",
+                "resumen": "Ángel Gabilondo concluyó su mandato como Defensor del Pueblo el pasado 18 de noviembre de 2026, al cumplirse cinco años desde que tomó posesión del cargo el 18 de noviembre de 2021, tras obtener el respaldo mayoritario del Congreso de los Diputados.Gabilondo accedió a la instituc",
+                "fecha": "Mon, 07 Dec 2026 09:33:29 +0100",
+                "titulo_original": "Ángel Gabilondo, 77 años: «Desayuno café con leche, pan tostado con aceite y un zumo de naranja»",
                 "tags": [
                   "#EEUU",
                   "#Elecciones",
@@ -435,25 +437,25 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
+                "coincidencias_count": 4
               },
               {
-                "titulo": "La número dos de Interior defiende que actuó «con responsabilidad» en la invasión de Ceuta",
-                "url": "https://www.abc.es/espana/baleares/aina-calvo-defiende-actuo-responsabilidad-invasion-ceuta-20261206150527-nt.html",
-                "resumen": "La secretaria de Estado de Seguridad, Aina Calvo, ha elegido la celebración del Día de la Constitución en Palma para romper su silencio tras ser citada como investigada por la Audiencia Nacional en la causa que indaga la gestión del Ministerio del Interior durante la entrada masi",
-                "fecha": "Sun, 06 Dec 2026 15:16:33 +0100",
-                "titulo_original": "La número dos de Interior defiende que actuó «con responsabilidad» en la invasión de Ceuta",
+                "titulo": "Libertad para el líder de Blocus tras un mes en la cárcel: la juez no ve riesgo de fuga",
+                "url": "https://www.abc.es/espana/comunidad-valenciana/juez-deja-libertad-lider-blocus-mes-despues-20261207090755-nt.html",
+                "resumen": "El Juzgado de instrucción de Torrent (Valencia) ha decretado libertad provisional para el joven de 20 años autoproclamado fundador y líder del movimiento Blocus en España, que bajo convocatorias juveniles a través de redes sociales promovía realizar saqueos y actos violentos por ",
+                "fecha": "Mon, 07 Dec 2026 09:26:23 +0100",
+                "titulo_original": "Libertad para el líder de Blocus tras un mes en la cárcel: la juez no ve riesgo de fuga",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Nadal, sobre la crianza de sus hijos: «Quiero que disfruten del lado competitivo del deporte»",
-                "url": "https://www.abc.es/gente/rafa-nadal-sobre-crianza-dos-hijos-quiero-20261206145929-nt.html",
-                "resumen": "Hace ya más de dos años desde que Rafa Nadal decidiera colgar la raqueta tras una carrera digna de una leyenda absoluta del tenis. Después de años luchando contra las lesiones y los problemas musculares, el español se despidió ovacionado en la Copa Davis que se celebró en Málaga ",
-                "fecha": "Sun, 06 Dec 2026 15:09:08 +0100",
-                "titulo_original": "Nadal, sobre la crianza de sus hijos: «Quiero que disfruten del lado competitivo del deporte»",
+                "titulo": "La viuda de Shinzo Abe: «No he perdonado al asesino de mi marido, pero tampoco guardo rencor»",
+                "url": "https://www.abc.es/internacional/viuda-shinzo-abe-perdonado-asesino-marido-tampoco-20261206012011-nt.html",
+                "resumen": "Reza la antigua máxima que detrás de todo gran hombre hay una gran mujer. En este caso es esa mujer, Akie Abe (Tokio, 1962), quien está delante del hombre que hubo, Shinzo Abe, protegiendo el legado del estadista esencial del Japón de posguerra. Cuatro años después de su traumáti",
+                "fecha": "Mon, 07 Dec 2026 09:04:33 +0100",
+                "titulo_original": "La viuda de Shinzo Abe: «No he perdonado al asesino de mi marido, pero tampoco guardo rencor»",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -468,66 +470,68 @@
             "perfil": "Izquierda Progresista / Digital",
             "noticias": [
               {
-                "titulo": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: \"Espero que sí\"",
-                "url": "https://www.eldiario.es/politica/feijoo-confia-cerrar-acuerdo-programatico-gobierno-vox-nochebuena-espero-si_1_13720118.html",
-                "resumen": "El líder del PP sostiene que \"una coalición\" da \"teóricamente más estabilidad\" a un Ejecutivo, que \"no se ha hablado de cargos\" y de la dificultad de \"cruzar dos culturas\" políticas diferentes Feijóo responde a Abascal con sus prioridades y le advierte de que el PP tiene “el 72% ",
-                "fecha": "Sun, 06 Dec 2026 12:31:50 +0000",
-                "titulo_original": "Feijóo confía en cerrar un acuerdo programático de Gobierno con Vox antes de Nochebuena: \"Espero que sí\"",
+                "titulo": "Una justicia (todavía más) a la derecha",
+                "url": "https://www.eldiario.es/politica/justicia-todavia-derecha_1_13716123.html",
+                "resumen": "Feijóo promete una reforma legal para que los jueces elijan directamente a 12 de los 20 vocales del Poder Judicial, como ocurrió en 1980 cuando candidatos conservadores coparon todos los puestos El Supremo corrige por segunda vez al Poder Judicial por nombrar a un juez con menos ",
+                "fecha": "Sun, 06 Dec 2026 21:35:27 +0000",
+                "titulo_original": "Una justicia (todavía más) a la derecha",
                 "tags": [
-                  "#AlbertoNúñezFeijóo",
+                  "#CgpjConsejoGeneral",
                   "#PpPartidoPopular",
-                  "#SantiagoAbascal",
-                  "#Vox"
+                  "#AlbertoNúñezFeijóo",
+                  "#MarianoRajoy"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "AlbertoNúñezFeijóo",
-                "coincidencias_count": 2
+                "cluster_tema": "Crisis Institucional y Poder Judicial",
+                "coincidencias_count": 5
               },
               {
-                "titulo": "Sánchez saluda a Feijóo en el Congreso: \"Nos vemos uno de estos días\"",
-                "url": "https://www.eldiario.es/politica/sanchez-defiende-orgullo-legado-feijoo-encontrar-pais-mejor_1_13720025.html",
-                "resumen": "El presidente del Gobierno en funciones promete antes del acto institucional del Día de la Constitución que la \"transición\" de poderes será \"ejemplar, como corresponde a la democracia española\", y le ofrece una cita al próximo jefe del Ejecutivo Armengol se despide como president",
-                "fecha": "Sun, 06 Dec 2026 11:32:23 +0000",
-                "titulo_original": "Sánchez saluda a Feijóo en el Congreso: \"Nos vemos uno de estos días\"",
+                "titulo": "Sánchez da el relevo del poder a Feijóo en el Congreso con la ausencia de Abascal",
+                "url": "https://www.eldiario.es/politica/sanchez-da-relevo-feijoo-congreso-ausencia-abascal_1_13720229.html",
+                "resumen": "El presidente en funciones, que asegura dejar “un país mejor”, cita a verse “un día de estos” al líder del PP, que prefiere un gobierno de coalición con Vox que “dé estabilidad” y espera tener cerrado el acuerdo programático antes de Navidad Feijóo confía en cerrar un acuerdo pro",
+                "fecha": "Sun, 06 Dec 2026 21:35:27 +0000",
+                "titulo_original": "Sánchez da el relevo del poder a Feijóo en el Congreso con la ausencia de Abascal",
                 "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
+                  "#PedroSánchez",
+                  "#AlbertoNúñezFeijóo",
+                  "#GobiernoCoalición",
+                  "#Vox"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
+                "coincidencias_count": 4
               },
               {
-                "titulo": "Cómo quedarían los parlamentos autonómicos si se repitieran los resultados de las elecciones generales",
-                "url": "https://www.eldiario.es/politica/quedarian-parlamentos-autonomicos-si-repitieran-resultados-elecciones-generales_1_13714861.html",
-                "resumen": "Realizamos una simulación con los datos del 29 de noviembre, pero debe tenerse en cuenta que en las comunidades se vota en clave distinta y que no se incluyen factores como los cambios de participación El PSOE se juega tres gobiernos autonómicos en las elecciones de mayo y evitar",
-                "fecha": "Sat, 05 Dec 2026 20:51:47 +0000",
-                "titulo_original": "Cómo quedarían los parlamentos autonómicos si se repitieran los resultados de las elecciones generales",
+                "titulo": "Recortes, segregación y concertada: las pistas del PP para la Educación que viene",
+                "url": "https://www.eldiario.es/sociedad/recortes-segregacion-concertada-pistas-pp-educacion-viene_1_13714028.html",
+                "resumen": "El partido apuesta por una Selectividad común que no puede hacer y por blindar la escuela concertada, lo que elevará la discriminación del alumnado, mientras hace ruido con el \"adoctrinamiento\" o el uso del español como lengua vehicular para tapar unos probables recortes Los 14 a",
+                "fecha": "Sun, 06 Dec 2026 21:35:28 +0000",
+                "titulo_original": "Recortes, segregación y concertada: las pistas del PP para la Educación que viene",
                 "tags": [
-                  "#EleccionesGenerales2026",
+                  "#EducaciónPública",
+                  "#Elecciones",
                   "#PpPartidoPopular",
                   "#Vox"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Elecciones",
+                "coincidencias_count": 6
+              },
+              {
+                "titulo": "La invitación de Otegi a una cumbre de las izquierdas en enero siembra dudas en el Frente Amplio",
+                "url": "https://www.eldiario.es/politica/invitacion-otegi-cumbre-izquierdas-enero-siembra-dudas-frente-amplio_1_13716981.html",
+                "resumen": "Los Comuns y Movimiento Sumar confirman que acudirán a la reunión, pero a IU y Más Madrid les suscita dudas y decidirán en reuniones de sus direcciones en los próximos días. Adelante Andalucía y Chunta ya han rechazado la invitación, y Ara Més o ERC sí estarán Belarra anuncia que",
+                "fecha": "Sun, 06 Dec 2026 21:35:29 +0000",
+                "titulo_original": "La invitación de Otegi a una cumbre de las izquierdas en enero siembra dudas en el Frente Amplio",
+                "tags": [
+                  "#Amplio",
+                  "#AdaColau",
+                  "#IuIzquierdaUnida",
+                  "#Madrid"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
-              },
-              {
-                "titulo": "Armengol se despide como presidenta del Congreso: \"No hay democracia que se sostenga con el rechazo y la exclusión\"",
-                "url": "https://www.eldiario.es/politica/armengol-despide-presidenta-congreso-no-hay-democracia-sostenga-rechazo-exclusion_1_13720005.html",
-                "resumen": "La presidenta del Congreso destaca el \"cambio de ciclo\" decidido en las urnas el pasado 29 de noviembre, felicita a la nueva mayoría parlamentaria y hace balance de una etapa con 80 iniciativas aprobadas y dos reformas constitucionales. 'La España que viene', un especial de elDia",
-                "fecha": "Sun, 06 Dec 2026 11:25:32 +0000",
-                "titulo_original": "Armengol se despide como presidenta del Congreso: \"No hay democracia que se sostenga con el rechazo y la exclusión\"",
-                "tags": [
-                  "#FrancinaArmengol",
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
               }
             ],
             "estado": "OK",
@@ -538,60 +542,48 @@
             "perfil": "Digital / Investigación",
             "noticias": [
               {
-                "titulo": "Un incendio calcina por completo una vivienda de madera en Piloña (Asturias) sin causar heridos",
-                "url": "https://www.elconfidencial.com/espana/2026-12-06/incendio-vivienda-miyares-pilona-1tna-1tps_4479643/",
-                "resumen": "Las llamas destruyeron por completo la casa y obligaron a desplegar efectivos de varios parques, aunque no hubo personas afectadas",
-                "fecha": "2026-12-06T15:06:00+01:00",
-                "titulo_original": "Un incendio calcina por completo una vivienda de madera en Piloña (Asturias) sin causar heridos",
-                "tags": [
-                  "#Vivienda",
-                  "#Economía"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Crisis de Vivienda e Inmobiliario",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Armengol defiende el legado de Sánchez y las lenguas cooficiales en el Congreso: \"El Congreso debe reflejar la realidad de un país\"",
-                "url": "https://www.elconfidencial.com/espana/2026-12-06/armengol-defiende-el-legado-de-sanchez-y-las-lenguas-cooficiales-en-el-congreso_4479590/",
-                "resumen": "La presidenta del Congreso de los Diputados ha destacado las \"80 iniciativas\" que se han puesto en marcha esta legislatura, en un acto que ha contado con la presencia de Alberto Núñez Feijóo, pero no de Santiago Abascal",
-                "fecha": "2026-12-06T12:36:00+01:00",
-                "titulo_original": "Armengol defiende el legado de Sánchez y las lenguas cooficiales en el Congreso: \"El Congreso debe reflejar la realidad de un país\"",
-                "tags": [
-                  "#Sociedad",
-                  "#Manifestaciones",
-                  "#Protestas"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 4
-              },
-              {
-                "titulo": "Rescatan a cuatro cayucos con 507 inmigrantes en El Hierro y recuperan dos cadáveres frente a Gran Canaria",
-                "url": "https://www.elconfidencial.com/espana/islas-canarias/2026-12-06/salvamento-rescata-cayucos-el-hierro-1tna-1tps_4479555/",
-                "resumen": "Las personas auxiliadas fueron trasladadas a La Restinga, mientras un dispositivo aéreo y marítimo trata de localizar a quienes desaparecieron tras lanzarse al agua en Gran Canaria",
-                "fecha": "2026-12-06T10:40:00+01:00",
-                "titulo_original": "Rescatan a cuatro cayucos con 507 inmigrantes en El Hierro y recuperan dos cadáveres frente a Gran Canaria",
+                "titulo": "Ayuso: \"Hablo todos los días con Feijóo. Estamos totalmente compenetrados, pero no me llamará para ser ministra\"",
+                "url": "https://www.elconfidencial.com/espana/2026-11-24/entrevista-ayuso-contraluz-feijoo-cbtrntrv_4470929/",
+                "resumen": "La presidenta de la Comunidad de Madrid describe a Feijóo como \"preparado\", \"paciente\" y \"buena persona\", mientras acusa a Sánchez de dividir a los españoles y ejercer un \"uso obsceno del poder\"",
+                "fecha": "2026-11-24T05:00:00+01:00",
+                "titulo_original": "Ayuso: \"Hablo todos los días con Feijóo. Estamos totalmente compenetrados, pero no me llamará para ser ministra\"",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Dónde es festivo el lunes 7 de diciembre de 2026 y en qué comunidades hay cuatro días libres",
-                "url": "https://www.elconfidencial.com/espana/2026-12-06/donde-festivo-lunes-diciembre-comunidades-cuatro-dias-libres-1qrt_4479366/",
-                "resumen": "Muchas regiones de nuestro país podrán disfrutar de un extenso puente para desconectar plena de su ámbito laboral",
-                "fecha": "2026-12-06T10:18:00+01:00",
-                "titulo_original": "Dónde es festivo el lunes 7 de diciembre de 2026 y en qué comunidades hay cuatro días libres",
-                "tags": [
-                  "#Transporte",
-                  "#Ferrocarril",
-                  "#Accidente",
-                  "#Infraestructuras"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Accidente Ferroviario / Red de Transporte",
-                "coincidencias_count": 3
+                "titulo": "Hace 90 años, Franco ordenó bombardear... el Museo del Prado",
+                "url": "https://www.elconfidencial.com/espana/madrid/2026-11-21/franco-museo-del-prado-guerra-civil-bombardeo_4467078/",
+                "resumen": "La edición ampliada de 'Éxodo y exilio del arte', de Colorado Castellary, recuerda la increíble peripecia del traslado de las obras a Suiza en plena Guerra Civil",
+                "fecha": "2026-11-21T05:00:00+01:00",
+                "titulo_original": "Hace 90 años, Franco ordenó bombardear... el Museo del Prado",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Miriam González, candidata al 29-N: \"No soy equidistante entre PP y PSOE, soy distante de los dos; sus gobiernos han sido desastrosos\"",
+                "url": "https://www.elconfidencial.com/espana/2026-11-19/entrevista-contraluz-miriam-gonzalez-democracia21-cbtrntrv_4467030/",
+                "resumen": "Es tan crítica con el sistema como optimista con las opciones de España, pero cree que no hay tiempo que perder. Quiere representar a la España real y embridar a los partidos políticos para mejorar el sistema en beneficio del ciudadano",
+                "fecha": "2026-11-19T05:00:00+01:00",
+                "titulo_original": "Miriam González, candidata al 29-N: \"No soy equidistante entre PP y PSOE, soy distante de los dos; sus gobiernos han sido desastrosos\"",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Jon Echeverría, el joven del PP: \"Estamos revistiendo de aura a Feijóo: Anotop At es el nuevo Perro Sanxe\"",
+                "url": "https://www.elconfidencial.com/espana/2026-11-17/jon-echeverria-joven-pp-entrevista-contraluz-cbtrntrv_4466107/",
+                "resumen": "Feijóo le ha designado candidato por Guipúzcoa por dos criterios: acercar el PP a los jóvenes y mantener viva la batalla ideológica contra los herederos de ETA. Él no se amilana: \"Son partidarios de la violencia y la pueden ejercer contra ti\"",
+                "fecha": "2026-11-17T05:00:00+01:00",
+                "titulo_original": "Jon Echeverría, el joven del PP: \"Estamos revistiendo de aura a Feijóo: Anotop At es el nuevo Perro Sanxe\"",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -643,9 +635,9 @@
                   "#FondosInversión",
                   "#PepeBravo"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Empresas",
-                "coincidencias_count": 2
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
                 "titulo": "Santander posiciona su gestora ante la nueva cuenta de inversión",
@@ -678,48 +670,56 @@
             "perfil": "Centro-Izquierda / Referencia",
             "noticias": [
               {
-                "titulo": "Sébastien Ledoux, historiador: “La negación de la violencia policial sigue siendo extremadamente fuerte, lo que hace que la memoria de Malik Oussekine sea descaradamente relevante hoy”",
-                "url": "https://www.lemonde.fr/idees/article/2026/12/06/sebastien-ledoux-historien-le-deni-des-violences-policieres-est-toujours-extremement-fort-ce-qui-rend-la-memoire-de-malik-oussekine-criante-d-actualite_6818768_3232.html",
-                "resumen": "Las circunstancias de la muerte del joven, asesinado por dos policías acróbatas la noche del 5 al 6 de diciembre de 1986, tienen un legado nacional muy largo, analiza el especialista en cuestiones de memoria, en una entrevista con \"Le Monde\".",
-                "fecha": "Sun, 06 Dec 2026 05:30:08 +0100",
-                "titulo_original": "Sébastien Ledoux, historien : « Le déni des violences policières est toujours extrêmement fort, ce qui rend la mémoire de Malik Oussekine criante d’actualité »",
+                "titulo": "Presidencial 2027: Raphaël Glucksmann acentúa su giro a la izquierda para interferir en el duelo Le Pen-Mélenchon durante su reunión en La Villette",
+                "url": "https://www.lemonde.fr/politique/article/2026/12/07/presidentielle-2027-a-la-villette-raphael-glucksmann-accentue-son-virage-a-gauche-pour-s-immiscer-dans-le-duel-le-pen-melenchon_6819061_823448.html",
+                "resumen": "El domingo, en su primera reunión desde su victoria en las primarias de la izquierda socialdemócrata, el candidato endureció su discurso, enfrentando al candidato RN y al líder “rebelde” espalda con espalda, multiplicando al mismo tiempo los compromisos sociales e institucionales.",
+                "fecha": "Mon, 07 Dec 2026 05:30:09 +0100",
+                "titulo_original": "Présidentielle 2027 : Raphaël Glucksmann accentue son virage à gauche pour s’immiscer dans le duel Le Pen-Mélenchon lors de son meeting à La Villette",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "EN VIVO, presidencial 2027 | Raphaël Glucksmann pretende impulsar su campaña durante una reunión en París, Fabien Roussel pronuncia un discurso en Paso de Calais: siga la campaña",
-                "url": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-raphael-glucksmann-ambitionne-de-dynamiser-sa-campagne-lors-d-un-meeting-a-paris-fabien-roussel-tient-un-discours-dans-le-pas-de-calais-suivez-la-campagne_6818550_823448.html",
-                "resumen": "El domingo por la mañana, dos diputados macronistas dieron su apoyo a David Lisnard, mientras que François Bayrou llamó a las fuerzas del centro a unirse para 2027. Se espera que Marine Le Pen visite Italia junto a Giorgia Meloni.",
-                "fecha": "Sun, 06 Dec 2026 15:19:40 +0100",
-                "titulo_original": "EN DIRECT, présidentielle 2027 | Raphaël Glucksmann ambitionne de dynamiser sa campagne lors d’un meeting à Paris, Fabien Roussel tient un discours dans le Pas-de-Calais : suivez la campagne",
+                "titulo": "“La guerra en Ucrania agrava las secuelas demográficas del colapso de la URSS, mientras Vladimir Putin pretende borrar sus huellas”",
+                "url": "https://www.lemonde.fr/idees/article/2026/12/07/la-guerre-en-ukraine-aggrave-les-sequelles-demographiques-de-l-effondrement-de-l-urss-alors-que-vladimir-poutine-pretend-en-effacer-les-traces_6819064_3232.html",
+                "resumen": "Más de 700.000 soldados rusos han muerto desde febrero de 2022, según un balance no oficial del conflicto en Ucrania. Este sangrado acentúa el descenso de la población, con graves consecuencias para el crecimiento potencial del país, subraya en su columna Stéphane Lauer",
+                "fecha": "Mon, 07 Dec 2026 05:38:36 +0100",
+                "titulo_original": "« La guerre en Ukraine aggrave les séquelles démographiques de l’effondrement de l’URSS, alors que Vladimir Poutine prétend en effacer les traces »",
+                "tags": [
+                  "#Geopolítica",
+                  "#GuerraUcrania",
+                  "#Defensa"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 7
+              },
+              {
+                "titulo": "Notre-Dame de París: Emmanuel Macron inaugura las nuevas vidrieras de la catedral, deseadas por la Iglesia pero criticadas por los defensores del patrimonio",
+                "url": "https://www.lemonde.fr/incendie-de-notre-dame/article/2026/12/07/notre-dame-de-paris-emmanuel-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-voulus-par-l-eglise-mais-critiques-par-les-defenseurs-du-patrimoine_6819077_5450561.html",
+                "resumen": "Cada una de las imponentes vidrieras representa un versículo de la Biblia dedicado a Pentecostés. El proyecto nació, tras el incendio, de una “voluntad común” del Jefe de Estado y del Arzobispo de París, Laurent Ulrich.",
+                "fecha": "Mon, 07 Dec 2026 07:28:25 +0100",
+                "titulo_original": "Notre-Dame de Paris : Emmanuel Macron inaugure les nouveaux vitraux de la cathédrale, voulus par l’Eglise mais critiqués par les défenseurs du patrimoine",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Alemania: los caóticos inicios de la extrema derecha en Sajonia-Anhalt, tres meses después de su victoria",
-                "url": "https://www.lemonde.fr/international/article/2026/12/06/allemagne-les-debuts-chaotiques-de-l-extreme-droite-en-saxe-anhalt-trois-mois-apres-sa-victoire_6818775_3210.html",
-                "resumen": "El muy popular candidato del AfD, Ulrich Siegmund, se presentará el martes 8 de diciembre al cargo de ministro presidente, una especie de canciller regional, en una votación de resultado incierto en el parlamento de este pequeño Land situado en la antigua Alemania Oriental.",
-                "fecha": "Sun, 06 Dec 2026 06:00:13 +0100",
-                "titulo_original": "Allemagne : les débuts chaotiques de l’extrême droite en Saxe-Anhalt, trois mois après sa victoire",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "En la asamblea ciudadana de Jean-Marc Jancovici: “Es una aventura social, como una microsociedad”",
-                "url": "https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html",
-                "resumen": "La iniciativa lanzada por el ingeniero especialista en temas de clima y energía se encuentra en la mitad de su ejecución. En febrero, los 150 ciudadanos elegidos al azar decidirán qué propuestas quieren presentar en materia medioambiental, social o económica.",
-                "fecha": "Sun, 06 Dec 2026 12:00:06 +0100",
-                "titulo_original": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "titulo": "Por qué Vincent Bolloré es enviado a los tribunales por “corrupción de un funcionario público extranjero” en Togo",
+                "url": "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html",
+                "resumen": "La justicia sospecha que el grupo Bolloré habría asesorado, a un coste menor, las campañas de Faure Gnassingbé y Alpha Condé, candidatos victoriosos a la presidencia de Togo y Guinea respectivamente en 2010, a cambio de la gestión de sus principales puertos.",
+                "fecha": "Sun, 06 Dec 2026 17:00:06 +0100",
+                "titulo_original": "Pourquoi Vincent Bolloré est renvoyé devant le tribunal pour « corruption d’agent public étranger » au Togo",
+                "tags": [
+                  "#Justicia",
+                  "#Instituciones",
+                  "#Polonia"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Crisis Institucional y Poder Judicial",
+                "coincidencias_count": 5
               }
             ],
             "estado": "OK",
@@ -730,11 +730,11 @@
             "perfil": "Conservador / Tradicional",
             "noticias": [
               {
-                "titulo": "EN VIVO - Presidencial 2027: en una reunión en París, Raphaël Glucksmann quiere ofrecer su primera demostración de fuerza militante",
-                "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-marine-le-pen-va-rencontrer-giorgia-meloni-ce-dimanche-a-rome-20261206",
-                "resumen": "El día después de la gran manifestación de Jean-Luc Mélenchon, el socialdemócrata se reunió con sus seguidores en el “Centro de Eventos de París” este domingo por la tarde. Mientras tanto, Fabien Roussel intentará relanzar su candidatura comunista en Avion, en Paso de Calais.",
-                "fecha": "Sun, 06 Dec 2026 13:58:02 +0100",
-                "titulo_original": "EN DIRECT - Présidentielle 2027 : en meeting à Paris, Raphaël Glucksmann veut s’offrir sa première démonstration de force militante",
+                "titulo": "EN VIVO - Presidencial 2027: “Es un terrorista a nivel social”, Bally Bagayoko carga violentamente a David Lisnard, quien responde",
+                "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-marine-le-pen-raphael-glucksmann-jean-luc-melenchon-20261207",
+                "resumen": "Mélenchon lo relaciona con Le Pen, Villepin lo llama “enemigo” del Estado, Bayrou predice “desorden”: David Lisnard, tercero en las elecciones presidenciales según los últimos sondeos, fue atacado este fin de semana por sus rivales.",
+                "fecha": "Mon, 07 Dec 2026 09:39:03 +0100",
+                "titulo_original": "EN DIRECT - Présidentielle 2027 : «C’est un terroriste sur le plan social», Bally Bagayoko charge violemment David Lisnard, qui lui répond",
                 "tags": [
                   "#Presidencial"
                 ],
@@ -743,39 +743,39 @@
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Elecciones presidenciales de 2027: tras la convocatoria de 200 parlamentarios, Philippe, Attal y Retailleau acuerdan un debate",
-                "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-philippe-attal-et-retailleau-d-accord-pour-debattre-20261206",
-                "resumen": "Los tres candidatos de derecha y centro respondieron favorablemente a la solicitud de un debate ante los parlamentarios, para presentar sus proyectos. David Lisnard aún no ha reaccionado.",
-                "fecha": "Sun, 06 Dec 2026 11:21:46 +0100",
-                "titulo_original": "Présidentielle 2027 : après l’appel de 200 parlementaires, Philippe, Attal et Retailleau donnent leur accord pour un débat",
+                "titulo": "El asesino en serie Francis Heaulme, condenado por 11 homicidios, murió bajo custodia a los 67 años",
+                "url": "https://www.lefigaro.fr/faits-divers/le-tueur-en-serie-francis-heaulme-condamne-pour-11-homicides-est-mort-en-detention-a-l-age-de-67-ans-20261207",
+                "resumen": "Apodado el “mochilero del crimen”, Francis Heaulme fue condenado por 11 homicidios cometidos entre 1984 y 1992, cuando estuvo en prisión.",
+                "fecha": "Mon, 07 Dec 2026 09:26:50 +0100",
+                "titulo_original": "Le tueur en série Francis Heaulme, condamné pour 11 homicides, est mort en détention à l’âge de 67 ans",
                 "tags": [
-                  "#Presidencial"
+                  "#HechosVarios"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Marine Le Pen y Marion Maréchal en Italia para sellar una “alianza” con Giorgia Meloni",
-                "url": "https://www.lefigaro.fr/elections/presidentielles/marine-le-pen-et-marion-marechal-en-italie-pour-sceller-une-alliance-avec-giorgia-meloni-20261203",
-                "resumen": "DECRIPCIÓN - Después de años de mirarse de lejos, la candidata presidencial RN, acompañada de su sobrina, se reunirá cara a cara con el presidente del Consejo italiano este domingo.",
-                "fecha": "Sun, 06 Dec 2026 11:31:06 +0100",
-                "titulo_original": "Marine Le Pen et Marion Maréchal en Italie pour sceller une « alliance » avec Giorgia Meloni",
+                "titulo": "Monseñor Ulrich: “Acepto que la gente no esté de acuerdo conmigo sobre las vidrieras de Notre-Dame, pero ejerzo mi responsabilidad espiritual”",
+                "url": "https://www.lefigaro.fr/culture/patrimoine/monseigneur-ulrich-j-accepte-qu-on-ne-soit-pas-d-accord-avec-moi-sur-les-vitraux-de-notre-dame-mais-j-exerce-ma-responsabilite-spirituelle-20261206",
+                "resumen": "ENTREVISTA EXCLUSIVA - Antes de la inauguración de las vidrieras contemporáneas de Claire Tabouret, el arzobispo de París habló con Le Figaro. Un proyecto liderado por el Estado y Emmanuel Macron, que vio la luz dos años después de la reapertura de la catedral.",
+                "fecha": "Sun, 06 Dec 2026 18:30:00 +0100",
+                "titulo_original": "Monseigneur Ulrich : « J’accepte qu’on ne soit pas d’accord avec moi sur les vitraux de Notre-Dame, mais j’exerce ma responsabilité spirituelle »",
                 "tags": [
-                  "#Presidencial"
+                  "#Herencia"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Presidencial: Moscovici llama a “darle una oportunidad a Glucksmann”, ante dudas sobre una candidatura de Hollande",
-                "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-moscovici-appelle-a-laisser-sa-chance-a-glucksmann-face-au-doute-d-une-candidature-hollande-20261206",
-                "resumen": "El ex ministro socialista Pierre Moscovici acusa la vaguedad de François Hollande sobre una posible candidatura de desfavorecer al candidato del PS.",
-                "fecha": "Sun, 06 Dec 2026 11:31:51 +0100",
-                "titulo_original": "Présidentielle : Moscovici appelle à «laisser sa chance» à Glucksmann, face au doute d’une candidature Hollande",
+                "titulo": "Emmanuel Macron inaugura este lunes las vidrieras contemporáneas de Notre-Dame de París",
+                "url": "https://www.lefigaro.fr/culture/patrimoine/emmanuel-macron-inaugure-les-vitraux-contemporains-de-notre-dame-de-paris-20261202",
+                "resumen": "El encargo, sobre el tema de Pentecostés, fue confiado a la francesa Claire Tabouret, cuya obra fue expuesta en el Grand Palais a principios de año.",
+                "fecha": "Mon, 07 Dec 2026 07:04:49 +0100",
+                "titulo_original": "Emmanuel Macron inaugure ce lundi les vitraux contemporains de Notre-Dame de Paris",
                 "tags": [
-                  "#Presidencial"
+                  "#Herencia"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -790,55 +790,54 @@
             "perfil": "Internacional / Geopolítico",
             "noticias": [
               {
-                "titulo": "En directo: Hamás confirma la muerte de su jefe militar en un ataque israelí en Gaza",
-                "url": "https://www.france24.com/es/medio-oriente/20261206-en-directo-ham%C3%A1s-confirma-la-muerte-de-su-jefe-militar-en-un-ataque-israel%C3%AD-en-gaza",
-                "resumen": "Nafez Sabih, jefe del brazo armado de Hamás en Gaza, murió en un ataque aéreo israelí durante la noche, según confirmaron Israel y el movimiento palestino este domingo. La operación, realizada junto con el servicio de seguridad interior Shin Bet, alcanzó un apartamento de un edif",
-                "fecha": "Sun, 06 Dec 2026 13:33:57 GMT",
-                "titulo_original": "En directo: Hamás confirma la muerte de su jefe militar en un ataque israelí en Gaza",
+                "titulo": "Le Pen se reúne con Meloni y plantea alianza con Italia y España para reformar la UE",
+                "url": "https://www.france24.com/es/video/20261207-le-pen-se-re%C3%BAne-con-meloni-y-plantea-alianza-con-italia-y-espa%C3%B1a-para-reformar-la-ue",
+                "resumen": "La candidata presidencial francesa de extrema derecha, Marine Le Pen, interviene en la reunión anual de Hermanos de Italia, el partido liderado por la primera ministra Giorgia Meloni, con quien se reunió en Roma tras años de discrepancias. El encuentro sirve para fortalecer las a",
+                "fecha": "Mon, 07 Dec 2026 04:04:52 GMT",
+                "titulo_original": "Le Pen se reúne con Meloni y plantea alianza con Italia y España para reformar la UE",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Manifestantes opositores exigen a Sheinbaum una renovación del INE para las elecciones de 2027",
+                "url": "https://www.france24.com/es/video/20261207-manifestantes-opositores-exigen-a-sheinbaum-una-renovaci%C3%B3n-del-ine-para-las-elecciones-de-2027",
+                "resumen": "Miles de manifestantes opositores al Gobierno de Claudia Sheinbaum salieron a las calles de Ciudad de México y otras ciudades del país, para exigir un organismo electoral independiente de cara a las elecciones federales de 2027. El Instituto Nacional Electoral (INE) atraviesa una",
+                "fecha": "Mon, 07 Dec 2026 02:49:44 GMT",
+                "titulo_original": "Manifestantes opositores exigen a Sheinbaum una renovación del INE para las elecciones de 2027",
                 "tags": [
-                  "#MedioOriente",
-                  "#OrienteMedio",
-                  "#Geopolítica",
-                  "#Seguridad"
+                  "#Sociedad",
+                  "#Manifestaciones",
+                  "#Protestas"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 8
+                "cluster_tema": "Manifestaciones y Protestas Sociales",
+                "coincidencias_count": 4
               },
               {
-                "titulo": "Presidenciales de 2027: Raphaël Glucksmann busca relanzar su candidatura presidencial con su primer mitin en París",
-                "url": "https://www.france24.com/es/francia/20261206-presidenciales-de-2027-rapha%C3%ABl-glucksmann-busca-relanzar-su-candidatura-presidencial-con-su-primer-mitin-en-par%C3%ADs",
-                "resumen": "Dos meses después de ganar las primarias de la izquierda socialdemócrata, Raphaël Glucksmann celebra este domingo su primer mitin en París para movilizar a los socialistas e impulsar su candidatura a las presidenciales de 2027. Con entre un 10 % y un 12 % de intención de voto, si",
-                "fecha": "Sun, 06 Dec 2026 12:49:38 GMT",
-                "titulo_original": "Presidenciales de 2027: Raphaël Glucksmann busca relanzar su candidatura presidencial con su primer mitin en París",
+                "titulo": "Schumer anuncia que no buscará su reelección: ¿Otro paso hacia la renovación del Partido Demócrata?",
+                "url": "https://www.france24.com/es/video/20261207-schumer-anuncia-que-no-buscar%C3%A1-su-reelecci%C3%B3n-se-renueva-el-partido-dem%C3%B3crata",
+                "resumen": "El líder de la minoría del Partido Demócrata en el Senado, Chuck Schumer, anunció que no buscará la reelección en 2028, dando pie a un nuevo cambio generacional al seguir los pasos de Nancy Pelosi. Para nuestro invitado, Jerónimo Cortina, profesor de Ciencias Políticas de la Univ",
+                "fecha": "Mon, 07 Dec 2026 02:27:22 GMT",
+                "titulo_original": "Schumer anuncia que no buscará su reelección: ¿Otro paso hacia la renovación del Partido Demócrata?",
                 "tags": [
-                  "#Francia"
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
                 ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "tema_repetido": true,
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 4
               },
               {
-                "titulo": "Australia: miles rinden homenaje a las víctimas de Bondi un año después del ataque antisemita",
-                "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261206-australia-miles-homenajean-a-las-v%C3%ADctimas-de-bondi-un-a%C3%B1o-despu%C3%A9s-del-ataque-antisemita",
-                "resumen": "Multitudes se reunieron este domingo en la playa de Bondi, en Sídney, durante la festividad judía de Janucá, para conmemorar el primer aniversario del tiroteo que dejó 16 muertos y decenas de heridos. La Policía informó que un hombre de 32 años fue detenido horas antes del evento",
-                "fecha": "Sun, 06 Dec 2026 12:00:00 GMT",
-                "titulo_original": "Australia: miles rinden homenaje a las víctimas de Bondi un año después del ataque antisemita",
+                "titulo": "Colombia: tres personas mueren por disparos en una zona rural del Valle del Cauca",
+                "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261207-colombia-tres-personas-mueren-por-disparos-en-una-zona-rural-del-valle-del-cauca",
+                "resumen": "Según el Instituto de Estudios para el Desarrollo y la Paz (Indepaz), un grupo de hombres armados llegó hasta un local público en el corregimiento de Rozo, en el municipio de Palmira, donde abrieron fuego contra las personas que se encontraban presentes en el lugar.",
+                "fecha": "Mon, 07 Dec 2026 02:21:17 GMT",
+                "titulo_original": "Colombia: tres personas mueren por disparos en una zona rural del Valle del Cauca",
                 "tags": [
-                  "#Ee.Uu.Canadá"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "ICE vuelve a estar en la mira: el tiroteo contra un migrante hondureño desata demandas de investigación",
-                "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261206-ice-vuelve-a-estar-en-la-mira-el-tiroteo-contra-un-migrante-hondure%C3%B1o-desata-demandas-de-investigaci%C3%B3n",
-                "resumen": "Por tercera vez en los últimos cinco meses, agentes del Servicio de Inmigración y Control de Aduanas (ICE) usaron armas de fuego en operativos para la detención de migrantes latinoamericanos en Texas. El episodio que dejó en condición crítica a un hombre hondureño está uniendo la",
-                "fecha": "Sun, 06 Dec 2026 03:16:18 GMT",
-                "titulo_original": "ICE vuelve a estar en la mira: el tiroteo contra un migrante hondureño desata demandas de investigación",
-                "tags": [
-                  "#Ee.Uu.Canadá"
+                  "#AméricaLatina"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -859,6 +858,45 @@
             "perfil": "Internacional / Público",
             "noticias": [
               {
+                "titulo": "Pacto de noticias: las empresas de defensa dependen cada vez más de la IA",
+                "url": "https://www.dw.com/de/news-kompakt-rüstungskonzerne-setzen-zunehmend-auf-ki/a-80154734?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "Según un informe del SIPRI, las empresas de defensa están creciendo y dependen de la IA. Gadi Eisenkot anuncia un acuerdo para la formación de un gobierno en Israel. El resumen informativo de DW.",
+                "fecha": "Mon, 7 Dec 2026 08:00:00 GMT",
+                "titulo_original": "News kompakt: Rüstungskonzerne setzen zunehmend auf KI",
+                "tags": [
+                  "#OrienteMedio",
+                  "#Geopolítica",
+                  "#Seguridad"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
+                "coincidencias_count": 8
+              },
+              {
+                "titulo": "Cultura del recuerdo y AfD: ¿Ha fracasado Alemania?",
+                "url": "https://www.dw.com/de/erinnerungskultur-und-afd-hat-deutschland-versagt/a-80130764?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "Alemania quería aprender de los crímenes del nacionalsocialismo. Pero con el ascenso del AfD, los historiadores, los supervivientes y los representantes de las minorías se plantean ahora preguntas fundamentales.",
+                "fecha": "Sun, 6 Dec 2026 16:24:00 GMT",
+                "titulo_original": "Erinnerungskultur und AfD: Hat Deutschland versagt?",
+                "tags": [
+                  "#Alemania"
+                ],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "FEM: se están creando millones de puestos de trabajo, la brecha de formación está creciendo",
+                "url": "https://www.dw.com/de/wef-millionen-jobs-kommen-hinzu-weiterbildungslücke-wächst/a-80152975?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "Según un estudio del Foro Económico Mundial, es probable que de aquí a 2032 se creen muchos más puestos de trabajo de los que se perderán. Pero muchas personas carecen de las cualificaciones necesarias para nuevos puestos.",
+                "fecha": "Sun, 6 Dec 2026 15:00:00 GMT",
+                "titulo_original": "WEF: Millionen Jobs kommen hinzu, Weiterbildungslücke wächst",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
                 "titulo": "Conferencia del Partido Verde: ahora, sobre todo, defender la democracia",
                 "url": "https://www.dw.com/de/parteitag-der-grünen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015?maca=de-rss-de-all-1119-xml-mrss",
                 "resumen": "Los Verdes piden en la conferencia de su partido un mayor acercamiento a las personas inestables. La posible elección de un candidato del AfD como jefe de gobierno en Sajonia-Anhalt se cierne como una sombra sobre la reunión",
@@ -870,47 +908,6 @@
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
-              },
-              {
-                "titulo": "¿Está la inflación provocando una crisis alimentaria en Irán?",
-                "url": "https://www.dw.com/de/führt-die-inflation-im-iran-zu-einer-ernährungskrise/a-80145559?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "A muchos iraníes les resulta cada vez más difícil abastecerse a sí mismos y a sus familias de alimentos básicos. En comparación con el año pasado, los precios de los alimentos y bebidas se han más que duplicado.",
-                "fecha": "Sun, 6 Dec 2026 13:44:00 GMT",
-                "titulo_original": "Führt die Inflation im Iran zu einer Ernährungskrise?",
-                "tags": [
-                  "#Roncha"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Legado de la Historia: Búsqueda interminable de personas desaparecidas en América Latina",
-                "url": "https://www.dw.com/de/erbe-der-geschichte-endlose-suche-nach-vermissten-in-lateinamerika/a-80142816?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "Miles de personas han desaparecido en Argentina, Colombia y México. Los perpetradores apenas tienen que esperar un procesamiento. La búsqueda de los desaparecidos recae principalmente sobre los hombros de las familias.",
-                "fecha": "Sun, 6 Dec 2026 11:23:00 GMT",
-                "titulo_original": "Erbe der Geschichte: Endlose Suche nach Vermissten in Lateinamerika",
-                "tags": [
-                  "#DerechosHumanos"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Steinmeier se compromete a generar confianza en Oriente Medio",
-                "url": "https://www.dw.com/de/steinmeier-setzt-auf-vertrauensbildung-im-nahen-osten/a-80152243?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "El proceso de la CSCE alguna vez contribuyó a aliviar las tensiones en la Guerra Fría entre Oriente y Occidente. El Presidente federal promueve un enfoque similar en Oriente Medio.",
-                "fecha": "Sun, 6 Dec 2026 11:15:00 GMT",
-                "titulo_original": "Steinmeier setzt auf Vertrauensbildung im Nahen Osten",
-                "tags": [
-                  "#OrienteMedio",
-                  "#Geopolítica",
-                  "#Seguridad"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 8
               }
             ],
             "estado": "OK",
@@ -921,54 +918,55 @@
             "perfil": "Investigación / Centro",
             "noticias": [
               {
-                "titulo": "Emiratos Árabes Unidos: Dos británicos liberados tras una larga condena en prisión",
-                "url": "https://www.spiegel.de/ausland/vereinigte-arabische-emirate-zwei-briten-nach-langjaehriger-haft-entlassen-a-57f6486b-3644-4a5c-b470-b74bdcd09865#ref=rss",
-                "resumen": "Los críticos consideraron su caso como un \"vergonzoso error judicial\": dos socios comerciales británicos fueron liberados después de 18 años de prisión en los Emiratos Árabes Unidos, probablemente gracias a los esfuerzos del Ministro de Asuntos Exteriores Miliband.",
-                "fecha": "Sun, 6 Dec 2026 15:05:00 +0100",
-                "titulo_original": "Vereinigte Arabische Emirate: Zwei Briten nach langjähriger Haft entlassen",
+                "titulo": "Berlín: El perro robado devuelve a su legítimo dueño después de años",
+                "url": "https://www.spiegel.de/panorama/berlin-gestohlener-hund-nach-jahren-zurueck-bei-rechtmaessigen-besitzern-a-353f26b0-ddf0-4823-9a41-13b2a6153e6d#ref=rss",
+                "resumen": "Casper estuvo desaparecido durante años en Berlín. Ahora el perro fue entregado a una comisaría como un animal perdido y se reunió con sus verdaderos dueños.",
+                "fecha": "Mon, 7 Dec 2026 09:53:00 +0100",
+                "titulo_original": "Berlin: Gestohlener Hund nach Jahren zurück bei rechtmäßigen Besitzern",
                 "tags": [
-                  "#Extranjero"
+                  "#Panorama"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Suiza: Un vídeo extraño obliga al candidato del gobierno de la UDC a retirarse",
-                "url": "https://www.spiegel.de/ausland/schweiz-ausraster-video-zwingt-svp-regierungskandidat-zum-rueckzug-a-cd66b434-68d8-433f-9961-6996aae2b3e4#ref=rss",
-                "resumen": "Un extraño vídeo de hace diez años de una celebración familiar tiene consecuencias para la elección del gobierno suizo. El partido populista de derecha UDC sigue siendo un candidato único. Pero él también ya se había visto envuelto en una pelea.",
-                "fecha": "Sun, 6 Dec 2026 15:02:00 +0100",
-                "titulo_original": "Schweiz: Ausraster-Video zwingt SVP-Regierungskandidat zum Rückzug",
+                "titulo": "Sajonia-Anhalt: el Tribunal Constitucional del Estado federado declara inválidas las papeletas de votación para la tercera vuelta electoral",
+                "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-landesverfassungsgericht-erklaert-stimmzettel-fuer-dritten-wahlgang-fuer-ungueltig-a-f712a12b-6e96-4b15-bfe6-2ecbcb275ac3#ref=rss",
+                "resumen": "Mañana el parlamento estatal de Sajonia-Anhalt elegirá un nuevo primer ministro. En la tercera ronda de votaciones, hasta ahora sólo eran posibles votos afirmativos y abstenciones. Ahora hay que ampliar la selección.",
+                "fecha": "Mon, 7 Dec 2026 08:58:00 +0100",
+                "titulo_original": "Sachsen-Anhalt: Landesverfassungsgericht erklärt Stimmzettel für dritten Wahlgang für ungültig",
                 "tags": [
-                  "#Extranjero"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Ébola: trabajador humanitario de la OMS muerto en ataque armado en el Congo",
-                "url": "https://www.spiegel.de/ausland/ebola-who-helfer-im-kongo-bei-bewaffnetem-ueberfall-getoetet-a-afad391f-e556-467c-b6d5-56ef3dbdb648#ref=rss",
-                "resumen": "Transportaron suministros de socorro contra el ébola: dos hombres murieron en la República Democrática del Congo. Según el jefe de la OMS, Tedros, la falta de seguridad es el mayor obstáculo para contener la epidemia de Ébola.",
-                "fecha": "Sun, 6 Dec 2026 14:52:00 +0100",
-                "titulo_original": "Ebola: WHO-Helfer im Kongo bei bewaffnetem Überfall getötet",
-                "tags": [
-                  "#Extranjero",
-                  "#Clima",
-                  "#Emergencias"
+                  "#Político",
+                  "#Justicia",
+                  "#Instituciones",
+                  "#Polonia"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Emergencia Climática y Fenómenos Extremos",
+                "cluster_tema": "Crisis Institucional y Poder Judicial",
+                "coincidencias_count": 5
+              },
+              {
+                "titulo": "Muere la escritora Margriet de Moor",
+                "url": "https://www.spiegel.de/kultur/literatur/schriftstellerin-margriet-de-moor-ist-tot-a-b8bbb30b-ec38-4348-85de-2b7950f64b48#ref=rss",
+                "resumen": "“Escribe prosa lírica y sabe hablar tranquila y bellamente de la vida”, escribió una vez sobre ella Marcel Reich-Ranicki. Ahora ha muerto la autora holandesa Margriet de Moor.",
+                "fecha": "Mon, 7 Dec 2026 08:54:00 +0100",
+                "titulo_original": "Schriftstellerin Margriet de Moor ist tot",
+                "tags": [
+                  "#Cultura"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Cultura",
                 "coincidencias_count": 2
               },
               {
-                "titulo": "Franziska Brantner: la líder del Partido Verde reacciona a fragmentos de vídeo del secretario general del FDP, Hagen",
-                "url": "https://www.spiegel.de/politik/deutschland/franziska-brantner-gruenenchefin-reagiert-auf-videoschnipsel-von-fdp-generalsekretaer-hagen-a-7e1c0c95-1734-4821-8b46-bb73a03efb96#ref=rss",
-                "resumen": "Los Verdes están en contra del crecimiento económico, afirmó el secretario general del FDP, Martin Hagen, y publicó un breve extracto del discurso de la líder del Partido Verde, Franziska Brantner, en la conferencia del partido. Ahora el Partido Verde está reaccionando.",
-                "fecha": "Sun, 6 Dec 2026 14:45:00 +0100",
-                "titulo_original": "Franziska Brantner: Grünenchefin reagiert auf Videoschnipsel von FDP-Generalsekretär Hagen",
+                "titulo": "Australia: Se dice que el gran tiburón blanco mató a los surfistas",
+                "url": "https://www.spiegel.de/panorama/australien-weisser-hai-soll-surfer-getoetet-haben-a-f362d40d-52f6-4ba4-9ab6-75713516ae6f#ref=rss",
+                "resumen": "Un gran tiburón blanco de tres metros de largo es aparentemente el responsable del ataque mortal a un joven en Australia. Según las autoridades, esto lo indican las marcas de mordiscos en la tabla de surf de la víctima.",
+                "fecha": "Mon, 7 Dec 2026 08:48:00 +0100",
+                "titulo_original": "Australien: Weißer Hai soll Surfer getötet haben",
                 "tags": [
-                  "#Político"
+                  "#Panorama"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -983,56 +981,52 @@
             "perfil": "Público / ARD",
             "noticias": [
               {
-                "titulo": "Líbano: Por qué se está intensificando la lucha por el poder con Hezbolá",
-                "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
-                "resumen": "El gobierno de Beirut está endureciendo su postura contra la milicia proiraní Hezbolá. Están reaccionando cada vez más con violencia en las calles; ahora se trata de su propia existencia, dice el jefe de Hezbollah, Qassem. Por Moritz Behrendt.",
-                "fecha": "Sun, 06 Dec 2026 14:56:06 +0100",
-                "titulo_original": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
-                "tags": [
-                  "#OrienteMedio",
-                  "#Geopolítica",
-                  "#Seguridad"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 8
-              },
-              {
-                "titulo": "Marineros en el Golfo Pérsico: sin perspectivas de regresar a casa",
-                "url": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html",
-                "resumen": "Miles de marineros siguen varados en barcos en el Golfo Pérsico. Es difícil cuidar de ellos, es casi imposible volver a casa y, para muchos, sus contratos de trabajo han expirado. ¿Cómo lo afrontan? Por A. Osio.",
-                "fecha": "Sun, 06 Dec 2026 13:00:40 +0100",
-                "titulo_original": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
+                "titulo": "Ciberataque: LG detiene la producción mundial de baterías",
+                "url": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
+                "resumen": "Un ciberataque paraliza al fabricante de baterías LG Energy Solution. La producción se ha detenido en todo el mundo y actualmente no se pueden prever las consecuencias económicas. Esto también ejerce presión sobre las acciones.",
+                "fecha": "Mon, 07 Dec 2026 09:08:11 +0100",
+                "titulo_original": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Subastan cuadro del pintor televisivo Bob Ross",
-                "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
-                "resumen": "El estadounidense Bob Ross inspiró a millones de personas con su curso de pintura en televisión. Ahora se ha subastado una imagen del espectáculo por una buena causa. “Mountain Splendor” recaudó más de 400.000 euros.",
-                "fecha": "Sun, 06 Dec 2026 11:43:14 +0100",
-                "titulo_original": "Gemälde von TV-Maler Bob Ross versteigert",
+                "titulo": "Cumbre en Montevideo: los estados del Mercosur luchan por encontrar puntos en común",
+                "url": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
+                "resumen": "Países como Argentina y Uruguay dependen de acuerdos comerciales individuales; Brasil, por otro lado, quiere soluciones comunes: en la cumbre del Mercosur surgió una disputa sobre la dirección dentro de la alianza. Por Kai Laufen.",
+                "fecha": "Mon, 07 Dec 2026 08:46:13 +0100",
+                "titulo_original": "Gipfel in Montevideo: Mercosur-Staaten ringen um gemeinsamen Takt",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "El ejército israelí mata al jefe militar de Hamás en la Franja de Gaza",
-                "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
-                "resumen": "Era el quinto jefe militar desde el ataque de Hamás a Israel hace ya tres años. El domingo por la noche, el ejército israelí también mató a Nafez Sabih.",
-                "fecha": "Sun, 06 Dec 2026 12:57:09 +0100",
-                "titulo_original": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+                "titulo": "Encuesta: Las personas con seguro médico obligatorio esperan 14 días para acudir a un especialista",
+                "url": "https://www.tagesschau.de/inland/gesellschaft/umfrage-facharzttermine-wartezeit-krankenversicherungen-100.html",
+                "resumen": "El tiempo de espera para una cita con un especialista ha aumentado para quienes tienen un seguro médico obligatorio: de una media de diez a 14 días. Este es el resultado de una encuesta realizada por compañías de seguros de salud legales. Exigen reformas.",
+                "fecha": "Mon, 07 Dec 2026 08:44:34 +0100",
+                "titulo_original": "Umfrage: Gesetzlich Versicherte warten 14 Tage auf Facharzttermin",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Lo que piensa la “generación Z” sobre Israel y los palestinos",
+                "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
+                "resumen": "La situación en Medio Oriente fue un tema importante en las manifestaciones de la “Generación Z”. Una encuesta del WDR muestra cómo piensan en general los jóvenes de 18 a 30 años sobre el 7 de octubre, Gaza y la razón de Estado alemana, por ejemplo.",
+                "fecha": "Mon, 07 Dec 2026 05:02:00 +0100",
+                "titulo_original": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
                 "tags": [
-                  "#OrienteMedio",
-                  "#Geopolítica",
-                  "#Seguridad"
+                  "#Sociedad",
+                  "#Manifestaciones",
+                  "#Protestas"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 8
+                "cluster_tema": "Manifestaciones y Protestas Sociales",
+                "coincidencias_count": 4
               }
             ],
             "estado": "OK",
@@ -1049,22 +1043,11 @@
             "perfil": "Público / Global",
             "noticias": [
               {
-                "titulo": "Multitudes se reúnen en Bondi Beach para conmemorar el aniversario del tiroteo masivo",
-                "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-                "resumen": "Miles de personas se reunieron en Sydney para conmemorar un año desde un tiroteo masivo mortal en una celebración de Hanukkah.",
-                "fecha": "Sun, 06 Dec 2026 10:51:18 GMT",
-                "titulo_original": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Jefe militar de Hamás muere en ataque nocturno en Gaza",
-                "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-                "resumen": "Las FDI dicen que Nafez Sabih, jefe del ala militar de Hamas, fue asesinado \"para eliminar la amenaza que representaba\".",
-                "fecha": "Sun, 06 Dec 2026 12:17:02 GMT",
-                "titulo_original": "Hamas military chief killed in overnight Gaza strike",
+                "titulo": "Eisenkot dice que ha formado un gobierno para reemplazar a Netanyahu como primer ministro israelí",
+                "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+                "resumen": "El exjefe militar dijo que no tenía más remedio que formar un \"gobierno de emergencia\" antes de continuar las negociaciones para ampliar su coalición.",
+                "fecha": "Mon, 07 Dec 2026 08:36:25 GMT",
+                "titulo_original": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
                 "tags": [
                   "#OrienteMedio",
                   "#Geopolítica",
@@ -1075,22 +1058,37 @@
                 "coincidencias_count": 8
               },
               {
-                "titulo": "El ejército estadounidense ejecuta con un pelotón de fusilamiento al atacante de Fort Hood",
-                "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-                "resumen": "La ejecución, la primera llevada a cabo por el ejército estadounidense desde 1961, había sido objeto de una batalla legal que duró años.",
-                "fecha": "Sat, 05 Dec 2026 21:48:29 GMT",
-                "titulo_original": "US military executes Fort Hood attacker by firing squad",
+                "titulo": "Zelensky advierte al Reino Unido que Rusia \"te odia\"",
+                "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+                "resumen": "Durante una visita al Reino Unido, el presidente de Ucrania dice que Rusia aumentará sus ataques híbridos y apuntará a los mercados financieros.",
+                "fecha": "Mon, 07 Dec 2026 07:41:57 GMT",
+                "titulo_original": "Zelensky warns UK that Russia 'hates you'",
+                "tags": [
+                  "#Geopolítica",
+                  "#GuerraUcrania",
+                  "#Defensa"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 7
+              },
+              {
+                "titulo": "El avión de combate derribado cerca de Ormuz fue un incidente de \"fuego amigo\", dice el ejército estadounidense",
+                "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+                "resumen": "El piloto fue expulsado y fue rescatado por un barco no tripulado después de que el avión de combate F-16 fuera atacado accidentalmente por otro avión estadounidense.",
+                "fecha": "Mon, 07 Dec 2026 00:45:21 GMT",
+                "titulo_original": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Un surfista muere en el ataque de un tiburón en el este de Australia",
-                "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-                "resumen": "La policía identificó al surfista como Phillip Davies, de 22 años, según informes de los medios locales.",
-                "fecha": "Sun, 06 Dec 2026 13:24:41 GMT",
-                "titulo_original": "Surfer dies in shark attack in eastern Australia",
+                "titulo": "Comienzan las nuevas operaciones de 23 horas al día en Wall Street en Asia",
+                "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+                "resumen": "Los inversores en los principales centros financieros asiáticos ahora pueden negociar más fácilmente acciones estadounidenses durante su propia jornada laboral.",
+                "fecha": "Mon, 07 Dec 2026 04:25:00 GMT",
+                "titulo_original": "New 23-hour-a-day Wall Street trading kicks off in Asia",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1134,7 +1132,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Crisis Institucional y Poder Judicial",
-                "coincidencias_count": 4
+                "coincidencias_count": 5
               },
               {
                 "titulo": "Los votantes se preparan para dejar caer sus canicas en un proceso electoral “exclusivamente gambiano”",
@@ -1163,9 +1161,9 @@
                   "#Cultura",
                   "#Ghana"
                 ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "tema_repetido": true,
+                "cluster_tema": "Cultura",
+                "coincidencias_count": 2
               }
             ],
             "estado": "OK",
@@ -1175,6 +1173,32 @@
             "medio": "Sky News (World)",
             "perfil": "Televisión / Actualidad en Directo",
             "noticias": [
+              {
+                "titulo": "Eisenkot dice que ha llegado a un acuerdo para convertirse en el próximo primer ministro de Israel",
+                "url": "https://news.sky.com/story/netanyahus-rival-gadi-eisenkot-says-hes-ready-to-form-emergency-government-in-israel-13621025",
+                "resumen": "El líder de la oposición israelí, Gadi Eisenkot, ha dicho que ha llegado a un acuerdo para formar un \"gobierno de emergencia\" en Israel, en un acuerdo que derrocaría a Benjamín Netanyahu como primer ministro.",
+                "fecha": "Mon, 07 Dec 2026 00:05:00 +0000",
+                "titulo_original": "Eisenkot says he has reached deal to become Israel's next prime minister",
+                "tags": [
+                  "#OrienteMedio",
+                  "#Geopolítica",
+                  "#Seguridad"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
+                "coincidencias_count": 8
+              },
+              {
+                "titulo": "El F-16 cayó después de que otro avión estadounidense lo \"apuntara incorrectamente\"",
+                "url": "https://news.sky.com/story/f-16-went-down-near-strait-of-hormuz-after-incorrect-targeting-by-another-us-aircraft-13620992",
+                "resumen": "Un avión de combate estadounidense se estrelló cerca del Estrecho de Ormuz después de haber sido atacado erróneamente por otro avión estadounidense, dijo el ejército en una evaluación inicial.",
+                "fecha": "Sun, 06 Dec 2026 20:47:00 +0000",
+                "titulo_original": "F-16 went down after 'incorrect targeting' by another US aircraft",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
               {
                 "titulo": "El jefe del MI6 advierte sobre las mentiras rusas armadas impulsadas por la IA durante un año electoral clave",
                 "url": "https://news.sky.com/story/mi6-chief-blaise-metreweli-warns-of-russian-lies-boosted-by-ai-set-to-sway-key-european-elections-13620602",
@@ -1188,45 +1212,15 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 5
+                "coincidencias_count": 7
               },
               {
-                "titulo": "Miles de personas se reúnen en Bondi Beach para conmemorar el primer aniversario del ataque terrorista",
-                "url": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
-                "resumen": "Miles de personas se han reunido en Bondi Beach de Sydney para un evento para conmemorar un año desde que un mortal ataque terrorista mató a 15 personas durante una celebración de Hanukkah.",
-                "fecha": "Sun, 06 Dec 2026 07:46:00 +0000",
-                "titulo_original": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
+                "titulo": "Hallados restos humanos tras ataque de tiburón a surfista en Australia",
+                "url": "https://news.sky.com/story/human-remains-found-after-shark-attack-on-surfer-in-australia-13620642",
+                "resumen": "Un hombre murió después de ser mutilado por un tiburón mientras practicaba surf en una playa en el estado australiano de Nueva Gales del Sur, dijo la policía.",
+                "fecha": "Sun, 06 Dec 2026 02:30:00 +0000",
+                "titulo_original": "Human remains found after shark attacks surfer in Australia",
                 "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Se acerca la fecha límite para que el líder político israelí intente formar gobierno para derrocar a Netanyahu",
-                "url": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
-                "resumen": "El líder de la oposición israelí, Gadi Eisenkot, se enfrenta a un plazo crucial en su intento por derrocar al Primer Ministro Benjamín Netanyahu, mientras el futuro político del país está en juego.",
-                "fecha": "Sun, 06 Dec 2026 08:28:00 +0000",
-                "titulo_original": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
-                "tags": [
-                  "#OrienteMedio",
-                  "#Geopolítica",
-                  "#Seguridad"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 8
-              },
-              {
-                "titulo": "Ocho rehenes entre los 16 muertos tras ataque a mina de oro",
-                "url": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
-                "resumen": "Un ataque a una mina de oro en el suroeste de Pakistán dejó ocho rehenes, siete hombres armados y un soldado muertos, dijeron las autoridades.",
-                "fecha": "Sat, 05 Dec 2026 11:32:00 +0000",
-                "titulo_original": "Eight hostages among 16 killed after gold mine attack",
-                "tags": [
-                  "#Minería",
-                  "#Energía",
-                  "#Recursos"
-                ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
@@ -1246,48 +1240,52 @@
             "perfil": "Comunitario / Multilingüe",
             "noticias": [
               {
-                "titulo": "La tecnología 3D devuelve el rostro a un guerrero medieval caído en Grunwald (Polonia)",
-                "url": "https://es.euronews.com/2026/12/06/tecnologia-3d-devuelve-rostro-guerrero-medieval-caido-grunwald-polonia",
-                "resumen": "Investigadores han recreado el rostro de un guerrero del bando teutónico caído hace siglos en la batalla de Grunwald. Era un hombre robusto de entre 40 y 50 años cuyo nombre y origen siguen sin conocerse.",
-                "fecha": "Sun, 06 Dec 2026 15:14:05 +0100",
-                "titulo_original": "La tecnología 3D devuelve el rostro a un guerrero medieval caído en Grunwald (Polonia)",
+                "titulo": "Nueva batalla en el fútbol europeo: 140 clubes acusan a la UEFA de vulnerar la competencia de la UE",
+                "url": "https://es.euronews.com/2026/12/07/clubes-europeos-denuncia-uefa-comision-europea-efc-uec-competencia",
+                "resumen": "La Unión de Clubes Europeos (UEC) pidió a la Comisión Europea que investigue la relación de la UEFA con los Clubes de Fútbol Europeos (EFC), alegando una violación del derecho de la UE. Pero ¿cómo regula la UE el fútbol? Pregunte al chatbot de IA de 'Euronews'.",
+                "fecha": "Mon, 07 Dec 2026 09:50:32 +0100",
+                "titulo_original": "Nueva batalla en el fútbol europeo: 140 clubes acusan a la UEFA de vulnerar la competencia de la UE",
                 "tags": [
-                  "#Justicia",
-                  "#Instituciones",
-                  "#Polonia"
+                  "#DeepTech",
+                  "#InteligenciaArtificial",
+                  "#Innovación"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Crisis Institucional y Poder Judicial",
+                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
+                "coincidencias_count": 3
+              },
+              {
+                "titulo": "Lufthansa ofrece 2.552 millones por TAP y el Gobierno portugués defiende privatización total ya",
+                "url": "https://es.euronews.com/2026/12/07/lufthansa-ofrece-2552-millones-por-tap-y-el-gobierno-portugues-defiende-privatizacion-tota",
+                "resumen": "Lufthansa está dispuesta a pagar 2.552 millones de euros por la totalidad del capital de TAP, en una oferta que el Gobierno quiere cerrar ya. PS y Livre exigen explicaciones sobre el adelanto de la privatización, mientras los trabajadores piden cautela y garantías.",
+                "fecha": "Mon, 07 Dec 2026 09:19:53 +0100",
+                "titulo_original": "Lufthansa ofrece 2.552 millones por TAP y el Gobierno portugués defiende privatización total ya",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Donald Trump rebautiza un bosque de California en honor a John Wayne",
+                "url": "https://es.euronews.com/2026/12/07/donald-trump-rebautiza-un-bosque-de-california-en-honor-a-john-wayne",
+                "resumen": "Donald Trump ha rebautizado un bosque del sur de California como John Wayne. Días antes, el condado de Orange votó quitar el nombre del actor a un aeropuerto por comentarios racistas y homófobos en una entrevista de los años 70.",
+                "fecha": "Mon, 07 Dec 2026 09:14:30 +0100",
+                "titulo_original": "Donald Trump rebautiza un bosque de California en honor a John Wayne",
+                "tags": [
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
                 "coincidencias_count": 4
               },
               {
-                "titulo": "Qatar insta a Europa a negociar en bloque con el Golfo durante el Foro de Doha",
-                "url": "https://es.euronews.com/2026/12/06/qatar-insta-europa-negociar-bloque-golfo-durante-foro-doha",
-                "resumen": "Qatar y el Golfo buscan cooperar en bloque con Europa ante las guerras y rivalidades actuales. Durante el Foro de Doha, abordaron vías diplomáticas y alianzas en defensa, energía y comercio.",
-                "fecha": "Sun, 06 Dec 2026 14:43:40 +0100",
-                "titulo_original": "Qatar insta a Europa a negociar en bloque con el Golfo durante el Foro de Doha",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Desfile de Papá Noel inaugura el mercado de Navidad de Chișinău",
-                "url": "https://es.euronews.com/video/2026/12/06/desfile-de-papa-noel-inaugura-el-mercado-de-navidad-de-chisinau",
-                "resumen": "Unas 500 personas disfrazadas de Papá Noel desfilaron por las calles de Chisináu el 5 de diciembre de 2026, dando inicio a las fiestas. La fiesta terminó con el encendido del árbol de la ciudad bajo la nieve.",
-                "fecha": "Sun, 06 Dec 2026 14:32:47 +0100",
-                "titulo_original": "Desfile de Papá Noel inaugura el mercado de Navidad de Chișinău",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Qué país de la Unión Europea importa más café y de dónde se importa",
-                "url": "https://es.euronews.com/2026/12/06/que-pais-de-la-union-europea-importa-mas-cafe-y-de-donde-se-importa",
-                "resumen": "La importación de café de la Unión Europea en 2025 importó 2,9 millones de toneladas de café de países de fuera del bloque. España se cuela como tercer país más importador, detrás de Alemania e Italia. Ahora bien: ¿de qué países se importa más café?",
-                "fecha": "Sun, 06 Dec 2026 14:19:07 +0100",
-                "titulo_original": "Qué país de la Unión Europea importa más café y de dónde se importa",
+                "titulo": "'NAZA', 'The Trip' y rebeldía adolescente: Los mejores planes culturales en Europa esta semana",
+                "url": "https://es.euronews.com/2026/12/07/naza-the-trip-y-rebeldia-adolescente-los-mejores-planes-culturales-en-europa-esta-semana",
+                "resumen": "El documental premiado 'NAZA' se ve gratis en 'The Guardian', una exposición en París explora la juventud femenina y la temporada 5 de 'The Trip' nos lleva a Escandinavia. Esto es lo que no hay que perderse esta semana.",
+                "fecha": "Mon, 07 Dec 2026 09:11:23 +0100",
+                "titulo_original": "'NAZA', 'The Trip' y rebeldía adolescente: Los mejores planes culturales en Europa esta semana",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1302,68 +1300,66 @@
             "perfil": "Regulatorio / Políticas UE",
             "noticias": [
               {
-                "titulo": "El plan de conversaciones de paz de Ucrania incluye un camino para aliviar las sanciones a Rusia",
-                "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-                "resumen": "Los funcionarios europeos han esbozado un marco para las negociaciones, pero dicen que el proceso está estancado porque Putin no muestra ningún interés en la paz.",
-                "fecha": "Sun, 06 Dec 2026 13:15:05 +0000",
-                "titulo_original": "Ukraine peace talks plan includes path to ease sanctions on Russia",
+                "titulo": "Kallas acusa a Kushner de absorber \"todas las narrativas rusas\" sobre Ucrania",
+                "url": "https://www.politico.eu/article/eu-kaja-kallas-accuses-jared-kushner-absorbing-russia-narratives-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+                "resumen": "El máximo diplomático de la UE también calificó las relaciones transatlánticas como \"muy difíciles\".",
+                "fecha": "Mon, 07 Dec 2026 08:47:10 +0000",
+                "titulo_original": "Kallas accuses Kushner of absorbing ‘all the Russian narratives’ on Ukraine",
                 "tags": [
                   "#Diplomacia",
                   "#PolíticaExterior",
-                  "#Seguridad",
-                  "#GuerraUcrania"
+                  "#Sanciones",
+                  "#PolíticaExteriorEstados"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 5
+                "coincidencias_count": 7
               },
               {
-                "titulo": "Mercedes descarta cerrar fábricas alemanas tras acuerdo con los sindicatos",
-                "url": "https://www.politico.eu/article/mercedes-rules-out-closing-german-factories-after-deal-with-unions/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-                "resumen": "Según el acuerdo, la empresa invertirá 7.000 millones de euros en fábricas alemanas, mientras que los trabajadores aceptarán trabajar más horas sin pago adicional.",
-                "fecha": "Sun, 06 Dec 2026 10:40:04 +0000",
-                "titulo_original": "Mercedes rules out closing German factories after deal with unions",
+                "titulo": "La lechuza ha aterrizado: el nuevo jefe del banco europeo no es ni Draghi ni Lagarde",
+                "url": "https://www.politico.eu/article/pablo-hernandez-de-cos-new-european-central-bank-president/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+                "resumen": "Pablo Hernández de Cos, un tecnócrata con olfato político que construye consensos, no es ni un halcón ni una paloma.",
+                "fecha": "Mon, 07 Dec 2026 08:31:15 +0000",
+                "titulo_original": "The owl has landed: Europe’s new bank chief is no Draghi or Lagarde",
                 "tags": [
-                  "#Coches",
-                  "#Empresas",
-                  "#Competencia",
-                  "#Crisis"
+                  "#UniónBancaria",
+                  "#Bancos",
+                  "#BancosCentrales",
+                  "#GobernanzaEconómica"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Coches",
-                "coincidencias_count": 2
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
-                "titulo": "Israel dice que mató al jefe militar de Hamas en ataque a Gaza",
-                "url": "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-                "resumen": "Nafez Sabih fue el quinto líder del ala militar de Hamás desde que comenzó la guerra en Gaza en octubre de 2023.",
-                "fecha": "Sun, 06 Dec 2026 09:51:42 +0000",
-                "titulo_original": "Israel says it killed Hamas military chief in Gaza strike",
+                "titulo": "Por qué las mujeres más poderosas de Gran Bretaña no pueden ponerse de acuerdo",
+                "url": "https://www.politico.eu/podcast/politics-at-sam-and-annes/why-the-most-powerful-women-in-britain-cant-agree/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+                "resumen": "Presentado por el aeropuerto de Heathrow",
+                "fecha": "Mon, 07 Dec 2026 08:24:07 +0000",
+                "titulo_original": "Why the most powerful women in Britain can’t agree",
                 "tags": [
-                  "#AsuntosExteriores",
-                  "#Política",
-                  "#OrienteMedio",
-                  "#Geopolítica"
+                  "#PolíticaBritánica",
+                  "#PolíticaCasaSam"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 8
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
-                "titulo": "Domingo de seguridad: Cambio de poder en Israel: ¿qué está cambiando en Oriente Medio? Con melodía Sucharewicz",
-                "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/security-sunday-machtwechsel-in-israel-was-andert-sich-in-nahost-mit-melody-sucharewicz/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-                "resumen": "Desarrollado por YouTube.",
-                "fecha": "Sun, 06 Dec 2026 04:10:00 +0000",
-                "titulo_original": "Security Sunday: Machtwechsel in Israel – was ändert sich in Nahost? Mit Melody Sucharewicz",
+                "titulo": "Metsola y el regreso de la batalla por los mejores empleos en Bruselas",
+                "url": "https://www.politico.eu/podcast/brussels-playbook-podcast/metsola-and-the-return-of-brussels-top-jobs-battle/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+                "resumen": "Presentado por Naturgy.",
+                "fecha": "Mon, 07 Dec 2026 05:05:00 +0000",
+                "titulo_original": "Metsola and the return of Brussels’ top jobs battle",
                 "tags": [
-                  "#Podcast",
-                  "#PolíticaExterior",
-                  "#Gaza",
-                  "#PolíticaAlemana"
+                  "#PodcastLibroEstrategias",
+                  "#Presupuesto",
+                  "#Elecciones",
+                  "#PresupuestoUe"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 8
+                "cluster_tema": "Elecciones",
+                "coincidencias_count": 6
               }
             ],
             "estado": "OK",
@@ -1374,68 +1370,65 @@
             "perfil": "Políticas Comunitarias / Institucional Bruselas",
             "noticias": [
               {
-                "titulo": "Ministro francés opina sobre la “propaganda de Putin” sobre Kaliningrado",
-                "url": "https://www.rapporteur.com/news/french-minister-weighs-in-on-putins-propaganda-over-kaliningrad/",
-                "resumen": "Los europeos \"no tienen intención\" de bloquear el enclave ruso en el Mar Báltico, dice Jean-Noël Barrot",
-                "fecha": "Sun, 06 Dec 2026 13:22:11 +0000",
-                "titulo_original": "French minister weighs in on ‘Putin’s propaganda’ over Kaliningrad",
+                "titulo": "La trampa Meloni-Le Pen",
+                "url": "https://www.rapporteur.com/news/rapporteur-am-the-meloni-le-pen-trap/",
+                "resumen": "Además, en la edición del lunes: una gran semana para las relaciones UE-China",
+                "fecha": "Mon, 07 Dec 2026 07:05:05 +0000",
+                "titulo_original": "The Meloni-Le Pen trap",
                 "tags": [
-                  "#JeanNoëlBarrot",
-                  "#Kaliningrado",
-                  "#Política",
-                  "#Rusia"
+                  "#RelatorAm"
+                ],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "IA y descifrado de códigos: la carrera contrarreloj de Europa",
+                "url": "https://www.rapporteur.com/opinion/ai-and-codebreaking-europes-race-against-the-clock/",
+                "resumen": "A medida que la IA acelera la investigación de descifrado de códigos, Europa debe reemplazar urgentemente el cifrado actual",
+                "fecha": "Mon, 07 Dec 2026 03:00:49 +0000",
+                "titulo_original": "AI and codebreaking: Europe’s race against the clock",
+                "tags": [
+                  "#Ai",
+                  "#AgentesIa",
+                  "#SoberaníaIa",
+                  "#Ciberseguridad"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
+                "coincidencias_count": 3
+              },
+              {
+                "titulo": "La industria peletera de Rusia se duplica tras la eliminación de las sanciones de la UE",
+                "url": "https://www.rapporteur.com/news/russias-fur-industry-doubles-down-after-eu-sanctions-carve-out/",
+                "resumen": "Bruselas presentará nuevas normas sobre pieles mientras los productores rusos miran a Europa",
+                "fecha": "Mon, 07 Dec 2026 03:00:45 +0000",
+                "titulo_original": "Russia’s fur industry doubles down after EU sanctions carve-out",
+                "tags": [
+                  "#Ue",
+                  "#CultivoPieles",
+                  "#Rusia",
+                  "#Sanciones"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 5
+                "coincidencias_count": 7
               },
               {
-                "titulo": "Los eslovenos votan en referéndum sobre los recortes de impuestos para los ricos",
-                "url": "https://www.rapporteur.com/news/slovenians-vote-in-referendum-over-tax-cuts-for-the-rich/",
-                "resumen": "El primer ministro de Liubliana, que admira a Trump, promete seguir adelante con la política de \"estado barato\" independientemente del resultado",
-                "fecha": "Sun, 06 Dec 2026 10:12:53 +0000",
-                "titulo_original": "Slovenians vote in referendum over tax cuts for the rich",
+                "titulo": "Las elecciones españolas señalan una posible reactivación nuclear",
+                "url": "https://www.rapporteur.com/news/spanish-election-signals-possible-nuclear-revival/",
+                "resumen": "El giro de España hacia la derecha podría “poner un freno” al desarrollo de las energías renovables",
+                "fecha": "Mon, 07 Dec 2026 03:00:36 +0000",
+                "titulo_original": "Spanish election signals possible nuclear revival",
                 "tags": [
-                  "#JanezJanša",
-                  "#Referéndum",
-                  "#Eslovenia",
-                  "#AlivioFiscal"
+                  "#AlbertoNúñezFeijóo",
+                  "#Energía",
+                  "#Nuclear",
+                  "#Renovables"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "Los esfuerzos anticorrupción de Kiev muestran avances, dice el jefe del BERD",
-                "url": "https://www.rapporteur.com/news/kyivs-anti-graft-efforts-showing-progress-ebrd-chief-says/",
-                "resumen": "'Las... instituciones que se han creado para luchar contra la corrupción están funcionando'",
-                "fecha": "Sun, 06 Dec 2026 05:00:33 +0000",
-                "titulo_original": "Kyiv’s anti-graft efforts showing progress, EBRD chief says",
-                "tags": [
-                  "#Corrupción",
-                  "#Berd",
-                  "#OdileRenaudBasso",
-                  "#Ucrania"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 5
-              },
-              {
-                "titulo": "Las capitales consideran una mayor reversión de la prohibición de los vehículos de gasolina y diésel en la UE",
-                "url": "https://www.rapporteur.com/news/capitals-consider-further-rollback-of-eus-petrol-diesel-car-ban/",
-                "resumen": "Una nueva categoría de automóviles podría ampliar el mercado potencial de los modelos con motor de combustión después de 2035",
-                "fecha": "Sat, 05 Dec 2026 18:28:47 +0000",
-                "titulo_original": "Capitals consider further rollback of EU’s petrol, diesel car ban",
-                "tags": [
-                  "#Biocombustibles",
-                  "#Coches",
-                  "#NormasEmisionesCo2",
-                  "#CochesElectricos"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Coches",
-                "coincidencias_count": 2
+                "cluster_tema": "Soberanía de Recursos, Minería y Energía",
+                "coincidencias_count": 3
               }
             ],
             "estado": "OK",
@@ -1452,68 +1445,68 @@
             "perfil": "Liberal / Establishment",
             "noticias": [
               {
-                "titulo": "Esta barra identifica a aquellos que parecen menores de edad. Menos de 55 años, es decir.",
-                "url": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
-                "resumen": "Un bar en Estocolmo que sólo admite clientes mayores como antídoto contra la soledad se ha vuelto tan popular que a menudo hay colas en la puerta.",
-                "fecha": "Sun, 06 Dec 2026 05:01:10 +0000",
-                "titulo_original": "This Bar Cards Those Who Look Underage. Under 55, That Is.",
+                "titulo": "Los estadounidenses que creen que encontrarán una vida mejor en Rusia",
+                "url": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
+                "resumen": "Cientos de estadounidenses descontentos de todo el espectro político se han trasladado a la Rusia del presidente Vladimir V. Putin, impulsando la propaganda del Kremlin.",
+                "fecha": "Mon, 07 Dec 2026 05:01:16 +0000",
+                "titulo_original": "The Americans Who Believe They’ll Find a Better Life in Russia",
                 "tags": [
-                  "#Estocolmo(suecia)",
-                  "#BaresDiscotecas",
-                  "#Anciano",
-                  "#Edad"
+                  "#Visas",
+                  "#Putin",
+                  "#VladímirV.",
+                  "#EstadosUnidos"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 7
+              },
+              {
+                "titulo": "La cuota de mujeres en el Parlamento de la India pone a prueba la historia de desigualdad",
+                "url": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
+                "resumen": "Una nueva ley promete a las mujeres un tercio de los escaños en el Parlamento, pero la discriminación de género y la violencia sexual de larga data son desafíos mayores.",
+                "fecha": "Mon, 07 Dec 2026 05:44:18 +0000",
+                "titulo_original": "India’s Quota for Women in Parliament to Test History of Inequality",
+                "tags": [
+                  "#LegislaturasParlamentos",
+                  "#MujeresNiñas",
+                  "#Discriminación",
+                  "#LeyLegislación"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Eisenkot de Israel presiona para formar un gobierno mientras se acerca la fecha límite",
-                "url": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-                "resumen": "Gadi Eisenkot, el principal rival de Benjamín Netanyahu, tiene hasta medianoche para anunciar un nuevo gobierno. Sin embargo, podrá solicitar más tiempo al presidente.",
-                "fecha": "Sun, 06 Dec 2026 14:16:54 +0000",
-                "titulo_original": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+                "titulo": "Los fabricantes británicos de drones alcanzan el cielo y se enredan en la burocracia",
+                "url": "https://www.nytimes.com/2026/12/07/world/europe/british-drone-makers-reach-for-the-sky-and-get-tangled-in-red-tape.html",
+                "resumen": "Los empresarios y las empresas dicen que están dispuestos a invertir en la industria de defensa británica, pero las regulaciones se interponen en el camino.",
+                "fecha": "Mon, 07 Dec 2026 05:01:07 +0000",
+                "titulo_original": "British Drone Makers Reach for the Sky and Get Tangled in Red Tape",
                 "tags": [
-                  "#GuerraIsraelGaza",
-                  "#PolíticaGobierno",
-                  "#Hamás",
-                  "#PartidoLikud(israel)"
+                  "#Drones(avionesPiloto)",
+                  "#FuerzasMilitaresDefensa",
+                  "#Innovación",
+                  "#DepartamentoDefensa"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 8
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 7
               },
               {
-                "titulo": "¿Tienen los ciudadanos chinos que contarle todo al Partido Comunista?",
-                "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
-                "resumen": "El director ejecutivo de Nvidia A Jensen Huang se le preguntó en el Congreso si conocía las leyes chinas que exigen que ciudadanos como Alice Huang cooperen con los esfuerzos de inteligencia nacional.",
-                "fecha": "Sun, 06 Dec 2026 08:05:30 +0000",
-                "titulo_original": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+                "titulo": "¿Quieres una mascota pero no tienes espacio ni dinero? China tiene una aplicación de alquiler para eso.",
+                "url": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
+                "resumen": "Los jóvenes, excluidos de tener mascotas debido a los bajos ingresos y a los hogares pequeños, están pagando por la oportunidad de pasear al perro de un extraño, cuidar de un gato o incluso cuidar un pony.",
+                "fecha": "Mon, 07 Dec 2026 05:04:36 +0000",
+                "titulo_original": "Want a Pet but Don’t Have the Space or Money? China Has a Rental App for That.",
                 "tags": [
-                  "#ServiciosEspionajeE",
-                  "#LeyLegislación",
-                  "#EspionajeIndustrial",
-                  "#PolíticaGobierno"
+                  "#Mascotas",
+                  "#Gatos",
+                  "#Juventud",
+                  "#Perros"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "El rifle oxidado de mi padre y el amor perdido de la India por las armas",
-                "url": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
-                "resumen": "El rifle semiautomático, que disparó en cumplimiento de sus obligaciones policiales y como parte de celebraciones familiares, está guardado bajo llave, aparentemente para siempre. Armas como ésta ya no son algo común.",
-                "fecha": "Sun, 06 Dec 2026 05:01:11 +0000",
-                "titulo_original": "My Father’s Rusting Rifle and India’s Lost Love for Guns",
-                "tags": [
-                  "#ControlArmas",
-                  "#India",
-                  "#Pandillas",
-                  "#ComercioArmas"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "cluster_tema": "Crisis de Vivienda e Inmobiliario",
+                "coincidencias_count": 3
               }
             ],
             "estado": "OK",
@@ -1524,56 +1517,56 @@
             "perfil": "Público / Nacional",
             "noticias": [
               {
-                "titulo": "California podría ser el primer estado en exigir estándares para potentes modelos de IA",
-                "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-                "resumen": "Los legisladores de California aprobaron un proyecto de ley que busca prevenir \"catástrofes\" inducidas por la IA. Las empresas que construyen grandes modelos de IA tendrían que probar sus productos para asegurarse de que no dañan a las personas.",
-                "fecha": "Sun, 06 Dec 2026 07:38:44 -0500",
-                "titulo_original": "California could be the first state to require standards for powerful AI models",
-                "tags": [
-                  "#DeepTech",
-                  "#InteligenciaArtificial",
-                  "#Innovación"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "El líder demócrata del Senado, Chuck Schumer, dice que no buscará la reelección en 2028",
-                "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-                "resumen": "Schumer dijo al New York Times que era \"hora de pasar la antorcha\" a la próxima generación.",
-                "fecha": "Sun, 06 Dec 2026 07:25:35 -0500",
-                "titulo_original": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
-                "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "¿Podría un nuevo tratamiento para el Nilo Occidental y el dengue provenir de... iguanas?",
-                "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
-                "resumen": "Una proteína inmune que se encuentra en las iguanas tiene fuertes capacidades contra el dengue, la fiebre amarilla y el virus del Nilo Occidental. Está muy lejos de ser utilizado en humanos, pero es valioso buscar antivirales en la naturaleza.",
-                "fecha": "Sun, 06 Dec 2026 07:00:00 -0500",
-                "titulo_original": "Could a new treatment for West Nile and dengue come from… iguanas?",
+                "titulo": "Murió Thomas Begay, uno de los últimos locutores de códigos navajos supervivientes de la Segunda Guerra Mundial",
+                "url": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit",
+                "resumen": "Begay estuvo entre unos 400 hombres navajos reclutados por el Cuerpo de Marines de los EE. UU. durante la Segunda Guerra Mundial para aprender un código militar complejo basado en el idioma navajo, entonces no escrito.",
+                "fecha": "Mon, 07 Dec 2026 02:28:30 -0500",
+                "titulo_original": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Ex combatiente de ISIS reconstruye su vida en Estados Unidos. Sus partidarios dicen que merece una segunda oportunidad",
-                "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
-                "resumen": "Abdelhamid Al-Madioum, de treinta años, está de regreso en Minneapolis después de luchar para ISIS. Gravemente herido, ahora está ayudando a Estados Unidos y tratando de comenzar una nueva vida.",
-                "fecha": "Sun, 06 Dec 2026 05:00:00 -0500",
-                "titulo_original": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+                "titulo": "Gadi Eisenkot se convertirá en el próximo primer ministro de Israel: esto es lo que debe saber",
+                "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+                "resumen": "El líder de la oposición israelí, Gadi Eisenkot, ha obtenido suficiente apoyo para formar un gobierno de coalición, allanando el camino para una votación en la Knesset que lo convertiría en el decimoquinto primer ministro de Israel.",
+                "fecha": "Sun, 06 Dec 2026 15:46:57 -0500",
+                "titulo_original": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+                "tags": [
+                  "#OrienteMedio",
+                  "#Geopolítica",
+                  "#Seguridad"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
+                "coincidencias_count": 8
+              },
+              {
+                "titulo": "Un rascacielos en la capital de Arabia Saudita es alcanzado en un ataque reivindicado por los hutíes respaldados por Irán",
+                "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+                "resumen": "Un rascacielos en la capital de Arabia Saudita fue atacado el domingo por hutíes respaldados por Irán y basados ​​en el vecino Yemen, en el último ataque de alto perfil de los rebeldes en el frente más reciente de la guerra contra Irán.",
+                "fecha": "Sun, 06 Dec 2026 12:13:38 -0500",
+                "titulo_original": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
+              },
+              {
+                "titulo": "Ataque israelí mata al jefe militar de Hamás en Gaza",
+                "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+                "resumen": "El ataque se produce mientras la Junta de Paz de la administración Trump intenta avanzar en un plan para que Hamás se desarme y las fuerzas israelíes se retiren del territorio.",
+                "fecha": "Sun, 06 Dec 2026 09:55:35 -0500",
+                "titulo_original": "Israeli strike kills Hamas military chief in Gaza",
+                "tags": [
+                  "#OrienteMedio",
+                  "#Geopolítica",
+                  "#Seguridad"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
+                "coincidencias_count": 8
               }
             ],
             "estado": "OK",
@@ -1612,7 +1605,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Crisis de Vivienda e Inmobiliario",
-                "coincidencias_count": 2
+                "coincidencias_count": 3
               },
               {
                 "titulo": "Los rehenes israelíes liberados todavía tenían metralla en el cuerpo del ataque del 7 de octubre",
@@ -1641,7 +1634,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 5
+                "coincidencias_count": 7
               }
             ],
             "estado": "OK",
@@ -1658,33 +1651,22 @@
             "perfil": "Cobertura continental / Análisis pan-regional",
             "noticias": [
               {
-                "titulo": "Aduanas, inteligencia financiera y salud: las huellas de Palantir en América Latina - EL PAÍS",
-                "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLTlwYy1OMEVCOFdleWt6SW5QYVU1UEpBcFVDNllxS0Joal9nd0o2M0owRjY3UmtZQmNtVUxYR0Y2Ym9ELVYtMmVld1dzWS1majZPMTFyejVXajNQcjRpTnYyTjJVVDVXTUpJYmF2clhsaHZqMjVZNHNTTFNvY0xEaVJpUl9tc2V0NkJQMXB6UExSWDRMZlpmU3J5QU42TTRrelVTNTJhNnZJOGg3RmVrR3FmZWw5U0R4clZwRnRFRmpMd9IB1gFBVV95cUxNUDhSbFZWeXFZVDBVV1hTMlBkLV9zU3AwRm9lbDdGM3pWMDJHWnpjQVliWGNzci1TcEV4NGJXQV8yTHhxMmoyVnFhQlRUSlBsbm13OXNndzQyeHhyb1BKSHJ1Umx3eExGYm1EOHVPTjZPQkIxRTh2SEtmMHgyWGVYS1YyUkRUTExjdmhUeVpLaU1HXy13QWZkSmNYZDdDM3dCX3RiYjREOGxwem96VEFoVHlwdTl4b0dhdkZuTXVzMTRMdmhicFhmRGthNHBlS21HLV90UGxn?oc=5",
-                "resumen": "Aduanas, inteligencia financiera y salud: las huellas de Palantir en América Latina EL PAÍS",
-                "fecha": "Sat, 05 Dec 2026 09:30:00 GMT",
-                "titulo_original": "Aduanas, inteligencia financiera y salud: las huellas de Palantir en América Latina - EL PAÍS",
+                "titulo": "Washington advierte a Machado contra cambios en los acuerdos petroleros con Venezuela - EL PAÍS",
+                "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTzRXb05NbHhITTQtUGhrRXg3X25uNXp4MTd0bWZ4aUh2bDZ2dVg2dTNvLUtuNFNVV3MwTTYwVlVwNDBGc09YRHBXTDRnNnFuTVpTOW95N19TQTg4TGFFR1drWG5BZU85Vl9HQ3VvZjVGbFhfTlM5Q2xLWmVOVVBVN0o2VDNBcmp3WWFMQlBwVjlXOTRSYW4zTTNxVDM3eVVCS0pTb1ROWnpheXUtYk5fWk9pZFBwc2NOM3dYYVpycGduUXkyc2pR0gHbAUFVX3lxTE9haVZSeFdleXRzTWozZlJHWGNLZHFicFdPWE5LbG9BMGRVcDkydVBPSXlwZ3lYUnVaQWJIelpLa2xZNGNIcnpDbklNTWJjU1FtUlRya0RIblo5eTgxM1k4UlNJOXFza2NvR1FhTjh4eHVNUFZKcW9Dc016TzZIYUMyM0RGS0RNVmRpSUYxSWp2OTMwbV9LaDBFWWFlbGpnLW1yNmFWTWg0dTJiMWlHTDBNM3QxMTY1MW1KaUFsWm4zc1djOW5yRjk1cW5ERFNLUl9mUVZVRm5TQjlCVQ?oc=5",
+                "resumen": "Washington advierte a Machado contra cambios en los acuerdos petroleros con Venezuela EL PAÍS",
+                "fecha": "Sun, 06 Dec 2026 20:14:24 GMT",
+                "titulo_original": "Washington advierte a Machado contra cambios en los acuerdos petroleros con Venezuela - EL PAÍS",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Una avioneta lanza panfletos sobre La Habana pidiendo el fin del régimen comunista - EL PAÍS",
-                "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeEdzSV9zV2lWZjZ4Wk9qZU1EOTBqc085SFFIYUxwbXpnU1Jkbm1Nckk3ZDB5eEZtNHBrTnNrRDRubGtiejJOek0wb3NLNUFHczI5ZlI0T01mTHgwcFY1LWQzTEF3VW10b2F5TjA5VjBmdDRfMG5FSGVEODE0QUJFRWpnczN3QVVzenNZUVZmTDNHZ1lqOU0tdEpFVjY2OGZIaU1qaGtQcHBmbGtIb2ZNYUtMdjhQZ0ZjMkRnT05oLUk2ZmZlenY1ODU2dmF1RnV4RWZBVldOV2Y4Mnc20gHwAUFVX3lxTE9WUkJmVlNmSHlWNDZxNGh3NWQyTWRsMHczVzlyN1ZYdHNIWURYZVYxeWRrb05QeDFCS1BmRjRCSlNmX0ZfWVFndV9VdEFVVndkSlVrU19zYU1fU1BKVUVvZi04T2RtMngzakZWeGd4cTlFZDB3T0xiYWxHaDMxNnE4Nm14aEVTVkdDSW50MVVScDFvZ0hWTG5tWEtCVXR6VTExS1lQSGN6NFphUUJjV3FoMTJxN01jazJEVUNfQnFnWm1wdU9ySkMwWEJwUWlCWWgybXJ4UHg4V1NqTTJsRGprRDBJMFItSWg3OHo2WjltVQ?oc=5",
-                "resumen": "Una avioneta lanza panfletos sobre La Habana pidiendo el fin del régimen comunista EL PAÍS",
-                "fecha": "Fri, 04 Dec 2026 16:37:37 GMT",
-                "titulo_original": "Una avioneta lanza panfletos sobre La Habana pidiendo el fin del régimen comunista - EL PAÍS",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González - EL PAÍS",
-                "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdHMtUHpUdlhCajJsenY4TkpKeS1wNExTVzhfTXNJZkxOOUkxWExxLUl5MW9oM25VRGNfX1JnUEtxYjNLZ2d6SGU3MFl0MWhULTB1X0RWZ3dkWloxMERLUUZNTm9xdlVLQWlCaGt2cU9pQnBZajJhdUZJSEY4MDcyazFzUW9TaUpmWjlQOEtfWU5pYXE4VWVpR05zU2VtbmFWMFNhaGxsSHJMUEJWUjRWeVppd1pUUmhocDVqM1d3TG5QaU5wYmxYMHRuLWpyUdIB4gFBVV95cUxOZDA3X29TSVhWVHBCQjZLVTFJQ1ZkRHozc28zUHpxYktOYkljNTc5a09ta3hTTklnb0V2MWU5aEFLV3hCSkdxQ1dwdFhKNTFWSUlVRmZJdzNPZkxxM2xtYVNHQlRmQTUtbEE4MGVlajlSY05LMExaa094Y1VJeFlyRGh0RzBZQXp6ak80NWV5Y1RyWTRiMW51bEdnbzZjeDZUTXNZTFkwYWdMWFRlSzRpdkpGS05OVWFVcExESkJZNGt2eFJUUTRqODZEMWxYRzZOYTBjMGdHSVV1QUFWdmYzbFVn?oc=5",
-                "resumen": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González EL PAÍS",
-                "fecha": "Sat, 05 Dec 2026 15:40:02 GMT",
-                "titulo_original": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González - EL PAÍS",
+                "titulo": "Los animalistas entorpecen el plan de eutanasia de 10 hipopótamos en Colombia - EL PAÍS",
+                "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZG55SGMzZlFEWmpQdnJvM3hyNXF6YmFsUkI5Z0dmMllPSzZXbXBYWDNtMkFFSmNYYWEzcnhxc3pPX3NxVGhsZW4xNXFodWs1WDU0bnBTd3liSU51d0I3Sl80a2tpNlRnVUlySGFubkJsN0FVR003djdWazMtaTJ0YmdZODZ4MzZtWm9zemRCVXdMcmZGa1NKU1JPeVhqbzlzaF9id0dJU3Y4dlhHODJBdWhHeWpxOFNuWVMyMGJGQ3J3N2NfNjBzQdIB3AFBVV95cUxOOHdHREhpVXNiMTUzVFAyV1lQa1ltSUtHV29jdWl0NThRa0NqS3NKT1lITDRVRk1NQTZwMmZYZ000ZEozeTRkeTZ5b3lmNkJNT0Q1WkpXQlZuU1Ffa2FoNnVFcVhFckMzNTdoVGFVVW90c0NYS2JJV1F6ZllTcTY5eEJwUjlaUHk4UnBfSkN6Nk9McVVNX2gwVU5IMHp5a1ZqQjgyUDVuMURQR2ZZNG5FTEdJa09Fck5WMXBLd3M3cWtXZ2VQS013QTliS3U0ckJRRF9ZaGE4V3FWak1W?oc=5",
+                "resumen": "Los animalistas entorpecen el plan de eutanasia de 10 hipopótamos en Colombia EL PAÍS",
+                "fecha": "Fri, 04 Dec 2026 09:30:00 GMT",
+                "titulo_original": "Los animalistas entorpecen el plan de eutanasia de 10 hipopótamos en Colombia - EL PAÍS",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1700,6 +1682,17 @@
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
+              },
+              {
+                "titulo": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González - EL PAÍS",
+                "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdHMtUHpUdlhCajJsenY4TkpKeS1wNExTVzhfTXNJZkxOOUkxWExxLUl5MW9oM25VRGNfX1JnUEtxYjNLZ2d6SGU3MFl0MWhULTB1X0RWZ3dkWloxMERLUUZNTm9xdlVLQWlCaGt2cU9pQnBZajJhdUZJSEY4MDcyazFzUW9TaUpmWjlQOEtfWU5pYXE4VWVpR05zU2VtbmFWMFNhaGxsSHJMUEJWUjRWeVppd1pUUmhocDVqM1d3TG5QaU5wYmxYMHRuLWpyUdIB4gFBVV95cUxOZDA3X29TSVhWVHBCQjZLVTFJQ1ZkRHozc28zUHpxYktOYkljNTc5a09ta3hTTklnb0V2MWU5aEFLV3hCSkdxQ1dwdFhKNTFWSUlVRmZJdzNPZkxxM2xtYVNHQlRmQTUtbEE4MGVlajlSY05LMExaa094Y1VJeFlyRGh0RzBZQXp6ak80NWV5Y1RyWTRiMW51bEdnbzZjeDZUTXNZTFkwYWdMWFRlSzRpdkpGS05OVWFVcExESkJZNGt2eFJUUTRqODZEMWxYRzZOYTBjMGdHSVV1QUFWdmYzbFVn?oc=5",
+                "resumen": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González EL PAÍS",
+                "fecha": "Sat, 05 Dec 2026 15:40:02 GMT",
+                "titulo_original": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González - EL PAÍS",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -1710,52 +1703,52 @@
             "perfil": "Cobertura continental / Noticias en directo",
             "noticias": [
               {
-                "titulo": "Bruno Mars aparece en la Arena Coliseo de CDMX: así disfrutó de la lucha libre mexicana y las micheladas",
-                "url": "https://www.infobae.com/mexico/2026/12/06/bruno-mars-aparece-en-la-arena-coliseo-de-cdmx-asi-disfruto-de-la-lucha-libre-mexicana-y-las-micheladas/",
-                "resumen": "El cantante estadounidense acude como espectador, acompañado por integrantes de su equipo y seguridad local, para seguir la cartelera sabatina",
-                "fecha": "Sun, 06 Dec 2026 14:36:37 +0000",
-                "titulo_original": "Bruno Mars aparece en la Arena Coliseo de CDMX: así disfrutó de la lucha libre mexicana y las micheladas",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Checo Pérez finaliza en el lugar 19 dentro del Gran Premio de Abu Dhabi y se despide de la temporada 2026",
-                "url": "https://www.infobae.com/mexico/deportes/2026/12/06/gran-premio-de-abu-dhabi-en-vivo-sigue-el-minuto-a-minuto-de-la-ultima-carrera-de-checo-perez-en-la-temporada-2026/",
-                "resumen": "El piloto mexicano termina lo que fue un año complicado para él y Cadillac en su regreso a la Fórmula 1",
-                "fecha": "Sun, 06 Dec 2026 14:35:47 +0000",
-                "titulo_original": "Checo Pérez finaliza en el lugar 19 dentro del Gran Premio de Abu Dhabi y se despide de la temporada 2026",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Franco Colapinto terminó la temporada de la F1 con un 11° lugar en el Gran Premio de Abu Dhabi: Verstappen logró una gran victoria",
-                "url": "https://www.infobae.com/deportes/2026/12/06/franco-colapinto-largara-desde-el-puesto-13-el-gran-premio-de-abu-dhabi-de-la-formula-1-todo-lo-que-hay-que-saber/",
-                "resumen": "El piloto argentino busca cerrar la temporada en Alpine con los últimos puntos del año, aunque tuvo una mala largada que lo relegó en la grilla. Transmiten Fox Sports y Disney+",
-                "fecha": "Sun, 06 Dec 2026 14:33:40 +0000",
-                "titulo_original": "Franco Colapinto terminó la temporada de la F1 con un 11° lugar en el Gran Premio de Abu Dhabi: Verstappen logró una gran victoria",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Berlín acogerá en diciembre una cumbre para poner fin a las guerras de Irán y Ucrania",
-                "url": "https://www.infobae.com/america/agencias/2026/12/06/berlin-acogera-en-diciembre-una-cumbre-para-poner-fin-a-las-guerras-de-iran-y-ucrania/",
+                "titulo": "Desarticulado un grupo criminal al que se atribuyen 11 hurtos y 5 estafas en Ciudad Real",
+                "url": "https://www.infobae.com/espana/agencias/2026/12/07/desarticulado-un-grupo-criminal-al-que-se-atribuyen-11-hurtos-y-5-estafas-en-ciudad-real/",
                 "resumen": "",
-                "fecha": "Sun, 06 Dec 2026 14:32:12 +0000",
-                "titulo_original": "Berlín acogerá en diciembre una cumbre para poner fin a las guerras de Irán y Ucrania",
+                "fecha": "Mon, 07 Dec 2026 08:46:42 +0000",
+                "titulo_original": "Desarticulado un grupo criminal al que se atribuyen 11 hurtos y 5 estafas en Ciudad Real",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "La lista de deberes agroalimentarios que deberá abordar el próximo Gobierno",
+                "url": "https://www.infobae.com/espana/agencias/2026/12/07/la-lista-de-deberes-agroalimentarios-que-debera-abordar-el-proximo-gobierno/",
+                "resumen": "",
+                "fecha": "Mon, 07 Dec 2026 08:46:26 +0000",
+                "titulo_original": "La lista de deberes agroalimentarios que deberá abordar el próximo Gobierno",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Carmen Díez recorre siete décadas de arquitectura en 'Rafael Moneo, construir las ideas'",
+                "url": "https://www.infobae.com/espana/agencias/2026/12/07/carmen-diez-recorre-siete-decadas-de-arquitectura-en-rafael-moneo-construir-las-ideas/",
+                "resumen": "",
+                "fecha": "Mon, 07 Dec 2026 08:46:09 +0000",
+                "titulo_original": "Carmen Díez recorre siete décadas de arquitectura en 'Rafael Moneo, construir las ideas'",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Precio del oro en España hoy lunes 7 de diciembre: los máximos y mínimos que alcanzó el metal",
+                "url": "https://www.infobae.com/espana/2026/12/07/precio-del-oro-en-espana-hoy-lunes-7-de-diciembre-los-maximos-y-minimos-que-alcanzo-el-metal/",
+                "resumen": "Conoce cuáles fueron los últimos movimientos que registró el metal precioso en el mercado",
+                "fecha": "Mon, 07 Dec 2026 08:45:59 +0000",
+                "titulo_original": "Precio del oro en España hoy lunes 7 de diciembre: los máximos y mínimos que alcanzó el metal",
                 "tags": [
-                  "#Geopolítica",
-                  "#GuerraUcrania",
-                  "#Defensa"
+                  "#Minería",
+                  "#Energía",
+                  "#Recursos"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 5
+                "cluster_tema": "Soberanía de Recursos, Minería y Energía",
+                "coincidencias_count": 3
               }
             ],
             "estado": "OK",
@@ -1766,22 +1759,37 @@
             "perfil": "Cobertura continental / Televisión Panamericana",
             "noticias": [
               {
-                "titulo": "Nidal Hasan, autor del tiroteo en Fort Hood, fue ejecutado por un pelotón de fusilamiento - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTlZjYW1ON3czX3h2TzNkVHFXUjJHNmZ6SHZlZmZ4bUNSLUlaMkVmb21MelhpMnQwU0lmNGpUOXFqRklLb1RkOXRmc3N5NmNnaFhpZFZDUDEyaUkzN2tUTFp4S3IxWU1ERkxHa1ZjZHVzc25FSUlFa2FJck9WZXdrWC1EaW51dw?oc=5",
-                "resumen": "Nidal Hasan, autor del tiroteo en Fort Hood, fue ejecutado por un pelotón de fusilamiento CNN en Español",
-                "fecha": "Sun, 06 Dec 2026 01:35:00 GMT",
-                "titulo_original": "Nidal Hasan, autor del tiroteo en Fort Hood, fue ejecutado por un pelotón de fusilamiento - CNN en Español",
+                "titulo": "Netanyahu está a punto de perder el poder tras el anuncio del nuevo Gobierno de Eisenkot, pero aún quedan desafíos - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWkpBQm1qT3lwOVlRdTF5MjZYUlI5NkpVd1VabG9PRjZWa09VQnZzOWxvUUZEelkwY2xtaU9Ha1Q1NmJpYkxmOG9wZUxUUFRjMUQzdWtfSXZDRUpmaF9jZmxPSE1Vc0ZHd2hIdzY0OHFpZnJtWHlZYzA0cEdBMWdqVjBEb2xBdW1SOHd5cjFDRWliMGM?oc=5",
+                "resumen": "Netanyahu está a punto de perder el poder tras el anuncio del nuevo Gobierno de Eisenkot, pero aún quedan desafíos CNN en Español",
+                "fecha": "Sun, 06 Dec 2026 19:32:00 GMT",
+                "titulo_original": "Netanyahu está a punto de perder el poder tras el anuncio del nuevo Gobierno de Eisenkot, pero aún quedan desafíos - CNN en Español",
+                "tags": [
+                  "#OrienteMedio",
+                  "#Geopolítica",
+                  "#Seguridad"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
+                "coincidencias_count": 8
+              },
+              {
+                "titulo": "Nidal Hasan, autor del tiroteo de Fort Hood, murió en la primera ejecución militar en EE.UU. en 65 años. Cronología del caso - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcnN6ci02OEhacUJxQjlCWWVSclFNcEs0SzJYd1pFSmhJeU1sSHVZbkpvZUNwdFJOZ0ZBZkM5S2JQWGgtYUdJRzdzNXpvcXNCSXlJRGVOR0hGYlM3cXRHelhON0lDMTgwTGo3OTRCaXR5Y1d4bW5CNmsxdG5FbTNxWU9GWEpmOVE?oc=5",
+                "resumen": "Nidal Hasan, autor del tiroteo de Fort Hood, murió en la primera ejecución militar en EE.UU. en 65 años. Cronología del caso CNN en Español",
+                "fecha": "Sun, 06 Dec 2026 14:10:00 GMT",
+                "titulo_original": "Nidal Hasan, autor del tiroteo de Fort Hood, murió en la primera ejecución militar en EE.UU. en 65 años. Cronología del caso - CNN en Español",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Un niño de 12 años entre los tres menores acusados tras la muerte de un chef de Brooklyn por un brutal ataque en el metro - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVRZaWRFRDJtQ0Nkc3l5cHRxRTZZYWwzR0tUX0xKa0tkd2RpajFZODNHMlhpRzVEb3M5RzlVOUtVSVNCYXBuWGhzN1g5aUZnbVpvTG9NQmtzdlNzZ3hnRGJydTJPX0hxUzBaQTczZG5jU2ZVNXk4ZS1wNW0yYzk1Ni02eHlpMHBDQVdqTy1jTGNnd1cwbkZz?oc=5",
-                "resumen": "Un niño de 12 años entre los tres menores acusados tras la muerte de un chef de Brooklyn por un brutal ataque en el metro CNN en Español",
-                "fecha": "Sun, 06 Dec 2026 01:25:00 GMT",
-                "titulo_original": "Un niño de 12 años entre los tres menores acusados tras la muerte de un chef de Brooklyn por un brutal ataque en el metro - CNN en Español",
+                "titulo": "Entrevista CNN: “¿Sabe en qué me equivoqué?”: Milei reconoce uno de sus errores mientras reprende a la prensa argentina - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0NkcE5HcUFPTTBnV3ZFUGZUeG1tSVZtMDY4RkhsNEI1NWtfVEZGYmhPLXBTbmtTNGRTdk1wRzVSVjAzYmRrYXRHUmlLcllwUFpCTEJuMUlEaklDSHpfVC12MW5VMDRCc2tnWWRQWVVMUG9oc2pSY2VpVnRJTEgxTHhlcFRHWnUyUXU3dU1YZ3U5aFJsdktz?oc=5",
+                "resumen": "Entrevista CNN: “¿Sabe en qué me equivoqué?”: Milei reconoce uno de sus errores mientras reprende a la prensa argentina CNN en Español",
+                "fecha": "Mon, 07 Dec 2026 02:31:00 GMT",
+                "titulo_original": "Entrevista CNN: “¿Sabe en qué me equivoqué?”: Milei reconoce uno de sus errores mientras reprende a la prensa argentina - CNN en Español",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1793,17 +1801,6 @@
                 "resumen": "Así fue la ejecución de Nidal Hasan en Fort Hood: 13 soldados, solo 4 con balas vivas y ningún sonido del condenado CNN en Español",
                 "fecha": "Sat, 05 Dec 2026 23:42:14 GMT",
                 "titulo_original": "Así fue la ejecución de Nidal Hasan en Fort Hood: 13 soldados, solo 4 con balas vivas y ningún sonido del condenado - CNN en Español",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Rumores sobre el posible embarazo de Taylor Swift abren el debate del escrutinio del cuerpo y la maternidad de celebridades - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmdGdm5lMmtDeFZHNzA2VlhMYkk3WDBGYW85TzF1aEEzc1FMMjg0VXoxVFpwVFVSVm91dUNhRHFDMmp2dmxLRWRmMk1vbElpWnZQbUtHcTNmV2liMUtJWklkTVAtMmM5ZEZRMUJMbVc3RDhUZVpxWWhETjlOWHlHTEhnZEFUSWozV0lwTzRXQVVCNEpRQjJpVEFzd1RZQU5l?oc=5",
-                "resumen": "Rumores sobre el posible embarazo de Taylor Swift abren el debate del escrutinio del cuerpo y la maternidad de celebridades CNN en Español",
-                "fecha": "Sat, 05 Dec 2026 22:01:00 GMT",
-                "titulo_original": "Rumores sobre el posible embarazo de Taylor Swift abren el debate del escrutinio del cuerpo y la maternidad de celebridades - CNN en Español",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1823,6 +1820,19 @@
             "medio": "The Africa Report",
             "perfil": "Geopolítica / Economía Africana",
             "noticias": [
+              {
+                "titulo": "Barrow de Gambia asegura su tercer mandato mientras el voto de la oposición se fragmenta",
+                "url": "https://www.theafricareport.com/438684/gambias-barrow-secures-third-term-as-opposition-vote-fragments/",
+                "resumen": "El presidente de Gambia fue reelegido con menos del 40% de los votos, frente al 53% en 2021. Un sistema de mayoría absoluta y una oposición dividida lo llevaron al límite.",
+                "fecha": "Mon, 07 Dec 2026 08:01:02 +0000",
+                "titulo_original": "Gambia’s Barrow secures third term as opposition vote fragments",
+                "tags": [
+                  "#Política"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Política",
+                "coincidencias_count": 4
+              },
               {
                 "titulo": "Nigeria 2027: la banda de soldados de infantería del norte de Tompolo para Tinubu",
                 "url": "https://www.theafricareport.com/438312/nigeria-2027-tompolos-band-of-northern-foot-soldiers-for-tinubu/",
@@ -1863,20 +1873,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Política",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "Estado de Rivers: el reino de Wike se enfrenta a una prueba de dos rondas",
-                "url": "https://www.theafricareport.com/438607/rivers-state-wikes-kingdom-faces-a-two-round-test/",
-                "resumen": "Nyesom Wike ha doblegado a Rivers State –y a gran parte del antiguo partido gobernante de Nigeria– a su voluntad. La elección presidencial de enero mostrará si su máquina puede volver a dar resultados o si el poder se le escapará de las manos.",
-                "fecha": "Fri, 04 Dec 2026 13:55:30 +0000",
-                "titulo_original": "Rivers State: Wike’s kingdom faces a two-round test",
-                "tags": [
-                  "#Política"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Política",
-                "coincidencias_count": 9
+                "coincidencias_count": 4
               }
             ],
             "estado": "OK",
@@ -1887,51 +1884,48 @@
             "perfil": "África Francófona / Magreb",
             "noticias": [
               {
-                "titulo": "Fieles, ministros, securócratas... En Benín, ¿en quién confía Patrice Talon para dirigir el Senado?",
-                "url": "https://www.jeuneafrique.com/1867126/politique/fideles-ministres-securocrates-au-benin-sur-qui-sappuie-patrice-talon-pour-diriger-le-senat/",
-                "resumen": "El ex jefe de Estado, que asumió el cargo de la cámara alta del Parlamento el pasado mes de agosto, debería seguir influyendo en la vida política beninesa. Para ello cuenta con figuras políticas que le han sido leales.",
-                "fecha": "2026-12-06T12:25:00+00:00",
-                "titulo_original": "Fidèles, ministres, sécurocrates… Au Bénin, sur qui s’appuie Patrice Talon pour diriger le Sénat ?",
+                "titulo": "Oro, marfil, madera, medicinas... En África Central, todo tráfico está en auge",
+                "url": "https://www.jeuneafrique.com/1859381/politique/or-ivoire-bois-medicaments-en-afrique-centrale-tous-les-trafics-prosperent/",
+                "resumen": "Prometida durante mucho tiempo, la libre circulación de mercancías entre los países de la CEMAC aún está en sus inicios. Y mientras el comercio intracomunitario oficial tiene un tope del 4%, el de productos de contrabando está en auge y está traspasando fronteras, que nunca antes habían existido.",
+                "fecha": "2026-12-07T09:44:31+00:00",
+                "titulo_original": "Or, ivoire, bois, médicaments… En Afrique centrale, tous les trafics prospèrent",
                 "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
+                  "#Minería",
+                  "#Energía",
+                  "#Recursos"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
+                "cluster_tema": "Soberanía de Recursos, Minería y Energía",
+                "coincidencias_count": 3
               },
               {
-                "titulo": "Yibuti: Iman Ahmed y la pequeña música de Dinkara",
-                "url": "https://www.jeuneafrique.com/1861859/societe/djibouti-iman-ahmed-et-la-petite-musique-de-dinkara/",
-                "resumen": "Poética y llena de humor, “Abdallah superstar”, la primera novela de Iman Ahmed, sumerge al lector en el Yibuti de los años 90. Una epopeya musical que descubre a través de los vídeos filmados por su padre, Galal, que colaboró ​​con el grupo Dinkara y su carismático",
-                "fecha": "2026-12-05T16:03:24+00:00",
-                "titulo_original": "Djibouti : Iman Ahmed et la petite musique de Dinkara",
+                "titulo": "Gambia: Adama Barrow, reelegido por cinco años, felicitado por sus principales rivales",
+                "url": "https://www.jeuneafrique.com/1868713/politique/gambie-adama-barrow-reelu-pour-cinq-ans-felicite-par-ses-principaux-rivaux/",
+                "resumen": "El presidente saliente, Adama Barrow, fue reelegido para un tercer mandato con el 39% de los votos. Las dificultades económicas han surgido como el gran debate de la campaña.",
+                "fecha": "2026-12-07T09:18:20+00:00",
+                "titulo_original": "Gambie : Adama Barrow, réélu pour cinq ans, félicité par ses principaux rivaux",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Madagascar emite orden de detención internacional contra el expresidente Rajoelina",
-                "url": "https://www.jeuneafrique.com/1868693/politique/madagascar-lance-un-mandat-darret-international-contre-lex-president-rajoelina/",
-                "resumen": "El ex jefe de Estado y su primer ministro, Christian Ntsay, están siendo procesados ​​por hechos relacionados con la transferencia de cinco aviones Boeing 777 a Irán en julio de 2025 bajo matrícula temporal malgache, según un comunicado del Ministerio de Justicia.",
-                "fecha": "2026-12-05T11:44:29+00:00",
-                "titulo_original": "Madagascar lance un mandat d’arrêt international contre l’ex-président Rajoelina",
-                "tags": [
-                  "#Clima",
-                  "#Emergencias"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Emergencia Climática y Fenómenos Extremos",
-                "coincidencias_count": 2
+                "titulo": "Hakan Fidan: “A África no es necesario que le digan lo que es bueno para ella”",
+                "url": "https://www.jeuneafrique.com/1859992/politique/hakan-fidan-lafrique-na-pas-besoin-quon-lui-dicte-ce-qui-est-bon-pour-elle/",
+                "resumen": "Veinte años después del inicio de su política de apertura al continente, ¿qué busca hoy Ankara y qué propone? De cara a la próxima cumbre Türkiye-África, entrevista con el Ministro de Asuntos Exteriores turco.",
+                "fecha": "2026-12-07T08:08:52+00:00",
+                "titulo_original": "Hakan Fidan : « L’Afrique n’a pas besoin qu’on lui dicte ce qui est bon pour elle »",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
-                "titulo": "Mohamed Jalloh, vicepresidente de Sierra Leona: “El caso del narcotraficante ‘Bolle Jos’ es un problema transnacional”",
-                "url": "https://www.jeuneafrique.com/1868684/politique/mohamed-jalloh-vice-president-de-la-sierra-leone-laffaire-du-narcotrafiquant-bolle-jos-est-un-probleme-transnational/",
-                "resumen": "Desde la solicitud de extradición presentada por los Países Bajos hasta la acogida de los inmigrantes expulsados ​​de Estados Unidos, pasando por la seguridad marítima y el acercamiento con los Estados del Sahel, el vicepresidente de Sierra Leona, Mohamed Jalloh, debe aprovechar su experiencia como diplomático.",
-                "fecha": "2026-12-05T10:55:13+00:00",
-                "titulo_original": "Mohamed Jalloh, vice-président de la Sierra Leone : « L’affaire du narcotrafiquant ‘Bolle Jos’ est un problème transnational »",
+                "titulo": "Entre la AES y la CEDEAO, el difícil reto de volver a la razón",
+                "url": "https://www.jeuneafrique.com/1867749/politique/entre-laes-et-la-cedeao-le-difficile-pari-du-retour-a-la-raison/",
+                "resumen": "Entre los países del Sahel y sus vecinos se reanuda tímidamente el diálogo. Pero los imperativos económicos y de seguridad todavía chocan con la desconfianza entre los militares en el poder dentro de la Alianza de Estados del Sahel y algunos de los jefes de Estado de la Comunidad Europea.",
+                "fecha": "2026-12-07T07:58:00+00:00",
+                "titulo_original": "Entre l’AES et la Cedeao, le difficile pari du retour à la raison",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1946,67 +1940,65 @@
             "perfil": "Panafricano / Noticias directas",
             "noticias": [
               {
-                "titulo": "Costa de Marfil: Hawa Aw nombrada directora ejecutiva de AVENI-RE",
-                "url": "https://allafrica.com/stories/202612060002.html",
-                "resumen": "[allAfrica] La junta directiva de la compañía de reaseguros AVENI-RE ha anunciado el nombramiento de Hawa Aw como director ejecutivo. Anteriormente se desempeñó como Directora Ejecutiva Adjunta y toma el mando de la empresa con el mandato de consolidar sus logros, su fortaleza",
-                "fecha": "Sun, 06 Dec 2026 01:18:05 GMT",
-                "titulo_original": "Cote d'Ivoire: Hawa Aw Appointed Chief Executive Officer of AVENI-RE",
+                "titulo": "África: Toda África hoy - 7 de diciembre de 2026",
+                "url": "https://allafrica.com/stories/202612070189.html",
+                "resumen": "[toda África]",
+                "fecha": "Mon, 07 Dec 2026 06:51:15 GMT",
+                "titulo_original": "Africa: All of Africa Today - December 7, 2026",
                 "tags": [
-                  "#BancaSeguros",
-                  "#Economía",
-                  "#NegociosFinanzas",
-                  "#CostaMarfil"
+                  "#África",
+                  "#Letras",
+                  "#CulturaEntretenimiento",
+                  "#ÁfricaCentral"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Economía",
-                "coincidencias_count": 3
-              },
-              {
-                "titulo": "Nigeria: La misión preelectoral del NDI en Nigeria pide medidas urgentes para mejorar la confianza pública y la integridad electoral",
-                "url": "https://allafrica.com/stories/202612050083.html",
-                "resumen": "[NDI] Abuja – El Instituto Nacional Demócrata (NDI) presentó hoy las conclusiones y recomendaciones de su misión internacional de evaluación preelectoral (PEAM) a Nigeria, pidiendo a las partes interesadas electorales y políticas que tomen medidas urgentes y concretas para fortalecer la t pública.",
-                "fecha": "Sat, 05 Dec 2026 15:47:11 GMT",
-                "titulo_original": "Nigeria: NDI Pre-Election Mission to Nigeria Calls for Urgent Action to Enhance Public Confidence and Electoral Integrity",
-                "tags": [
-                  "#RelacionesExternas",
-                  "#Gobernancia",
-                  "#Nigeria",
-                  "#EstadosUnidos"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Nigeria",
+                "cluster_tema": "África",
                 "coincidencias_count": 2
               },
               {
-                "titulo": "África austral: El Tribunal Administrativo de la SADC honra a los magistrados salientes y toma juramento a los nuevos miembros",
-                "url": "https://allafrica.com/stories/202612010304.html",
-                "resumen": "[SADC] El Tribunal Administrativo de la Comunidad de Desarrollo de África Meridional (SADCAT) marcó un hito importante con una ceremonia de jubilación y juramento celebrada en el Tribunal Industrial de Gaborone, Botswana, el 30 de noviembre de 2026. El evento honró a seis jueces salientes por su",
-                "fecha": "Tue, 01 Dec 2026 12:53:16 GMT",
-                "titulo_original": "Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members",
+                "titulo": "Sudáfrica: Dos sudafricanos muertos en un ataque a una mina en Pakistán - Noticias breves de Sudáfrica - 7 de diciembre de 2026",
+                "url": "https://allafrica.com/stories/202612070187.html",
+                "resumen": "[toda África]",
+                "fecha": "Mon, 07 Dec 2026 06:25:25 GMT",
+                "titulo_original": "South Africa: Two South Africans Killed in Pakistan Mine Attack - South African News Briefs - December 7, 2026",
                 "tags": [
-                  "#África",
-                  "#Justicia",
-                  "#Instituciones",
-                  "#Polonia"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Crisis Institucional y Poder Judicial",
-                "coincidencias_count": 4
-              },
-              {
-                "titulo": "Malawi: Qué se necesita para cerrar la brecha de género en cirugía en África",
-                "url": "https://allafrica.com/stories/202612040397.html",
-                "resumen": "[allAfrica] Lilongwe, Malawi -- En gran parte de África, es poco común ver a un cirujano. Una mujer cirujana es aún más rara.",
-                "fecha": "Fri, 04 Dec 2026 13:20:00 GMT",
-                "titulo_original": "Malawi: What It Will Take to Close Africa's Gender Gap in Surgery",
-                "tags": [
-                  "#RelacionesExternas",
-                  "#SaludMedicina",
-                  "#Malaui",
+                  "#Gobernancia",
+                  "#Sudáfrica",
                   "#África"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "África",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Sudáfrica: uno de cada tres adultos de Sudáfrica lucha por recuperar el aliento. Muchos no saben por qué",
+                "url": "https://allafrica.com/stories/202612070211.html",
+                "resumen": "[Bhekisisa] Más de 4,4 millones de sudafricanos están demasiado sin aliento para seguir el ritmo de personas de su misma edad. Y una de cada cinco personas que se queda sin aliento no sabe por qué, escribe el neumólogo Richard van Zyl-Smit.",
+                "fecha": "Mon, 07 Dec 2026 08:26:55 GMT",
+                "titulo_original": "South Africa: One in Three SA Adults Struggle to Catch Their Breath. Many Don't Know Why",
+                "tags": [
+                  "#SaludMedicina",
+                  "#Sudáfrica",
+                  "#África"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "África",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Nigeria: Asesinatos en Plateau: Tinubu ordena una investigación a medida que aumenta el número de muertos",
+                "url": "https://allafrica.com/stories/202612070206.html",
+                "resumen": "[Premium Times] Los ataques, que ocurrieron el jueves y viernes en comunidades de los distritos de Gashish y Ropp, han dejado a miles de residentes desplazados.",
+                "fecha": "Mon, 07 Dec 2026 07:44:21 GMT",
+                "titulo_original": "Nigeria: Plateau Killings - Tinubu Orders Investigation As Death Toll Rises",
+                "tags": [
+                  "#Conflicto",
+                  "#PazSeguridad",
+                  "#Nigeria",
+                  "#ÁfricaOccidental"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Nigeria",
                 "coincidencias_count": 2
               }
             ],
@@ -2024,56 +2016,60 @@
             "perfil": "Regional / Negocios e Internacional",
             "noticias": [
               {
-                "titulo": "Los misiles DF-17 mejorados de China podrían reducir a \"cenizas\" las bases estadounidenses en Japón, según un informe",
-                "url": "https://www.scmp.com/news/china/military/article/3377027/chinas-upgraded-df-17-missiles-could-reduce-us-bases-japan-ashes-report-says",
-                "resumen": "El misil hipersónico Dongfeng-17 (DF-17) recientemente actualizado de Beijing podría fácilmente reducir a cenizas las redes de defensa antimisiles de Estados Unidos y Japón en la primera cadena de islas, según un análisis reciente. Sin embargo, su costo prohibitivo limitará el despliegue a gran escala.",
-                "fecha": "Sun, 06 Dec 2026 14:00:10 +0000",
-                "titulo_original": "China’s upgraded DF-17 missiles could reduce US bases in Japan ‘to ashes’, report says",
+                "titulo": "Las acciones inmobiliarias de China suben ante la promesa del Politburó de estabilizar el mercado inmobiliario",
+                "url": "https://www.scmp.com/business/china-business/article/3377124/china-property-stocks-rally-politburo-pledge-stabilise-housing-market",
+                "resumen": "Las acciones inmobiliarias chinas subieron el lunes después de que Beijing se comprometió a estabilizar el mercado inmobiliario en 2027, lo que indica un cambio hacia la implementación de reformas a largo plazo en lugar de depender de frecuentes estímulos a corto plazo para reactivar el sector en dificultades. Sunac China subió hasta 13,4",
+                "fecha": "Mon, 07 Dec 2026 08:33:10 +0000",
+                "titulo_original": "China property stocks rally on Politburo pledge to stabilise housing market",
+                "tags": [
+                  "#Vivienda",
+                  "#Economía"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Crisis de Vivienda e Inmobiliario",
+                "coincidencias_count": 3
+              },
+              {
+                "titulo": "Nuevo centro para ayudar a llevar medicamentos a los pacientes de Hong Kong antes, dice John Lee",
+                "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377118/new-centre-help-bring-medications-hong-kong-patients-sooner-john-lee-says",
+                "resumen": "El recién formado organismo regulador de medicamentos de Hong Kong podría ayudar a llevar medicamentos seguros y eficaces a los pacientes antes, dijo el líder de la ciudad, mientras expresaba su esperanza de una mayor colaboración con sus homólogos del continente en el impulso de aplicaciones de investigación. Hablando en la conferencia inaugural",
+                "fecha": "Mon, 07 Dec 2026 07:52:22 +0000",
+                "titulo_original": "New centre to help bring medications to Hong Kong patients sooner, John Lee says",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Los adolescentes franceses exigen el derecho a votar a los 16 años por la falta de financiación escolar",
-                "url": "https://www.scmp.com/news/world/europe/article/3377034/french-teens-demand-right-vote-16-over-lack-school-funding",
-                "resumen": "Después de meses de exigir mejores condiciones de aprendizaje en las protestas, algunos estudiantes de secundaria de Francia quieren que se cambie la ley para que los jóvenes de 16 y 17 años puedan votar en las elecciones presidenciales el próximo año. En una manifestación en París, Brune, de 17 años, dijo que estaba frustrada por no poder realizar el casting.",
-                "fecha": "Sun, 06 Dec 2026 13:00:40 +0000",
-                "titulo_original": "French teens demand right to vote at 16 over lack of school funding",
+                "titulo": "La circunvalación de Kowloon central de Hong Kong registra más de 20.000 vehículos en el primer día de la nueva sección",
+                "url": "https://www.scmp.com/news/hong-kong/transport/article/3377114/hong-kongs-central-kowloon-bypass-records-over-20000-vehicles-first-day-new-section",
+                "resumen": "La circunvalación de Kowloon Central de Hong Kong ha atendido a más de 20.000 vehículos en su nueva sección desde su apertura el domingo, reduciendo el volumen de tráfico en Kowloon East hasta en un 15 por ciento, según el Ministro de Transporte, aunque algunos automovilistas se han quejado de la superficie de la carretera con baches.",
+                "fecha": "Mon, 07 Dec 2026 07:39:38 +0000",
+                "titulo_original": "Hong Kong’s Central Kowloon Bypass records over 20,000 vehicles on first day of new section",
                 "tags": [
-                  "#Sociedad",
-                  "#Manifestaciones",
-                  "#Protestas"
+                  "#Transporte",
+                  "#Ferrocarril",
+                  "#Accidente",
+                  "#Infraestructuras"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 4
+                "cluster_tema": "Accidente Ferroviario / Red de Transporte",
+                "coincidencias_count": 3
               },
               {
-                "titulo": "China presenta su ametralladora \"Dron Terminator\" en vísperas del espectáculo aéreo de Zhuhai",
-                "url": "https://www.scmp.com/news/china/military/article/3377033/china-unveils-drone-terminator-machine-shotgun-eve-zhuhai-air-show",
-                "resumen": "China ha presentado una ametralladora antidrones antes de su exhibición aérea insignia, que se inaugura el lunes con una amplia gama de sistemas no tripulados y defensas antidrones. Es la primera arma de este tipo de China, según la emisora ​​estatal CCTV, que transmitió imágenes el domingo de t",
-                "fecha": "Sun, 06 Dec 2026 12:30:37 +0000",
-                "titulo_original": "China unveils ‘drone terminator’ machine shotgun on eve of Zhuhai air show",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "China tiene poco que perder y mucho que ganar si conecta a Kim y Trump",
-                "url": "https://www.scmp.com/opinion/china-opinion/article/3376775/china-has-little-lose-and-much-gain-if-it-connects-kim-and-trump",
-                "resumen": "La visita del líder norcoreano Kim Jong-un a Beijing la semana pasada es la última manifestación de los lazos cada vez más cálidos entre China y Corea del Norte, descritos como haber \"entrado en una nueva fase de vitalidad\". El momento es notable: Kim llegó menos de dos semanas después del P. chino.",
-                "fecha": "Sun, 06 Dec 2026 12:30:08 +0000",
-                "titulo_original": "China has little to lose and much to gain if it connects Kim and Trump",
+                "titulo": "El primer ministro tailandés enfrenta un debate de censura sobre la corrupción y la economía",
+                "url": "https://www.scmp.com/week-asia/politics/article/3377109/thai-pm-faces-no-confidence-debate-over-corruption-and-economy",
+                "resumen": "Los legisladores de la oposición lanzaron el lunes un debate de censura contra el primer ministro tailandés, Anutin Charnvirakul, y 17 legisladores, incluidos ministros del gabinete, acusando al gobierno de corrupción, nepotismo y mala gestión económica en la primera prueba parlamentaria importante de su primer ejercicio.",
+                "fecha": "Mon, 07 Dec 2026 07:10:18 +0000",
+                "titulo_original": "Thai PM faces no-confidence debate over corruption and the economy",
                 "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
+                  "#Justicia",
+                  "#Instituciones",
+                  "#Polonia"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
+                "cluster_tema": "Crisis Institucional y Poder Judicial",
+                "coincidencias_count": 5
               }
             ],
             "estado": "OK",
@@ -2096,7 +2092,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 2
+                "coincidencias_count": 3
               },
               {
                 "titulo": "La reunión conmemorativa del Día de la Libertad de Sudáfrica revela su búsqueda de dignidad y gobernanza inclusiva en la era posterior al apartheid",
