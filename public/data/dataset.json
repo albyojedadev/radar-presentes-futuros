@@ -1,5 +1,5 @@
 {
-  "fechaGeneracion": "2026-12-06T14:39:39.067Z",
+  "fechaGeneracion": "2026-12-07T08:56:23.939Z",
   "fuentesConfig": {
     "ES": {
       "nombre": "España",
@@ -3189,7 +3189,7 @@
             "CHINA"
           ],
           "numRegiones": 9,
-          "conteo": 637,
+          "conteo": 652,
           "alcance": "global",
           "tipoEtiqueta": "Sincronización Global"
         },
@@ -3205,7 +3205,7 @@
             "CHINA"
           ],
           "numRegiones": 7,
-          "conteo": 69,
+          "conteo": 73,
           "alcance": "global",
           "tipoEtiqueta": "Sincronización Global"
         },
@@ -3220,7 +3220,7 @@
             "CHINA"
           ],
           "numRegiones": 6,
-          "conteo": 60,
+          "conteo": 65,
           "alcance": "global",
           "tipoEtiqueta": "Sincronización Global"
         },
@@ -3232,7 +3232,7 @@
             "CHINA"
           ],
           "numRegiones": 3,
-          "conteo": 143,
+          "conteo": 146,
           "alcance": "regional",
           "tipoEtiqueta": "Corriente Regional"
         },
@@ -3244,7 +3244,7 @@
             "CHINA"
           ],
           "numRegiones": 3,
-          "conteo": 132,
+          "conteo": 133,
           "alcance": "regional",
           "tipoEtiqueta": "Corriente Regional"
         },
@@ -3256,7 +3256,7 @@
             "CHINA"
           ],
           "numRegiones": 3,
-          "conteo": 11,
+          "conteo": 14,
           "alcance": "regional",
           "tipoEtiqueta": "Corriente Regional"
         },
@@ -3278,7 +3278,7 @@
             "AFRICA"
           ],
           "numRegiones": 2,
-          "conteo": 48,
+          "conteo": 49,
           "alcance": "regional",
           "tipoEtiqueta": "Corriente Regional"
         },
@@ -3289,7 +3289,7 @@
             "LATAM"
           ],
           "numRegiones": 2,
-          "conteo": 11,
+          "conteo": 13,
           "alcance": "regional",
           "tipoEtiqueta": "Corriente Regional"
         },
@@ -3299,7 +3299,7 @@
             "CHINA"
           ],
           "numRegiones": 1,
-          "conteo": 91,
+          "conteo": 92,
           "alcance": "individual",
           "tipoEtiqueta": "Asunto Doméstico"
         },
@@ -3319,7 +3319,7 @@
             "US"
           ],
           "numRegiones": 1,
-          "conteo": 6,
+          "conteo": 7,
           "alcance": "individual",
           "tipoEtiqueta": "Asunto Doméstico"
         },
@@ -91174,6 +91174,342 @@
             "tipoEtiqueta": "Asunto Doméstico"
           }
         ]
+      },
+      {
+        "archivo": "INFORME_SEMANA_2026-W50.md",
+        "codigo": "2026-W50",
+        "year": 2026,
+        "rutaRelativa": "2026/INFORME_SEMANA_2026-W50.md",
+        "periodo": "Del 2026-10-30 al 2026-12-06 (33 día(s) acumulados)",
+        "analisis": {
+          "fase": "Agenda Fragmentada sin Monotema Hegemónico (2026-W50)",
+          "ejeDominante": "Dispersión informativa en España: la atención se repartió de forma equilibrada entre 'Soberanía Tecnológica, IA y Restricciones Comerciales' (182 titulares) y asuntos parlamentarios diversos sin un eje absorbente.",
+          "puntoCiego": "La cobertura española ignoró por completo el impacto de 'Conflicto Oriente Medio (Gaza / Líbano)', presente con 59 cabeceras internacionales en AFRICA, CHINA, DE, EU, FR, LATAM, UK, US (ej. 'En Gaza, los ataques israelíes matan a ocho personas, entre ellas un n...').",
+          "evaluacion": "La saturación de la atención mediática en la agenda doméstica aísla a la opinión pública de transformaciones críticas en Conflicto Oriente Medio (Gaza / Líbano), afectando a cadenas de valor y equilibrios geopolíticos multilaterales.",
+          "divergencia": "Fractura de encuadre ante 'Asuntos Generales y Dispersión': mientras cabeceras conservadoras presionan sobre fallos de gestión y responsabilidades políticas, los medios progresistas replantean el relato en la cronología técnica y las medidas de auxilio.",
+          "tesis": "La auditoría de la semana 2026-W50 constata la desconexión sistemática entre los monotemas de fricción política nacional y las corrientes subterráneas de reconfiguración material global."
+        },
+        "titulares": {
+          "ES": [
+            {
+              "titulo": "Óscar Puente descarta dimitir: “Mi forma de ser responsable es dar la cara”",
+              "medio": "El País",
+              "url": "https://elpais.com/economia/2026-10-30/oscar-puente-comparece-para-hablar-del-accidente-de-urda-dos-dias-despues-de-la-tragedia.html"
+            },
+            {
+              "titulo": "El Gobierno se plantea parar el tráfico en la línea de alta velocidad Madrid-Barcelona durante las obras de remodelación",
+              "medio": "El País",
+              "url": "https://elpais.com/economia/2026-10-30/puente-valora-parar-la-linea-de-ave-madrid-barcelona-durante-las-obras-de-remodelacion.html"
+            },
+            {
+              "titulo": "Los controladores de Atocha ordenaron seguir el protocolo equivocado antes del choque entre el AVE y el Iryo: “Me estaba liando”",
+              "medio": "El País",
+              "url": "https://elpais.com/espana/2026-10-30/los-controladores-de-atocha-ordenaron-seguir-el-protocolo-equivocado-antes-del-choque-entre-el-ave-y-el-iryo-me-estaba-liando.html"
+            },
+            {
+              "titulo": "Los expertos señalan problemas en el sistema que van más allá del error cometido por el operario que daba instrucciones desde Atocha",
+              "medio": "El País",
+              "url": "https://elpais.com/espana/2026-10-30/preguntas-y-respuestas-sobre-el-accidente-de-urda-lo-que-explican-y-lo-que-no-los-audios-entre-los-maquinistas-y-el-centro-de-control.html"
+            }
+          ],
+          "FR": [
+            {
+              "titulo": "Manifestación del 31 de octubre en París: el tribunal administrativo suspende la orden de la Prefectura de Policía que prohíbe el trayecto entre la Bastilla y la Nación, deseada por la intersindical",
+              "medio": "Le Monde",
+              "url": "https://www.lemonde.fr/societe/article/2026/10/30/manifestation-du-31-octobre-a-paris-le-tribunal-administratif-suspend-l-arrete-de-la-prefecture-de-police-interdisant-la-manifestation-entre-bastille-et-nation-souhaite-par-l-intersyndicale_6803066_3225.html"
+            },
+            {
+              "titulo": "Ataque de Trappes: la historia en vídeo de un ataque terrorista con motivo racista",
+              "medio": "Le Monde",
+              "url": "https://www.lemonde.fr/videos/video/2026/10/30/attentat-de-trappes-le-recit-en-video-d-une-attaque-terroriste-au-mobile-raciste_6803127_1669088.html"
+            },
+            {
+              "titulo": "EN VIVO, elecciones intermedias de 2026: Ted Cruz está preocupado por la movilización demócrata y teme una derrota en Texas",
+              "medio": "Le Monde",
+              "url": "https://www.lemonde.fr/international/live/2026/10/30/en-direct-midterms-2026-ted-cruz-s-inquiete-de-la-mobilisation-democrate-et-redoute-une-defaite-au-texas_6801590_3210.html"
+            },
+            {
+              "titulo": "En Polonia, destituido el presidente del Tribunal Constitucional, la policía se desplegó en Varsovia",
+              "medio": "Le Monde",
+              "url": "https://www.lemonde.fr/international/article/2026/10/30/en-pologne-le-president-du-tribunal-constitutionnel-ecarte-la-police-deployee-a-varsovie_6803134_3210.html"
+            }
+          ],
+          "DE": [
+            {
+              "titulo": "Se dice que Nelly recibió 50.000 dólares por aparecer en la gira de Taylor Swift.",
+              "medio": "Der Spiegel",
+              "url": "https://www.spiegel.de/kultur/musik/nelly-soll-fuer-auftritt-bei-taylor-swift-tour-50-000-dollar-bekommen-haben-a-eca91177-f571-4459-86a0-b944c6b357fd#ref=rss"
+            },
+            {
+              "titulo": "Polonia: Operación policial en medio de una creciente disputa sobre el Tribunal Constitucional",
+              "medio": "Der Spiegel",
+              "url": "https://www.spiegel.de/ausland/polen-polizeieinsatz-bei-eskalierendem-streit-ueber-das-verfassungsgericht-a-47bdca85-d4e4-48da-8688-d3c40f2065ad#ref=rss"
+            },
+            {
+              "titulo": "Guerra de Ucrania: Estados Unidos aprueba la venta de 500 antimisiles Patriot",
+              "medio": "Der Spiegel",
+              "url": "https://www.spiegel.de/ausland/ukraine-krieg-usa-genehmigen-verkauf-von-500-patriot-abwehrraketen-a-2a082d3f-12c3-4c6d-8ef0-a9be89feb674#ref=rss"
+            },
+            {
+              "titulo": "México: La mujer esqueleto “Catrina” que bate récords vigila la Ciudad de México",
+              "medio": "Der Spiegel",
+              "url": "https://www.spiegel.de/netzwelt/web/mexiko-rekord-skelettfrau-catrina-wacht-ueber-mexiko-stadt-a-d65fd94d-3d9f-412e-a09c-33a85bc90b2b#ref=rss"
+            }
+          ],
+          "UK": [
+            {
+              "titulo": "El gigante criptográfico Binance intenta recuperar 6.300 millones de dólares robados en un hack vinculado a Corea del Norte",
+              "medio": "BBC News (World)",
+              "url": "https://www.bbc.co.uk/news/articles/cwe8lp7zy07zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "titulo": "La reclusa estadounidense Christa Pike dice que se despertó \"confundida y dolorida\" después de una ejecución fallida",
+              "medio": "BBC News (World)",
+              "url": "https://www.bbc.co.uk/news/articles/ck62ydn7dj9eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "titulo": "Cientos de personas evacuadas de Oleshky, ocupada por Rusia, durante un inusual alto el fuego en Ucrania",
+              "medio": "BBC News (World)",
+              "url": "https://www.bbc.co.uk/news/articles/c60me298k1yeo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "titulo": "La policía se desplegó durante el enfrentamiento por el control del tribunal superior de Polonia",
+              "medio": "BBC News (World)",
+              "url": "https://www.bbc.co.uk/news/articles/crz9824d5e88o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "EU": [
+            {
+              "titulo": "El voto anticipado hispano sube un 80% en Estados Unidos, según la organización Voto Latino",
+              "medio": "Euronews",
+              "url": "https://es.euronews.com/2026/10/30/voto-anticipado-hispano-sube-80-por-ciento-eeuu-segun-voto-latino"
+            },
+            {
+              "titulo": "Estados Unidos cancela la foto del G20 tras el rechazo de diplomáticos europeos a Lavrov",
+              "medio": "Euronews",
+              "url": "https://es.euronews.com/2026/10/30/estados-unidos-cancela-la-foto-del-g20-tras-el-rechazo-de-diplomaticos-europeos-a-lavrov"
+            },
+            {
+              "titulo": "Canadá y la UE cerrarán antes de junio de 2027 la \"membresía asociada\", según Carney",
+              "medio": "Euronews",
+              "url": "https://es.euronews.com/2026/10/30/canada-y-la-ue-cerraran-antes-de-junio-de-2027-la-membresia-asociada-segun-carney"
+            },
+            {
+              "titulo": "Grand Slam de Abu Dabi 2026: Los pesos medios brillan en el segundo día",
+              "medio": "Euronews",
+              "url": "https://es.euronews.com/2026/10/30/grand-slam-de-abu-dabi-2026-los-pesos-medios-brillan-en-el-segundo-dia"
+            }
+          ],
+          "US": [
+            {
+              "titulo": "Estados Unidos enviará a decenas de personas de regreso a Afganistán, a pesar del riesgo de persecución",
+              "medio": "The New York Times",
+              "url": "https://www.nytimes.com/2026/10/30/world/asia/afghan-refugees-deported-flight-pakistan.html"
+            },
+            {
+              "titulo": "Errores de control de tráfico causaron el mortal accidente de tren en España, dice un funcionario",
+              "medio": "The New York Times",
+              "url": "https://www.nytimes.com/2026/10/30/world/europe/spain-crash-contoller-errors.html"
+            },
+            {
+              "titulo": "¿Podría Bukele de El Salvador ser el salvador de Haití?",
+              "medio": "The New York Times",
+              "url": "https://www.nytimes.com/2026/10/30/world/americas/el-salvador-haiti-soldiers-bukele.html"
+            },
+            {
+              "titulo": "Es poco probable que las elecciones de Israel cambien sus políticas y su aislamiento global",
+              "medio": "The New York Times",
+              "url": "https://www.nytimes.com/2026/10/30/world/europe/israel-election-netanyahu-eisenkot.html"
+            }
+          ],
+          "LATAM": [
+            {
+              "titulo": "Las claves del ultimátum de Bukele a las poderosas bandas de Haití tras el secuestro de 4 militares salvadoreños",
+              "medio": "BBC News Mundo",
+              "url": "https://www.bbc.com/mundo/watch/cq9vz31j8xpko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "titulo": "Un hackeo a la empresa Binance afecta a US$6.300 millones en activos digitales, el mayor robo de criptomonedas conocido",
+              "medio": "BBC News Mundo",
+              "url": "https://www.bbc.com/mundo/articles/cvze42lk562ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "titulo": "\"No ha habido un solo momento desde esa noche en que no sienta dolor\": Christa Pike habla por primera vez desde su fallida ejecución por inyección letal",
+              "medio": "BBC News Mundo",
+              "url": "https://www.bbc.com/mundo/articles/c674pd105v54o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "titulo": "Elecciones en EE.UU.: cómo influye la dura política migratoria de Trump en el bastión latino republicano del sur de Florida",
+              "medio": "BBC News Mundo",
+              "url": "https://www.bbc.com/mundo/articles/cm78pl5w7qq9o?at_medium=RSS&at_campaign=rss"
+            }
+          ],
+          "AFRICA": [
+            {
+              "titulo": "Camerún: Cómo Paul Biya aseguró la transición a la democracia",
+              "medio": "The Africa Report",
+              "url": "https://www.theafricareport.com/435001/cameroon-how-paul-biya-locked-down-the-transition-to-democracy/"
+            },
+            {
+              "titulo": "Un año después del golpe militar: el autoritarismo frustra las aspiraciones de la Generación Z de un nuevo Madagascar",
+              "medio": "The Africa Report",
+              "url": "https://www.theafricareport.com/435004/a-year-after-the-military-coup-authoritarianism-dashes-gen-z-aspirations-for-a-new-madagascar/"
+            },
+            {
+              "titulo": "Elecciones en Sudáfrica: Zille, Zuma y la batalla por las grandes ciudades",
+              "medio": "The Africa Report",
+              "url": "https://www.theafricareport.com/435020/south-africa-elections-zille-zuma-and-the-battle-for-the-big-cities/"
+            },
+            {
+              "titulo": "Nuevas sanciones de Estados Unidos profundizan la disputa entre Congo y Ruanda",
+              "medio": "The Africa Report",
+              "url": "https://www.theafricareport.com/434985/new-us-sanctions-deepen-congo-rwanda-spat/"
+            }
+          ],
+          "CHINA": [
+            {
+              "titulo": "El error de la tesis australiana de la “amenaza china”",
+              "medio": "South China Morning Post",
+              "url": "https://www.scmp.com/opinion/asia-opinion/article/3372519/flaw-australias-china-threat-thesis"
+            },
+            {
+              "titulo": "El principal periódico independiente de Rusia, Novaya Gazeta, cierra bajo presión del Kremlin",
+              "medio": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/russia-central-asia/article/3372798/russias-top-independent-newspaper-novaya-gazeta-shuts-under-kremlin-pressure"
+            },
+            {
+              "titulo": "¿Podrá Connie Chan convertirse en la primera estadounidense de origen asiático de San Francisco en el Congreso?",
+              "medio": "South China Morning Post",
+              "url": "https://www.scmp.com/news/us/us-elections/article/3372796/can-connie-chan-become-san-franciscos-first-asian-american-congress"
+            },
+            {
+              "titulo": "Carney contempla un acuerdo de junio para convertir a Canadá en el primer miembro asociado de la UE",
+              "medio": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3372794/carney-expects-conclude-talks-making-canada-eus-first-associate-member-june"
+            }
+          ]
+        },
+        "tags": [
+          {
+            "tag": "Inteligencia Artificial & Chips",
+            "regiones": [
+              "ES",
+              "FR",
+              "DE",
+              "UK",
+              "EU",
+              "US",
+              "LATAM",
+              "AFRICA",
+              "CHINA"
+            ],
+            "numRegiones": 9,
+            "conteo": 15,
+            "alcance": "global",
+            "tipoEtiqueta": "Sincronización Global"
+          },
+          {
+            "tag": "Seguridad Sanitaria & Pandemia",
+            "regiones": [
+              "FR",
+              "DE",
+              "UK",
+              "US",
+              "LATAM"
+            ],
+            "numRegiones": 5,
+            "conteo": 5,
+            "alcance": "global",
+            "tipoEtiqueta": "Sincronización Global"
+          },
+          {
+            "tag": "Elecciones en EEUU & Polarización",
+            "regiones": [
+              "FR",
+              "US",
+              "LATAM",
+              "AFRICA"
+            ],
+            "numRegiones": 4,
+            "conteo": 4,
+            "alcance": "global",
+            "tipoEtiqueta": "Sincronización Global"
+          },
+          {
+            "tag": "Guerra en Ucrania & OTAN",
+            "regiones": [
+              "DE",
+              "UK",
+              "CHINA"
+            ],
+            "numRegiones": 3,
+            "conteo": 3,
+            "alcance": "regional",
+            "tipoEtiqueta": "Corriente Regional"
+          },
+          {
+            "tag": "Agenda Política en España",
+            "regiones": [
+              "ES",
+              "CHINA"
+            ],
+            "numRegiones": 2,
+            "conteo": 3,
+            "alcance": "regional",
+            "tipoEtiqueta": "Corriente Regional"
+          },
+          {
+            "tag": "Crisis y Reformas en América Latina",
+            "regiones": [
+              "US",
+              "LATAM"
+            ],
+            "numRegiones": 2,
+            "conteo": 2,
+            "alcance": "regional",
+            "tipoEtiqueta": "Corriente Regional"
+          },
+          {
+            "tag": "Conflicto en Gaza & Mar Rojo",
+            "regiones": [
+              "US"
+            ],
+            "numRegiones": 1,
+            "conteo": 1,
+            "alcance": "individual",
+            "tipoEtiqueta": "Asunto Doméstico"
+          },
+          {
+            "tag": "Crisis Energética & Gas",
+            "regiones": [
+              "AFRICA"
+            ],
+            "numRegiones": 1,
+            "conteo": 1,
+            "alcance": "individual",
+            "tipoEtiqueta": "Asunto Doméstico"
+          },
+          {
+            "tag": "Soberanía y Recursos en África",
+            "regiones": [
+              "AFRICA"
+            ],
+            "numRegiones": 1,
+            "conteo": 1,
+            "alcance": "individual",
+            "tipoEtiqueta": "Asunto Doméstico"
+          },
+          {
+            "tag": "Potencia Industrial de China & Taiwán",
+            "regiones": [
+              "CHINA"
+            ],
+            "numRegiones": 1,
+            "conteo": 1,
+            "alcance": "individual",
+            "tipoEtiqueta": "Asunto Doméstico"
+          }
+        ]
       }
     ]
   },
@@ -91275,10 +91611,10 @@
           "impacto": "Coincidencia temática directa (studio, vfx) con la hipótesis HIP-02."
         },
         {
-          "titular": "Nuevo satélite IA-9 de Intelsat para Norteamérica",
-          "fuente": "Cine y Tele (Industria y Negocio Audiovisual España) (2026-12-05)",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdEVWUnJEZ0RDMmNnVldpd3FWSGJNd1g1MHpJZ2l1bVdXeXZDSkxQRzVfWDZGdlFYZFYwbTFSSnhGUGpDZ0xJZ0p2bkZPOEQ2OHJvdU94ZEd1bTVSYlowNDlFamJ4TlppWTNPamlHOGRYaUE5M3BITGY0RkhZRjdPWGZ3?oc=5",
-          "impacto": "Coincidencia temática directa (studio, vfx) con la hipótesis HIP-02."
+          "titular": "Google tests new Flow Agent with long video creation support",
+          "fuente": "TestingCatalog (Rastreo de Filtraciones, Pruebas A/B y Funciones Ocultas) (2026-12-05)",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPem1Cbmk3aGpTSG94aHhfUkFLb0NMbG1tbGxsNGVnWU9oTTdpWFR0c1VZWldLWFJUMzlHZE1RUzExUWdfaFFWM1NYRHdTNWRPVkRMQXBMRGpJUVYzRWJGWWlISjFmWVExYmdGTURSVzBqX1R5RGh0OW84SEpUVzk3VHNsMUdvVkFsNkhlOVZWOEF3UFFRcHE0?oc=5",
+          "impacto": "Orquestación de vídeo largo por agente que reduce barreras de coste en producción audiovisual indie."
         }
       ],
       "senalesContra": [
@@ -91368,9 +91704,9 @@
           "impacto": "Coincidencia temática directa (doblaje) con la hipótesis HIP-04."
         },
         {
-          "titular": "Nuevo satélite IA-9 de Intelsat para Norteamérica",
-          "fuente": "Cine y Tele (Industria y Negocio Audiovisual España) (2026-12-05)",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdEVWUnJEZ0RDMmNnVldpd3FWSGJNd1g1MHpJZ2l1bVdXeXZDSkxQRzVfWDZGdlFYZFYwbTFSSnhGUGpDZ0xJZ0p2bkZPOEQ2OHJvdU94ZEd1bTVSYlowNDlFamJ4TlppWTNPamlHOGRYaUE5M3BITGY0RkhZRjdPWGZ3?oc=5",
+          "titular": "UN frameworks vital for equal voice on military AI rules, says UNRCPD Dir. Deepayan Basu Ray; praises India's bias-disclosure rule",
+          "fuente": "Radar Defensa, Drones Autónomos y Contratación Militar IA (Google News) (2026-12-04)",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNT2lIMWVUSmxNN3pFRFhBdW91bzBRM2laSkRTV2dUUC1NVjRqdW52VGlXMU41MFJ5NUEzdllUMUlKVjQ5X0N6RWVWRGRxMGtjR2FsYVdRQ2E5eTAxMlpPRXZCaXNhYktub01iRjlfd1lUVkpFSDdVdjZ4dll3N2hGT3RpZWZkMk5KeFp5QlRmS2xnLUdwSkVLQl9Md0NTbXNIOE9xM1BtMDhJUGFNc0lNZUd0dVZVQ29TTGpydWZkeUdKd2hOWnhuM25Fd0lWU3QzbGdiaS04bUxWaV9OenVScElzNS1Sek4tNXE4S2ZHTWIzOF81LUFFcllPYW5LckhjSmd1dVNjQVU2S00?oc=5",
           "impacto": "Coincidencia temática directa (doblaje) con la hipótesis HIP-04."
         }
       ],
@@ -91462,15 +91798,15 @@
           "impacto": "Coincidencia temática directa (china ai) con la hipótesis HIP-06."
         },
         {
+          "titular": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
+          "fuente": "Xataka — Inteligencia Artificial y Tecnología (2026-12-06)",
+          "url": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
+          "impacto": "Negativa del ecosistema chino a frenar su desarrollo frente a la retórica de pausa occidental."
+        },
+        {
           "titular": "China's MiniMax Launches M4 AI Model With Cache on SSDs for Huawei Chips; No Outside Speed Test",
           "fuente": "Labs Frontera Orientales (DeepSeek, Qwen, Kling, Seedance/ByteDance, Hailuo/MiniMax, Hunyuan) (2026-12-05)",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOVlPYXlpQzlGS0x0M2NHNmVnVXdEYTQyVjlJYTRfOWVEbWQzeVhlVGhNVGg1d0lraUVQd3MzdVZUZndHYlYzRTl3QWlYUXhUR1U1ZUh3Y1lVMGZCeFNaN3RHbWNZaVJPZnMtWnhHTkhBWGFwV25KMjRLOUl6ZUJXVTlsTG1tZ3FOZWRGS0hRckY3Q3dmcS1xeEJhQWRCQWF4c1FFY3lJWXFmY19PUWtIaUpsd2Y1NENwbVVISjlPR1M3dXdRSXNYRC1hQ3p4NmxYUHc?oc=5",
-          "impacto": "Coincidencia temática directa (deepseek, qwen, kling) con la hipótesis HIP-06."
-        },
-        {
-          "titular": "MiniMax Shares Jump 48% on New AI Model That Uses Chinese Chips",
-          "fuente": "Labs Frontera Orientales (DeepSeek, Qwen, Kling, Seedance/ByteDance, Hailuo/MiniMax, Hunyuan) (2026-12-04)",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLV91MkUweTlUbW9OVTB4em1HTTBJdFJ1R1paaFlrS05vd2VaektBd1ZJMG4wanl0Sk4yV0dOdDZCaHA0T2VIWmh4eERVTmpqVG9OdWJBaGVUN3oyMWhxWTVsUV9pUUhnNk5CTFQ0SnJiMjVYRHRqTVBOcnM5SlFpYWJsckIwTUpaTFFDcDVqdjhCN1pVTjVISkFkd2x1cFZ5NEQ3Z2lxaXJhQUx6c0E?oc=5",
           "impacto": "Coincidencia temática directa (deepseek, qwen, kling) con la hipótesis HIP-06."
         }
       ],
@@ -91839,22 +92175,22 @@
           "impacto": "Coincidencia temática directa (cyberattack) con la hipótesis HIP-14."
         },
         {
+          "titular": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+          "fuente": "Axios AI & Tech (Primicias Geopolíticas, Seguridad y Filtraciones Washington) (2026-12-06)",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
+          "impacto": "Coordinación de emergencia EE. UU.-laboratorios para contener pánico de mercado por riesgos criptográficos de IA frontera."
+        },
+        {
+          "titular": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
+          "fuente": "Xataka — Inteligencia Artificial y Tecnología (2026-12-06)",
+          "url": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
+          "impacto": "Tensión geopolítica directa entre EE. UU. y China en la carrera hacia capacidades frontera/AGI."
+        },
+        {
           "titular": "Why some defence companies feel exposed after the AI Cyberattack on Canada",
           "fuente": "Radar Ciberseguridad Ofensiva y Ataques Automatizados con IA (Google News) (2026-12-05)",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTDV2dE4zbWhsODVNVG5pMDlBNEVHc21rZXpjc3BOV2ZHSS00dnZaM3hZM2pKaVFRSkN3bDRPN0FwSEdHN1pfSkNLVm1UaFVQelhFbHJIVk1jbEUyVVhLU3JtS1QydWczSEJlWTZEWks2TXhBLVFqRWtqTXpveGQxbEwtbVVsaVpkTXBmUTQySjFsVTdSMGNqcFRpQVdqZWJMN2F6ZjlWWkQwZzIzX3NaUW1lNTdvdw?oc=5",
           "impacto": "Coincidencia temática directa (cyberattack) con la hipótesis HIP-14."
-        },
-        {
-          "titular": "South Korea's Military AI Push Faces Vendor Lock-In Risk as 'Sovereign Tech' Emerges as New Defense AX Buzzword",
-          "fuente": "Radar Defensa, Drones Autónomos y Contratación Militar IA (Google News) (2026-12-05)",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vUTV6Q2VBNWlIN05iTXktbnVRZlQ3dUhFLThGaGFMYThRMkhmWnBMa1NRRXY4UXlJbEFzaXRoVXZ4UFdOOFZrMFZURFZxc19GUTQyY2pvbDJyOVZDUjBIeVMwQjVLaEFRU2JseXZrczkwaDlKYmc?oc=5",
-          "impacto": "Coincidencia temática directa (military, militar) con la hipótesis HIP-14."
-        },
-        {
-          "titular": "UN frameworks key for equal military AI rules: UNRCPD chief",
-          "fuente": "Radar Defensa, Drones Autónomos y Contratación Militar IA (Google News) (2026-12-05)",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZWVsZzRaLXVyMFp2cHBvblBMaUMwS2JLZEJ5T1pUMWU0U215MXI0YXJJU2U1M0VLRDVjUjYtRGl0bGd0WFJzalNjblptQm9OTXBoaXJZU0hRUWFzU1pCUHlUYTdXUG10OGtMVjBVN2tWU0NNOGhFQi1pelB3aTIxU2hRRmppV2lNT2NoRW1ZeUlFdzJRdVRwZ0xiU0h2Y3dUdy05MA?oc=5",
-          "impacto": "Coincidencia temática directa (military, militar) con la hipótesis HIP-14."
         }
       ],
       "senalesContra": [
@@ -91988,6 +92324,12 @@
       "totalSenales": 5,
       "senalesPro": [
         {
+          "titular": "Visa is expanding tools for AI-agent payments a...",
+          "fuente": "Radar Procedencia C2PA, Proof of Personhood y Pagos Máquina-a-Máquina (Google News) (2026-12-06)",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1U3ctNlBzQ0xrOTJKN0xwXzEwTTRKSGNJS1dCaEQ5azBPaVRqZFMxS21SSzBYZHgzVURCR3RGMXNhdXNpOFI5WFRFdVpBTHpEMkxHZm82bVpyc2IwX1dIdW1nZXpnb0NpVnFXVXJfR0E1NDZpS1RPYmVKWnludw?oc=5",
+          "impacto": "Infraestructura directa de pagos máquina-a-máquina y protocolos agénticos (Visa Intelligent Commerce Connect / TAP)."
+        },
+        {
           "titular": "Hackers build zero-click attacks in Microsoft Copilot — new ReLeak campaign looks to steal data from victims",
           "fuente": "Radar Agentes de Código, SWE-Bench y Personal Software (Google News) (2026-12-05)",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdG5NV1JVNUVrX196eEdNSkszLWpSNzJ5OUNmYl9RNjZYdFF5TWk5U2xPWjRZLWFIMXFRRVowV3pKX2dDY2dnd2lVWXBMNjUwVWJIV2tQalN1UXozRlVSZnpjRTBfcXdud0ZlZWRvRk5BZkpXazQyV2ROc2lsMVlSRmktZTlCYlM4NnRpSElJZFVoY2tkWjI2eUszcGdVRnhDN0ExZVNhczhkNHhUa0RIajVRYWE1WXQ0ZFp5cWZodHlId1JJcTRGZGhaYndueF9wWlY1Ym9MSWkxel95anc?oc=5",
@@ -92010,12 +92352,6 @@
           "fuente": "Radar Comercio Agéntico, Desintermediación y Protocolos de Compra (Google News) (2026-12-04)",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUTRLMlgxa202alBpX192QmFNVXhSeHRocmNybTd5ZFFBNUN6YXBKbW5WUC0yUjdEQkxxdUFCazhVWkE3UzcwT3dOSTZWdnR1ak1pcHR6NEdFWUxYVGdQdUEzNGlPREJsWnotdDVaQnVlSkxBOUZTd0gtUVcwd25KRmN3?oc=5",
           "impacto": "Coincidencia temática directa (comercio agéntico, ai overviews, desintermediación) con la hipótesis HIP-17."
-        },
-        {
-          "titular": "Researchers identify ReLeak zero-click vulnerabilities in Microsoft 365 Copilot",
-          "fuente": "Radar Comercio Agéntico, Desintermediación y Protocolos de Compra (Google News) (2026-12-04)",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd2NvWHVwQVB0VHlDNS12bDRVQjFESHo4aEpCMlRCZGo5VXpLYjljZVNpOUdVRU00a1J3V2NrRnBRWUhaRk9nTEVUa29XVWtBaXE2cEFOdDBKOHVSOFRYUFlfdkctT1NrSEhxZkNTU1ppdFBlV0dMN3c1MmtfNEFYTndZR2ZSblpRZ3ZPc0xjcWt3R2cwUUlMNERILTdERXo4QzY1aUtFNmZjaGJzX3c?oc=5",
-          "impacto": "Coincidencia temática directa (comercio agéntico, desintermediación, zero-click) con la hipótesis HIP-17."
         }
       ],
       "senalesContra": []
@@ -92356,6 +92692,6 @@
       "senalesContra": []
     }
   ],
-  "totalSemanas": 362,
+  "totalSemanas": 363,
   "totalAnuarios": 7
 }
