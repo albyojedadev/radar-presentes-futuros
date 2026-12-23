@@ -1,5 +1,5 @@
 {
-  "fechaGeneracion": "2026-12-22T09:49:21.647Z",
+  "fechaGeneracion": "2026-12-23T08:52:40.444Z",
   "fuentesConfig": {
     "ES": {
       "nombre": "España",
@@ -207,63 +207,56 @@
     }
   },
   "noticiasHoy": {
-    "fecha": "2026-12-22",
-    "timestamp": "2026-12-22 09:46:55",
+    "fecha": "2026-12-23",
+    "timestamp": "2026-12-23 08:49:28",
     "analisisEspana": {
-      "porcentaje_domestico": "83% Enfoque Doméstico",
+      "porcentaje_domestico": "50% Doméstico / 50% Exterior",
       "monotema": {
-        "titulo": "Agenda Fragmentada (Sin Monotema Hegemónico • 17% Máximo)",
-        "descripcion": "Dispersión informativa en las 6 cabeceras: la atención se reparte de forma dividida entre 'LoteríaNavidad' (4 titulares) y 'Mercados de Divisas y Finanzas' (3 aperturas), sin un relato único unánime."
+        "titulo": "Elecciones y Pugna Institucional EE.UU. (12 de 24 titulares • 50%)",
+        "descripcion": "Vuelco temático en España: la actualidad internacional lidera la portada con 12 cabeceras volcadas en 'Elecciones y Pugna Institucional EE.UU.', desplazando el foco de la política nacional."
       },
       "polarizacion": {
-        "titulo": "Divergencia de Agenda: Foco Editorial Escindido",
-        "descripcion": "Fractura de selección de apertura: mientras la prensa progresista (El País, elDiario.es) vuelca su portada en 'Lotería' (3 de 8 titulares), las cabeceras conservadoras (El Mundo, ABC) priorizan 'LoteríaNavidad' (2 aperturas), reflejando dos jerarquías informativas contrapuestas."
+        "titulo": "Fractura de Encuadre en torno a 'Elecciones y Pugna Institucional EE.UU.'",
+        "descripcion": "Contraste editorial directo ante el mismo suceso: mientras cabeceras conservadoras (El Mundo, ABC) titulan con foco en 'Feijóo aúpa a Cayetana para \"elevar la categoría\" del Congre...', los medios progresistas (El País, elDiario.es) replantean el relato destacando 'España en 350 escaños: ¿cuánto se parece el nuevo Congreso a...'."
       },
       "contraste": {
-        "titulo": "Eclipsamiento por Foco Local (83% Doméstico)",
-        "descripcion": "El predominio de la controversia política y social interna relega a un segundo plano acontecimientos internacionales de primer orden cubiertos en el resto del mundo, como Elecciones y Pugna Institucional EE.UU. y Guerra Ucrania / Rusia / Frente Oriental."
+        "titulo": "Agenda Dividida: 50% Doméstico / 50% Exterior",
+        "descripcion": "Pese al reparto equilibrado entre noticias nacionales e internacionales, el foco exterior se polariza en torno a EE.UU., omitiendo corrientes de fondo que marcan el día en otros continentes, como Conflicto Oriente Medio (Gaza / Líbano) y Tecnología Disruptiva, IA y Biotecnología."
       }
     },
     "puntosCiegos": [
       {
         "id": "PC-01",
-        "titulo": "Elecciones y Pugna Institucional EE.UU.",
-        "titular_noticia": "Batalla por el oro en Venezuela: según Reuters, dos compañías mineras chocan por un yacimiento, con Trump en el medio",
-        "impacto": "Asimetría informativa: Mientras 14 cabeceras internacionales en AFRICA, CHINA, DE, FR, LATAM, UK, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
+        "titulo": "Conflicto Oriente Medio (Gaza / Líbano)",
+        "titular_noticia": "Entre Gadi Eisenkot, jefe del Gobierno israelí, y Donald Trump, un primer punto de encuentro",
+        "impacto": "Asimetría informativa: Mientras 9 cabeceras internacionales en DE, FR, UK, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
         "bloques_afectados": [
-          "AFRICA",
-          "CHINA",
           "DE",
           "FR",
-          "LATAM",
           "UK",
           "US"
         ]
       },
       {
         "id": "PC-02",
-        "titulo": "Guerra Ucrania / Rusia / Frente Oriental",
-        "titular_noticia": "Garry Kasparov: “Estoy convencido de que Marine Le Pen y Jean-Luc Mélenchon son los dos finalistas favoritos de Putin para las elecciones presidenciales”",
-        "impacto": "Asimetría informativa: Mientras 12 cabeceras internacionales en CHINA, DE, EU, FR, UK, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
+        "titulo": "Tecnología Disruptiva, IA y Biotecnología",
+        "titular_noticia": "Escándalo de espionaje en Nvidia: el equipo de transición reemplazará a Huang",
+        "impacto": "Asimetría informativa: Mientras 5 cabeceras internacionales en AFRICA, CHINA, DE, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
         "bloques_afectados": [
+          "AFRICA",
           "CHINA",
           "DE",
-          "EU",
-          "FR",
-          "UK",
           "US"
         ]
       },
       {
         "id": "PC-03",
-        "titulo": "Tecnología Disruptiva, IA y Biotecnología",
-        "titular_noticia": "Pacto de noticias: la ONU encuentra al sucesor temporal de Guterres",
-        "impacto": "Asimetría informativa: Mientras 9 cabeceras internacionales en CHINA, DE, EU, LATAM, UK, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
+        "titulo": "Guerra Ucrania / Rusia / Frente Oriental",
+        "titular_noticia": "Ataques rusos matan al menos a 10 personas en Ucrania en vísperas del alto el fuego navideño",
+        "impacto": "Asimetría informativa: Mientras 5 cabeceras internacionales en AFRICA, EU, UK, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
         "bloques_afectados": [
-          "CHINA",
-          "DE",
+          "AFRICA",
           "EU",
-          "LATAM",
           "UK",
           "US"
         ]
@@ -279,68 +272,68 @@
             "perfil": "Centro-Izquierda / Generalista",
             "noticias": [
               {
-                "titulo": "Sorteo de Lotería de Navidad 2026, en directo | 54028, sexto quinto premio de la Lotería de Navidad",
-                "url": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
-                "resumen": "46081, 80438, 94529, 91256 y 09445, los otros cuatro quintos | Las ventas han aumentado un 2,3%, hasta 3.637 millones de euros, de los que se reparten 2.870 millones en premios",
-                "fecha": "Tue, 22 Dec 2026 09:40:26 GMT",
-                "titulo_original": "Sorteo de Lotería de Navidad 2026, en directo | 54028, sexto quinto premio de la Lotería de Navidad",
+                "titulo": "España en 350 escaños: ¿cuánto se parece el nuevo Congreso al país que representa?",
+                "url": "https://elpais.com/espana/2026-12-23/espana-en-350-escanos-cuanto-se-parece-el-nuevo-congreso-al-pais-que-representa.html",
+                "resumen": "Comparamos el nuevo hemiciclo con la población española: de la edad de los diputados y su lugar de nacimiento a sus estudios y las viviendas que declaran",
+                "fecha": "Wed, 23 Dec 2026 04:40:00 GMT",
+                "titulo_original": "España en 350 escaños: ¿cuánto se parece el nuevo Congreso al país que representa?",
                 "tags": [
-                  "#LoteríaNavidad",
-                  "#PremiosLotería",
-                  "#Lotería",
-                  "#LoteríaNacional"
+                  "#CongresoDiputados",
+                  "#España",
+                  "#Política",
+                  "#Políticos"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "LoteríaNavidad",
-                "coincidencias_count": 2
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
               },
               {
-                "titulo": "¿Y si te toca el Gordo? Lo que hacen los premiados, según los datos",
-                "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-22/y-si-te-toca-el-gordo-lo-que-hacen-los-premiados-segun-los-datos.html",
-                "resumen": "Nuevo episodio del pódcast ‘Entre datos, con Kiko Llaneras’, sobre si merece la pena jugar a la Lotería de Navidad, qué hacen quienes ganan y quién ha conseguido ganarle al azar",
-                "fecha": "Tue, 22 Dec 2026 04:45:01 GMT",
-                "titulo_original": "¿Y si te toca el Gordo? Lo que hacen los premiados, según los datos",
+                "titulo": "El Congreso mide el alcance del primer pacto de legislatura entre PP y Vox",
+                "url": "https://elpais.com/espana/2026-12-23/el-congreso-mide-el-alcance-del-primer-pacto-de-legislatura-entre-pp-y-vox.html",
+                "resumen": "Las derechas llegan a la constitución de las Cortes con un acuerdo que otorga a Cayetana Álvarez de Toledo la Presidencia de la Cámara baja. El uso de los pinganillos queda en el aire",
+                "fecha": "Wed, 23 Dec 2026 04:30:01 GMT",
+                "titulo_original": "El Congreso mide el alcance del primer pacto de legislatura entre PP y Vox",
                 "tags": [
-                  "#Podcast",
-                  "#LoteríaNavidad",
-                  "#Lotería",
-                  "#Elecciones"
+                  "#España",
+                  "#CongresoDiputados",
+                  "#Senado",
+                  "#GruposParlamentarios"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Podcast",
-                "coincidencias_count": 2
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
               },
               {
-                "titulo": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
-                "url": "https://elpais.com/loteria-de-navidad/2026-12-22/cuanto-recauda-hacienda-con-la-loteria-de-navidad-que-premios-hay-que-declarar.html",
-                "resumen": "La retención puede alcanzar los 186 millones de euros, un aumento de 6,37 millones respecto a 2025",
-                "fecha": "Tue, 22 Dec 2026 04:30:00 GMT",
-                "titulo_original": "¿Cuánto recauda Hacienda con la Lotería de Navidad? ¿Qué premios hay que declarar?",
+                "titulo": "Cayetana Álvarez de Toledo, “la portavoz de ella misma” que se erige en tercera autoridad del Estado",
+                "url": "https://elpais.com/espana/2026-12-23/cayetana-alvarez-de-toledo-la-portavoz-de-ella-misma-que-sera-tercera-autoridad-del-estado.html",
+                "resumen": "Alberto Núñez Feijóo eleva a la dirigente popular, enfrentada en el pasado a Rajoy y Casado, a presidenta del Congreso",
+                "fecha": "Wed, 23 Dec 2026 04:30:01 GMT",
+                "titulo_original": "Cayetana Álvarez de Toledo, “la portavoz de ella misma” que se erige en tercera autoridad del Estado",
                 "tags": [
-                  "#LoteríaNavidad",
-                  "#PremiosLotería",
-                  "#Lotería",
-                  "#LoteríaNacional"
+                  "#España",
+                  "#CongresoDiputados",
+                  "#Pp",
+                  "#CayetanaÁlvarezToledo"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "LoteríaNavidad",
-                "coincidencias_count": 2
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
               },
               {
-                "titulo": "“Lo peor que me ha pasado en la vida es que me toque el Gordo”: la miniserie que recuerda la pesadilla navideña de Villamanín",
-                "url": "https://elpais.com/television/2026-12-22/lo-peor-que-me-ha-pasado-en-la-vida-es-que-me-toque-el-gordo-la-miniserie-que-recuerda-la-pesadilla-navidena-de-villamanin.html",
-                "resumen": "Un documental en tres episodios ya disponible en Movistar Plus repasa la historia de un premio que dividió a todo un pueblo",
-                "fecha": "Tue, 22 Dec 2026 04:30:01 GMT",
-                "titulo_original": "“Lo peor que me ha pasado en la vida es que me toque el Gordo”: la miniserie que recuerda la pesadilla navideña de Villamanín",
+                "titulo": "21 años, un escaño de Vox por Granada y estudiante de doble grado: así es la diputada más joven de la democracia",
+                "url": "https://elpais.com/espana/2026-12-23/21-anos-un-escano-de-vox-por-granada-y-estudiante-de-doble-grado-asi-es-la-diputada-mas-joven-de-la-democracia.html",
+                "resumen": "Elisa Gómez-Caminero, que llegó al partido a través de Vox Jóvenes, compaginará la actividad parlamentaria con los exámenes de Derecho y Relaciones Internacionales",
+                "fecha": "Wed, 23 Dec 2026 04:30:01 GMT",
+                "titulo_original": "21 años, un escaño de Vox por Granada y estudiante de doble grado: así es la diputada más joven de la democracia",
                 "tags": [
-                  "#Televisión",
-                  "#Documental",
-                  "#SeriesDocumentales",
-                  "#SeriesEspañolas"
+                  "#EleccionesGenerales",
+                  "#GobiernoEspaña",
+                  "#CongresoDiputados",
+                  "#Senado"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Televisión",
-                "coincidencias_count": 2
+                "cluster_tema": "CongresoDiputados",
+                "coincidencias_count": 3
               }
             ],
             "estado": "OK",
@@ -351,64 +344,68 @@
             "perfil": "Centro-Derecha / Generalista",
             "noticias": [
               {
-                "titulo": "Quintos premios de la Lotería de Navidad 2026: 09.445, 91.256, 94.529, 80.438, 46.081 y 54.028",
-                "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b23c7b8fdddff4f378b4599.html",
-                "resumen": "Hay ocho quintos premios, dotado cada uno con 6.000 euros al décimo o 300 euros por cada euro jugado Leer",
-                "fecha": "Tue, 22 Dec 2026 09:45:34 +0100",
-                "titulo_original": "Quintos premios de la Lotería de Navidad 2026: 09.445, 91.256, 94.529, 80.438, 46.081 y 54.028",
+                "titulo": "Feijóo aúpa a Cayetana para \"elevar la categoría\" del Congreso y perfila a Gamarra como ministra",
+                "url": "https://www.elmundo.es/espana/2026/12/22/6b2ac915e85ece011a8b4580.html",
+                "resumen": "El PP celebra el nombramiento de manera unánime y espera que su primera medida sea eliminar los pinganillos Leer",
+                "fecha": "Tue, 22 Dec 2026 22:41:04 +0100",
+                "titulo_original": "Feijóo aúpa a Cayetana para \"elevar la categoría\" del Congreso y perfila a Gamarra como ministra",
                 "tags": [
-                  "#Dda",
-                  "#LoteríaNavidad",
-                  "#Navidad",
-                  "#Mercados"
+                  "#Pp",
+                  "#CongresoDiputados",
+                  "#CayetanaÁlvarezToledo",
+                  "#Nlpremium"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Mercados de Divisas y Finanzas",
-                "coincidencias_count": 3
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
               },
               {
-                "titulo": "España se gasta más que nunca en la Lotería de Navidad: 83 millones más que en 2025",
-                "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a2911e9cf4a79208b457e.html",
-                "resumen": "El gasto medio por habitante asciende a 73,30 euros y las ventas crecen en todas las provincias españolas. Soria vuelve a liderar el gasto por habitante, con 259,71 euros, mientras que Madrid es la comunidad que más lotería vende Leer",
-                "fecha": "Tue, 22 Dec 2026 08:45:53 +0100",
-                "titulo_original": "España se gasta más que nunca en la Lotería de Navidad: 83 millones más que en 2025",
+                "titulo": "\"Política perdonavidas de laboratorio\": la guerra abierta de Vox contra Cayetana Álvarez de Toledo antes de los 52 'síes'",
+                "url": "https://www.elmundo.es/espana/2026/12/23/6b2ae02ee4d4d8c2738b459d.html",
+                "resumen": "\"Se escucha más a sí misma que a los demás\", dijo Abascal en campaña electoral sobre quien hoy será elegida presidenta del Congreso gracias a sus votos Leer",
+                "fecha": "Wed, 23 Dec 2026 01:45:41 +0100",
+                "titulo_original": "\"Política perdonavidas de laboratorio\": la guerra abierta de Vox contra Cayetana Álvarez de Toledo antes de los 52 'síes'",
                 "tags": [
-                  "#LoteríaNavidad",
-                  "#EstherMucientes"
+                  "#SantiagoAbascalConde",
+                  "#AlbertoNúñezFeijóo",
+                  "#Pp",
+                  "#Vox"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "LoteríaNavidad",
-                "coincidencias_count": 2
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
               },
               {
-                "titulo": "Las heridas invisibles del Gordo de Villamanín, un año después: \"No me imaginé que estuvieran tan mal\"",
-                "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/20/6b25164afdddff90568b4580.html",
-                "resumen": "Paula Palacios, directora de la serie documental de Movistar Plus+, revela a EL MUNDO lo que vivieron los nueve miembros de la comisión de fiestas cuando descubrieron el agujero de cuatro millones de euros, las amistades que se rompieron para siempre y el sorprendente comportamie",
-                "fecha": "Sun, 20 Dec 2026 21:29:31 +0100",
-                "titulo_original": "Las heridas invisibles del Gordo de Villamanín, un año después: \"No me imaginé que estuvieran tan mal\"",
+                "titulo": "La mano dura, con acento de seda, que llega con Cayetana: adiós a los pinganillos y límites a los 'juramentos imaginativos'",
+                "url": "https://www.elmundo.es/espana/2026/12/22/6b2ac936e85ececc678b458f.html",
+                "resumen": "Álvarez de Toledo desembarca en el Congreso tras proponer acabar con el uso de lenguas cooficiales Leer",
+                "fecha": "Tue, 22 Dec 2026 22:40:48 +0100",
+                "titulo_original": "La mano dura, con acento de seda, que llega con Cayetana: adiós a los pinganillos y límites a los 'juramentos imaginativos'",
                 "tags": [
-                  "#LoteríaNavidad",
-                  "#Televisión",
-                  "#MovistarPlus",
-                  "#EstherMucientes"
+                  "#CongresoDiputados",
+                  "#CayetanaÁlvarezToledo",
+                  "#Pp",
+                  "#Vox"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "LoteríaNavidad",
-                "coincidencias_count": 2
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
               },
               {
-                "titulo": "Una hermandad de Ciempozuelos vende papeletas de la Lotería de Navidad con un número equivocado",
-                "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a3b91e85eceee758b4571.html",
-                "resumen": "La hermandad juega el número 67.238 pero las papeletas llevan el número 68.238 Leer",
-                "fecha": "Tue, 22 Dec 2026 10:01:36 +0100",
-                "titulo_original": "Una hermandad de Ciempozuelos vende papeletas de la Lotería de Navidad con un número equivocado",
+                "titulo": "Anatomía del nuevo Congreso: de la paridad milimétrica del PP a los dos oros olímpicos que ahora se sientan en la Cámara",
+                "url": "https://www.elmundo.es/espana/2026/12/22/6b2aaf5dfc6c8351068b458f.html",
+                "resumen": "Leer",
+                "fecha": "Tue, 22 Dec 2026 22:40:30 +0100",
+                "titulo_original": "Anatomía del nuevo Congreso: de la paridad milimétrica del PP a los dos oros olímpicos que ahora se sientan en la Cámara",
                 "tags": [
-                  "#LoteríaNacional",
-                  "#Madrid"
+                  "#AlbertoHernández",
+                  "#MaríaAlcántara",
+                  "#Pp",
+                  "#Psoe"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "LoteríaNacional",
-                "coincidencias_count": 2
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
               }
             ],
             "estado": "OK",
@@ -419,44 +416,47 @@
             "perfil": "Conservador / Tradicional",
             "noticias": [
               {
-                "titulo": "Los quintos, los protagonistas de la tercera tabla: el 91256, el 09445, el 54028 y el 68127, los afortunados",
-                "url": "https://www.abc.es/loteria-de-navidad/loteria-navidad-2026-directo-horario-sorteo-comprobar-premios-gordo-hoy-20261222085500-di.html",
-                "resumen": "Sigue en directo el Sorteo Extraordinario de la Lotería de Navidad 2026 , con el número agraciado con el Gordo , los premios, dónde ha tocado, terminaciones, reintegro, pedrea, comprobador de décimos y últimas noticias del sorteo hoy, martes, 22 de diciembre.Premios Lotería de Na",
-                "fecha": "Tue, 22 Dec 2026 10:43:14 +0100",
-                "titulo_original": "Los quintos, los protagonistas de la tercera tabla: el 91256, el 09445, el 54028 y el 68127, los afortunados",
+                "titulo": "El PIB crece un 0,7% en el tercer trimestre, apoyado en el consumo y las exportaciones",
+                "url": "https://www.abc.es/economia/pib-crece-tercer-trimestre-apoyado-consumo-exportaciones-20261223090234-nt.html",
+                "resumen": "La nueva legislatura que echa a andar este mismo miércoles se enfrenta a varios frentes abiertos, con la vivienda como mayor reto, pero lo hará también en un contexto de crecimiento económico, como ha vuelto a confirmar el INE. El Producto Interior Bruto (PIB) creció un 0,7% en t",
+                "fecha": "Wed, 23 Dec 2026 09:31:56 +0100",
+                "titulo_original": "El PIB crece un 0,7% en el tercer trimestre, apoyado en el consumo y las exportaciones",
+                "tags": [
+                  "#Vivienda",
+                  "#Economía"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Crisis de Vivienda e Inmobiliario",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Las 10 mejores ofertas de hoy (23 de diciembre) en Amazon: hasta un 61% en Levi's, Puma y más",
+                "url": "https://www.abc.es/favorito/ofertas-amazon-hoy-navidad-puma-oral-b-beats-braun-hasta-61-por-ciento-20261222060003-nt.html",
+                "resumen": "Mañana ya es Nochebuena y en muchas casas la lista de regalos sigue con huecos. Hemos repasado las rebajas que Amazon tiene activas este 23 de diciembre y nos hemos quedado con diez . Van de unas zapatillas a un calefactor, pasando por cepillos eléctricos, auriculares y una malet",
+                "fecha": "Wed, 23 Dec 2026 09:24:13 +0100",
+                "titulo_original": "Las 10 mejores ofertas de hoy (23 de diciembre) en Amazon: hasta un 61% en Levi's, Puma y más",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Aurelia, la lotera que ha regado Granollers con 3,3 millones: «Estamos contentos de que se hayan quedado aquí»",
-                "url": "https://www.abc.es/espana/cataluna/aurelia-lotera-regado-granollers-millones-contentos-quedado-20261222101728-nt.html",
-                "resumen": "Una administración de Granollers (Barcelona) ha vendido 55 series de un quinto premio de la Lotería de Navidad: el 94529. No había pasado ni una hora desde el comienzo del sorteo cuando los niños de San Ildefonso habían cantado ya tres de estos premios, entre ellos, el que ha reg",
-                "fecha": "Tue, 22 Dec 2026 10:42:25 +0100",
-                "titulo_original": "Aurelia, la lotera que ha regado Granollers con 3,3 millones: «Estamos contentos de que se hayan quedado aquí»",
+                "titulo": "Cinco herramientas sin cable por menos de 65 euros para los arreglos de casa del fin de semana",
+                "url": "https://www.abc.es/favorito/herramientas-sin-cable-worx-yofidra-rebajadas-dia-de-marcas-aliexpress-menos-65-euros-cada-tarea-20261221062300-nt.html",
+                "resumen": "AliExpress celebra estos días su Día de marcas y una parte de las rebajas ha caído en la caja de herramientas. Entre las ofertas hay destornilladores de bolsillo, taladros, amoladoras y sierras. Todo sin cable y pensado para el que arregla cosas en casa los fines de semana, no pa",
+                "fecha": "Wed, 23 Dec 2026 09:22:24 +0100",
+                "titulo_original": "Cinco herramientas sin cable por menos de 65 euros para los arreglos de casa del fin de semana",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "El 5, el número más agraciado en el Gordo; el 1, el que menos ha tocado",
-                "url": "https://www.abc.es/loteria-de-navidad/loteria-navidad-2026-directo-horario-sorteo-comprobar-premios-gordo-hoy-20261222085500-di.html",
-                "resumen": "Sigue en directo el Sorteo Extraordinario de la Lotería de Navidad 2026 , con el número agraciado con el Gordo , los premios, dónde ha tocado, terminaciones, reintegro, pedrea, comprobador de décimos y últimas noticias del sorteo hoy, martes, 22 de diciembre.Premios Lotería de Na",
-                "fecha": "Tue, 22 Dec 2026 10:40:43 +0100",
-                "titulo_original": "El 5, el número más agraciado en el Gordo; el 1, el que menos ha tocado",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "El papa, el obispo y el capitán 'pescanovias' buscan suerte entre disfraces y noches al raso en el Teatro Real",
-                "url": "https://www.abc.es/espana/madrid/papa-obispo-capitan-pescanovias-buscan-suerte-disfraces-20261222093532-nt.html",
-                "resumen": "La cola para entrar en el Teatro Real daba prácticamente la vuelta al edificio a las siete de la mañana. El frío y el viento habían acompañado a quienes llevaban horas, e incluso días, esperando para conseguir un sitio en el sorteo de la Lotería de Navidad . Pero el cansancio no ",
-                "fecha": "Tue, 22 Dec 2026 10:40:35 +0100",
-                "titulo_original": "El papa, el obispo y el capitán 'pescanovias' buscan suerte entre disfraces y noches al raso en el Teatro Real",
+                "titulo": "Samsung y Google Pixel, rebajados en AliExpress: móviles con hasta 7 años de actualizaciones",
+                "url": "https://www.abc.es/favorito/cambiar-de-movil-cada-dos-anos-sale-caro-y-estos-cuatro-galaxy-y-pixel-rebajados-tienen-entre-6-y-7-20261222062303-nt.html",
+                "resumen": "Las actualizaciones son lo que más alarga hoy la vida de un móvil. Mientras el fabricante siga mandando versiones nuevas de Android y parches de seguridad , el teléfono sigue siendo seguro y las apps funcionan como el primer día.AliExpress ha rebajado cuatro móviles de Samsung y ",
+                "fecha": "Wed, 23 Dec 2026 09:20:55 +0100",
+                "titulo_original": "Samsung y Google Pixel, rebajados en AliExpress: móviles con hasta 7 años de actualizaciones",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -471,63 +471,67 @@
             "perfil": "Izquierda Progresista / Digital",
             "noticias": [
               {
-                "titulo": "Lotería de Navidad 2026 en directo: el 68.127, séptimo quinto premio del Sorteo de El Gordo",
-                "url": "https://www.eldiario.es/loteria-de-navidad/loteria-navidad-2026-directo-ultima-hora-sorteo-gordo_133_13740467.html",
-                "resumen": "Los quintos premios del Sorteo de El Gordo han sido los primeros en aparecer: el 46.081, el 80.438 (vendido íntegramente en Baza, Granada), el 94.529, 91.256, el 09.445, el 54.028 (vendido solo en Ripollet y Reus) y el 68.127 (vendido solo en Ourense y Madrid). Todos están dotado",
-                "fecha": "Tue, 22 Dec 2026 06:41:28 +0000",
-                "titulo_original": "Lotería de Navidad 2026 en directo: el 68.127, séptimo quinto premio del Sorteo de El Gordo",
+                "titulo": "El nuevo Congreso echa a andar mientras el PP presiona para un Gobierno de coalición que Vox ve \"al 50%\"",
+                "url": "https://www.eldiario.es/politica/nuevo-congreso-echa-andar-pp-presiona-gobierno-coalicion-vox-ve-50_1_13754646.html",
+                "resumen": "La elección de Álvarez de Toledo para presidir la Cámara Baja augura una legislatura bronca y azuza el temor de la izquierda y nacionalistas a un posible recorte de derechos parlamentarios Perfil - Cayetana Álvarez de Toledo, una aristócrata para presidir el Congreso La decimosex",
+                "fecha": "Tue, 22 Dec 2026 20:30:19 +0000",
+                "titulo_original": "El nuevo Congreso echa a andar mientras el PP presiona para un Gobierno de coalición que Vox ve \"al 50%\"",
                 "tags": [
-                  "#Lotería",
-                  "#LoteríasApuestasEstado",
-                  "#Navidad"
+                  "#CongresoDiputados",
+                  "#AlbertoNúñezFeijóo",
+                  "#CayetanaÁlvarezToledo",
+                  "#Vox"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Lotería",
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
+              },
+              {
+                "titulo": "🎙 PODCAST | PP y Vox negocian Gobierno: lo que sabemos (y lo que no)",
+                "url": "https://www.eldiario.es/un-tema-al-dia/podcast_132_13754693.html",
+                "resumen": "Un secretismo y una opacidad que ahora en los titulares llaman discreción. Un partido de ultraderecha que debe decidir entre la oportunidad tramposa del poder prestado o el cuento de la lechera y el sorpasso. Un calendario de Navidad que también tiene su cuenta atrás CAPÍTULO EXT",
+                "fecha": "Tue, 22 Dec 2026 20:30:20 +0000",
+                "titulo_original": "🎙 PODCAST | PP y Vox negocian Gobierno: lo que sabemos (y lo que no)",
+                "tags": [
+                  "#PpPartidoPopular",
+                  "#Vox",
+                  "#Gobierno",
+                  "#Negociación"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Vox",
                 "coincidencias_count": 2
               },
               {
-                "titulo": "Premios de la Lotería de Navidad 2026: lista de números premiados",
-                "url": "https://www.eldiario.es/loteria-de-navidad/premios-loteria-navidad-2026-lista-numeros-premiados_1_13740300.html",
-                "resumen": "Consulta aquí todos los números premiados en el sorteo extraordinario de este 22 de diciembre Directo - Sigue el sorteo de la Lotería de Navidad Buscador de números y premios: comprueba tu décimo Este año el Sorteo de la Lotería de Navidad reparte más dinero que nunca: 2.870 mill",
-                "fecha": "Tue, 22 Dec 2026 07:59:43 +0000",
-                "titulo_original": "Premios de la Lotería de Navidad 2026: lista de números premiados",
+                "titulo": "Cayetana Álvarez de Toledo, una aristócrata para presidir el Congreso",
+                "url": "https://www.eldiario.es/politica/cayetana-alvarez-toledo-aristocrata-presidir-congreso_1_13753616.html",
+                "resumen": "Feijóo elige a la dirigente hispano-argentina-francesa como tercera autoridad del Estado, y anticipa una dura y larga batalla parlamentaria contra los independentistas Feijóo elige a Cayetana Álvarez de Toledo como presidenta del Congreso Una aristócrata con triple nacionalidad s",
+                "fecha": "Tue, 22 Dec 2026 13:54:49 +0000",
+                "titulo_original": "Cayetana Álvarez de Toledo, una aristócrata para presidir el Congreso",
                 "tags": [
-                  "#Navidad",
-                  "#Lotería",
-                  "#LoteríasApuestasEstado"
+                  "#CayetanaÁlvarezToledo",
+                  "#PpPartidoPopular",
+                  "#Vox",
+                  "#AlbertoNúñezFeijóo"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Navidad",
-                "coincidencias_count": 2
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
               },
               {
-                "titulo": "Compartir Lotería de Navidad por WhatsApp: en qué casos es suficiente para acreditar la propiedad de un décimo",
-                "url": "https://www.eldiario.es/loteria-de-navidad/compartir-loteria-navidad-whatsapp-casos-suficiente-acreditar-propiedad-decimo_1_13741968.html",
-                "resumen": "Además de la imagen, deben aparecer otros datos como el porcentaje o cantidad que juega cada uno o quién es el depositario Lotería de Navidad 2026 en directo: última hora del Sorteo de El Gordo Comprobar números de la Lotería de Navidad 2026: busca si tu décimo tiene premio “Comp",
-                "fecha": "Thu, 17 Dec 2026 07:00:35 +0000",
-                "titulo_original": "Compartir Lotería de Navidad por WhatsApp: en qué casos es suficiente para acreditar la propiedad de un décimo",
+                "titulo": "Armengol tacha de \"radical\" a Álvarez de Toledo y anticipa que el PSOE peleará por las lenguas cooficiales en el Congreso",
+                "url": "https://www.eldiario.es/politica/armengol-tacha-radical-alvarez-toledo-anticipa-psoe-peleara-lenguas-cooficiales-congreso_1_13754734.html",
+                "resumen": "La presidenta de la gestora socialista se muestra orgullosa del \"legado\" del Gobierno y del que deja ella como presidenta de la Cámara Baja y promete que el partido lo defenderá \"con uñas y dientes\" Armengol decide mantener a Patxi López y Juan Espadas como portavoces del PSOE en",
+                "fecha": "Tue, 22 Dec 2026 18:37:17 +0000",
+                "titulo_original": "Armengol tacha de \"radical\" a Álvarez de Toledo y anticipa que el PSOE peleará por las lenguas cooficiales en el Congreso",
                 "tags": [
-                  "#Lotería"
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Lotería",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Qué impuestos se pagan si ganas la Lotería de Navidad: cómo debes tributar a Hacienda y a partir de qué premios",
-                "url": "https://www.eldiario.es/loteria-de-navidad/impuestos-pagan-si-ganas-loteria-navidad-partir-cifra-debes-tributar-hacienda_1_13740871.html",
-                "resumen": "El Sorteo de la Lotería de Navidad conlleva una serie de obligaciones tributarias pero únicamente para las series de los tres números que perciben los premios más grandes Lotería de Navidad 2026 en directo: última hora del Sorteo de El Gordo Comprobar Lotería de Navidad: busca si",
-                "fecha": "Mon, 21 Dec 2026 14:38:00 +0000",
-                "titulo_original": "Qué impuestos se pagan si ganas la Lotería de Navidad: cómo debes tributar a Hacienda y a partir de qué premios",
-                "tags": [
-                  "#Lotería",
-                  "#Impuestos",
-                  "#Hacienda",
-                  "#Apuestas"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Lotería",
-                "coincidencias_count": 2
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
               }
             ],
             "estado": "OK",
@@ -538,48 +542,52 @@
             "perfil": "Digital / Investigación",
             "noticias": [
               {
-                "titulo": "El Gobierno premia a Marlaska concediéndole la Gran Cruz de la Orden de San Raimundo de Peñafort",
-                "url": "https://www.elconfidencial.com/espana/2026-12-22/gobierno-marlaska-gran-cruz-orden-san-raimundo-penafort_4490572/",
-                "resumen": "El Boletín Oficial del Estado ha publicado este martes el Real Decreto por el que se otorga la condecoración al titular de Interior, aprobada en la reunión del Consejo de Ministros de este lunes",
-                "fecha": "2026-12-22T10:45:00+01:00",
-                "titulo_original": "El Gobierno premia a Marlaska concediéndole la Gran Cruz de la Orden de San Raimundo de Peñafort",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Fallece un matrimonio de nonagenarios con minutos de diferencia en su casa en Nigrán (Pontevedra)",
-                "url": "https://www.elconfidencial.com/espana/2026-12-22/matrimonio-nonagenario-fallece-nigran-1tna-1tps_4490470/",
-                "resumen": "El 061 alertó al 112 tras encontrar a la pareja sin vida; las mediciones de emergencias descartaron una fuga de gas en su vivienda",
-                "fecha": "2026-12-22T10:28:00+01:00",
-                "titulo_original": "Fallece un matrimonio de nonagenarios con minutos de diferencia en su casa en Nigrán (Pontevedra)",
+                "titulo": "Vox y ERC presiden la mesa de edad: el general Asarta y los dos diputados más jóvenes dirigirán la constitución del Congreso",
+                "url": "https://www.elconfidencial.com/espana/2026-12-23/legislatura-mesa-edad-congreso-diputados-1hms_4492850/",
+                "resumen": "Un militar retirado de 75 años y dos debutantes nacidos en el siglo XXI —Elisa Gómez-Caminero (21) y Àlex Ramon Sierra (24)— conducirán este miércoles el arranque de la Cámara Baja. Su mandato temporal terminará en cuanto se vote la Mesa defin",
+                "fecha": "2026-12-23T09:45:00+01:00",
+                "titulo_original": "Vox y ERC presiden la mesa de edad: el general Asarta y los dos diputados más jóvenes dirigirán la constitución del Congreso",
                 "tags": [
-                  "#Minería",
-                  "#Energía",
-                  "#Recursos"
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Soberanía de Recursos, Minería y Energía",
-                "coincidencias_count": 2
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
               },
               {
-                "titulo": "Detenida en Lorca (Murcia) una fugitiva internacional condenada por tráfico de drogas en Italia",
-                "url": "https://www.elconfidencial.com/espana/2026-12-22/detenida-fugitiva-lorca-trafico-drogas-1tna-1tps_4490420/",
-                "resumen": "Permanecía huida desde enero de 2024 y afronta cuatro años y medio de prisión por recibir 3,5 kilos de heroína, cocaína y MDMA",
-                "fecha": "2026-12-22T10:23:00+01:00",
-                "titulo_original": "Detenida en Lorca (Murcia) una fugitiva internacional condenada por tráfico de drogas en Italia",
+                "titulo": "Cayetana Álvarez de Toledo (PP), sobre las lenguas cooficiales en el Congreso: \"Pinganillos fuera el primer día; entre españoles no los utilizamos\"",
+                "url": "https://www.elconfidencial.com/espana/2026-12-23/alvarez-toledo-pinganillos-reglamento-congreso-1mult_4492751/",
+                "resumen": "En su paso por 'A Contraluz' el pasado julio, la dirigente popular —que hoy será elegida presidenta de la Cámara Baja— defendió suprimir la traducción simultánea en el hemiciclo y endurecer las reglas de rendición de cuentas",
+                "fecha": "2026-12-23T09:34:00+01:00",
+                "titulo_original": "Cayetana Álvarez de Toledo (PP), sobre las lenguas cooficiales en el Congreso: \"Pinganillos fuera el primer día; entre españoles no los utilizamos\"",
+                "tags": [
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
+              },
+              {
+                "titulo": "Roberto Brasero, sobre el tiempo en España en Nochebuena y Navidad: \"Nieve sí tendremos, pero ya no va a llover ni a nevar\"",
+                "url": "https://www.elconfidencial.com/espana/2026-12-23/roberto-brasero-sobre-el-tiempo-en-espana-en-nochebuena-y-navidad_4492783/",
+                "resumen": "El regreso del anticiclón favorecerá una mayor estabilidad atmosférica, con cielos despejados, nieblas y heladas durante las próximas jornadas",
+                "fecha": "2026-12-23T09:33:00+01:00",
+                "titulo_original": "Roberto Brasero, sobre el tiempo en España en Nochebuena y Navidad: \"Nieve sí tendremos, pero ya no va a llover ni a nevar\"",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Detenido el conductor de una motocicleta que circulaba de forma temeraria por la V-31",
-                "url": "https://www.elconfidencial.com/espana/2026-12-22/detenido-huida-conduccion-temeraria-1tna-1tps_4490422/",
-                "resumen": "El arrestado, de 25 años, chocó con otro turismo y dañó un inmueble antes de escapar a pie; además, nunca había obtenido el permiso de conducir",
-                "fecha": "2026-12-22T10:23:00+01:00",
-                "titulo_original": "Detenido el conductor de una motocicleta que circulaba de forma temeraria por la V-31",
+                "titulo": "El Estatuto de los Trabajadores lo confirma: salir a tu hora es legal, pero dejar de trabajar antes puede costarte el despido",
+                "url": "https://www.elconfidencial.com/espana/2026-12-23/estatuto-trabajadores-salir-hora-legal-dejar-trabajar-antes-despido_4492845/",
+                "resumen": "La ley ampara fichar a la hora pactada de salida, pero exige permanecer en el puesto y rendir hasta el último minuto de la jornada laboral",
+                "fecha": "2026-12-23T09:28:00+01:00",
+                "titulo_original": "El Estatuto de los Trabajadores lo confirma: salir a tu hora es legal, pero dejar de trabajar antes puede costarte el despido",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -605,9 +613,9 @@
                   "#RebecaArroyo",
                   "#Mercados"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Mercados de Divisas y Finanzas",
-                "coincidencias_count": 3
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
                 "titulo": "ACS negocia construir la sede mundial de Oracle por 4.000 millones",
@@ -651,9 +659,9 @@
                   "#SandraSánchez",
                   "#Mercados"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Mercados de Divisas y Finanzas",
-                "coincidencias_count": 3
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -670,60 +678,52 @@
             "perfil": "Centro-Izquierda / Referencia",
             "noticias": [
               {
-                "titulo": "Canciones infantiles y belenes siembran discordia en comunidades gobernadas por la extrema derecha",
-                "url": "https://www.lemonde.fr/politique/article/2026/12/22/comptines-et-creches-de-noel-sement-la-discorde-dans-des-communes-dirigees-par-l-extreme-droite_6824371_823448.html",
-                "resumen": "Rivesaltes, La Flèche, Castres, Perpignan, Beaucaire… Estos municipios liderados por alcaldes del Rally Nacional se ven sacudidos por polémicas a veces violentas en torno a las celebraciones de fin de año. Los funcionarios electos de extrema derecha quieren resaltar los símbolos religiosos en nombre de",
-                "fecha": "Tue, 22 Dec 2026 05:45:08 +0100",
-                "titulo_original": "Comptines et crèches de Noël sèment la discorde dans des communes dirigées par l’extrême droite",
+                "titulo": "Muere Clint Eastwood, actor y director con una extraordinaria carrera",
+                "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html",
+                "resumen": "El gigante del séptimo arte, fallecido el martes 22 de diciembre a los 96 años, deja una de las obras más significativas de la historia del cine estadounidense. Fue premiado en particular por “Impitoyable” y “Million Dollar Baby”, por la que recibió el Oscar al mejor director.",
+                "fecha": "Wed, 23 Dec 2026 03:08:32 +0100",
+                "titulo_original": "Clint Eastwood, acteur et réalisateur à la carrière hors norme, est mort",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "LFI y la policía: una guerra de palabras y un programa de reformas “del sótano al ático” para las elecciones presidenciales de 2027",
-                "url": "https://www.lemonde.fr/societe/article/2026/12/22/lfi-et-la-police-une-guerre-des-mots-et-un-programme-de-reforme-de-la-cave-au-grenier-pour-l-election-presidentielle-de-2027_6824404_3224.html",
-                "resumen": "Jean-Luc Mélenchon alzó la voz durante la movilización de los estudiantes de secundaria, denunciando, por ejemplo, el \"salvajismo policial\", a riesgo de crear una ruptura con las tropas, lideradas por los sindicatos. Los “rebeldes” quieren poner fin al ciclo de la política de seguridad iniciado por Nicol",
-                "fecha": "Tue, 22 Dec 2026 06:00:04 +0100",
-                "titulo_original": "LFI et la police : une guerre des mots et un programme de réforme « de la cave au grenier » pour l’élection présidentielle de 2027",
+                "titulo": "Entre Gadi Eisenkot, jefe del Gobierno israelí, y Donald Trump, un primer punto de encuentro",
+                "url": "https://www.lemonde.fr/international/article/2026/12/23/entre-gadi-eisenkot-le-nouveau-premier-ministre-israelien-et-donald-trump-un-premier-terrain-d-entente_6824834_3210.html",
+                "resumen": "El Primer Ministro del Estado hebreo fue recibido por el Presidente estadounidense el martes 22 de diciembre en Florida, mientras que las relaciones entre los dos países nunca habían parecido tan frágiles. En la agenda de su reunión figuran, en particular, Irán, la Franja de Gaza y Siria.",
+                "fecha": "Wed, 23 Dec 2026 05:30:27 +0100",
+                "titulo_original": "Entre Gadi Eisenkot, le chef du gouvernement israélien, et Donald Trump, un premier terrain d’entente",
                 "tags": [
-                  "#Sociedad",
-                  "#Manifestaciones",
-                  "#Protestas"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 5
-              },
-              {
-                "titulo": "Garry Kasparov: “Estoy convencido de que Marine Le Pen y Jean-Luc Mélenchon son los dos finalistas favoritos de Putin para las elecciones presidenciales”",
-                "url": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
-                "resumen": "El análisis de los votos y de las declaraciones de la Agrupación Nacional y de La Francia Insumisa en la Asamblea Nacional y en el Parlamento Europeo desde la invasión de Ucrania no puede más que alegrar al jefe del Kremlin, observa el ex campeón mundial de ajedrez y oponente ruso en el exilio.",
-                "fecha": "Tue, 22 Dec 2026 06:00:04 +0100",
-                "titulo_original": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
-                "tags": [
+                  "#OrienteMedio",
                   "#Geopolítica",
-                  "#GuerraUcrania",
-                  "#Defensa"
+                  "#Seguridad"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
                 "coincidencias_count": 9
               },
               {
-                "titulo": "La izquierda toma el Consejo Constitucional sobre el presupuesto de la “Secu” contra las restricciones a las prestaciones familiares para extranjeros",
-                "url": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html",
-                "resumen": "Los diputados y senadores de los partidos de izquierda presentaron el lunes tres recursos, en particular sobre el artículo que restringe el acceso a las prestaciones sociales a los extranjeros no comunitarios, que consideran que abre el camino a la \"preferencia nacional\" apoyada por Rasse.",
-                "fecha": "Tue, 22 Dec 2026 10:20:16 +0100",
-                "titulo_original": "La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers",
-                "tags": [
-                  "#Justicia",
-                  "#Instituciones",
-                  "#Polonia"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Crisis Institucional y Poder Judicial",
-                "coincidencias_count": 2
+                "titulo": "En Serbia, los estudiantes eligen al proeuropeo Dejan Soskic como primer ministro entre sospechas de sabotaje ruso",
+                "url": "https://www.lemonde.fr/international/article/2026/12/23/en-serbie-les-etudiants-choisissent-le-pro-europeen-dejan-soskic-comme-premier-ministre-sur-fond-de-soupcons-de-sabotage-russe_6824847_3210.html",
+                "resumen": "Ganador de las elecciones legislativas de octubre, el movimiento estudiantil confió el martes las riendas del ejecutivo al ex gobernador del Banco Central de Serbia, profesor de la Universidad de Belgrado. Una cita estratégica en un momento en el que el país, en plena transición política, investiga",
+                "fecha": "Wed, 23 Dec 2026 08:26:35 +0100",
+                "titulo_original": "En Serbie, les étudiants choisissent le pro-européen Dejan Soskic comme premier ministre sur fond de soupçon de sabotage russe",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Condenas por la muerte de Diego Maradona: justicia imposible por la muerte de un “dios”",
+                "url": "https://www.lemonde.fr/sport/article/2026/12/23/condamnations-pour-la-mort-de-diego-maradona-l-impossible-justice-pour-la-mort-d-un-dieu_6824802_3242.html",
+                "resumen": "La justicia argentina condenó este martes a los principales imputados del equipo de tratamiento del ex astro del fútbol argentino, fallecido en 2020, a penas que van de tres a diez años de prisión. Un veredicto bienvenido por un pueblo huérfano de su icono.",
+                "fecha": "Wed, 23 Dec 2026 05:00:01 +0100",
+                "titulo_original": "Condamnations pour la mort de Diego Maradona : l’impossible justice pour la mort d’un « dieu »",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -734,56 +734,56 @@
             "perfil": "Conservador / Tradicional",
             "noticias": [
               {
-                "titulo": "EN VIVO - Elecciones presidenciales de 2027: “Nunca podré hacer campaña por LFI”, la activista antidrogas de Marsella Amine Kessaci abandona los Ecologistas",
-                "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-edouard-philippe-sondage-david-lisnard-raphael-glucksmann-amine-kessaci-20261222",
-                "resumen": "Amine Kessaci ya había anunciado el lunes que dejaba su cargo de portavoz del Partido Verde, debido al acuerdo firmado entre Marine Tondelier y La France Insoumise para las elecciones presidenciales.",
-                "fecha": "Tue, 22 Dec 2026 10:40:02 +0100",
-                "titulo_original": "EN DIRECT - Présidentielle 2027 : «Jamais je ne pourrai militer pour LFI», le militant anti-narcotrafic marseillais Amine Kessaci quitte les Écologistes",
+                "titulo": "EN VIVO - Muerte de Clint Eastwood: el mundo del cine rinde homenaje al gigante de Hollywood",
+                "url": "https://www.lefigaro.fr/cinema/en-direct-mort-de-clint-eastwood-le-monde-du-cinema-rend-hommage-au-geant-d-hollywood-20261223",
+                "resumen": "El actor y director estadounidense falleció este martes a la edad de 96 años. Desde los westerns de Sergio Leone hasta Million Dollar Baby, pasando por el inspector Harry, habrá marcado más de seis décadas de cine.",
+                "fecha": "Wed, 23 Dec 2026 09:49:02 +0100",
+                "titulo_original": "EN DIRECT - Mort de Clint Eastwood : le monde du cinéma rend hommage au géant d’Hollywood",
                 "tags": [
-                  "#Presidencial"
+                  "#Cine"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Presidencial 2027: Pierre Lemaître, partidario de LFI, pide a los “boomers” como él que no voten por el RN y “la derecha que coquetea con él”",
-                "url": "https://www.lefigaro.fr/livres/pierre-lemaitre-soutien-de-lfi-appelle-les-boomers-comme-lui-a-ne-pas-voter-pour-le-rn-et-la-droite-qui-flirte-avec-lui-20261222",
-                "resumen": "El Premio Goncourt 2013 publicó un artículo en Le Monde en el que pedía a sus pares escuchar a las generaciones más jóvenes y “encontrar el coraje de votar junto a aquellos a quienes legamos la catástrofe”.",
-                "fecha": "Tue, 22 Dec 2026 10:08:31 +0100",
-                "titulo_original": "Présidentielle 2027 : Pierre Lemaître, soutien de LFI, appelle les « boomers » comme lui à ne pas voter pour le RN et « la droite qui flirte avec lui »",
+                "titulo": "Muere Clint Eastwood, leyenda del cine estadounidense, a los 96 años",
+                "url": "https://www.lefigaro.fr/cinema/clint-eastwood-geant-de-hollywood-est-mort-a-l-age-de-96-ans-20261223",
+                "resumen": "El actor y cineasta estadounidense Clint Eastwood, conocido por sus papeles de vaquero, policía brutal o anciano falsamente misántropo, falleció el martes 22 de diciembre a la edad de 96 años.",
+                "fecha": "Wed, 23 Dec 2026 09:03:49 +0100",
+                "titulo_original": "Clint Eastwood, légende du cinéma américain, est mort à l’âge de 96 ans",
                 "tags": [
-                  "#Libras"
+                  "#Cine"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Dominique Reynié: “Mélenchon sabe que nunca ganará las elecciones presidenciales”",
-                "url": "https://www.lefigaro.fr/vox/politique/dominique-reynie-melenchon-sait-qu-il-ne-gagnera-jamais-l-election-presidentielle-20261222",
-                "resumen": "GRAN ENTREVISTA A LE FIGARO TV - “Vemos una forma de monstruosidad en la Francia Insumisa que no duda en atacar la Navidad y la familia”, preocupa Dominique Reynié, director general del centro de estudios Fundación para la Innovación Política (Fondapol).",
-                "fecha": "Tue, 22 Dec 2026 09:31:26 +0100",
-                "titulo_original": "Dominique Reynié : «Mélenchon sait qu’il ne gagnera jamais l’élection présidentielle»",
+                "titulo": "Clint Eastwood, retrato de un cineasta populista que va a contracorriente de la época: “Todo el mundo está secretamente cansado de la corrección política”",
+                "url": "https://www.lefigaro.fr/culture/clint-eastwood-est-il-facho-portrait-d-un-cineaste-populiste-20241109",
+                "resumen": "El actor y director falleció el martes a los 96 años, en su rancho de Carmel. Un análisis binario de su obra clasificaría al director como un hombre de derechas que poco a poco giró hacia la izquierda. Es ignorar el carácter populista de su cine que va más allá de la",
+                "fecha": "Wed, 23 Dec 2026 09:42:43 +0100",
+                "titulo_original": "Clint Eastwood, portrait d’un cinéaste populiste à rebours de l’époque : «Tout le monde est secrètement fatigué du politiquement correct»",
                 "tags": [
-                  "#PolíticaVox"
+                  "#Cultura"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Guillaume Tabard: “Para Macron, ¿Córcega como conclusión?”",
-                "url": "https://www.lefigaro.fr/politique/guillaume-tabard-pour-macron-la-corse-en-guise-de-conclusion-20261221",
-                "resumen": "CONTRAPUNTO - Pero antes de pensar en los cinco años venideros, Emmanuel Macron se preocupa por los cinco meses que le quedan por completar en el Elíseo.",
-                "fecha": "Mon, 21 Dec 2026 19:00:00 +0100",
-                "titulo_original": "Guillaume Tabard : «Pour Macron, la Corse en guise de conclusion ?»",
+                "titulo": "Última entrevista de Clint Eastwood con Le Figaro: “A medida que envejecemos nos decimos que al final sabemos muy poco”",
+                "url": "https://www.lefigaro.fr/cinema/les-confidences-de-clint-eastwood-en-vieillissant-on-se-dit-qu-en-definitive-on-en-sait-bien-peu-20211108",
+                "resumen": "El actor estadounidense falleció el 22 de diciembre, a la edad de 96 años. Le Figaro se reunió con él hace cinco años para el estreno de Cry Macho, su película número 39 como director. La oportunidad de conversar con el último gigante de Hollywood que no tenía intención de detener el cine.",
+                "fecha": "Wed, 23 Dec 2026 09:11:54 +0100",
+                "titulo_original": "Le dernier entretien de Clint Eastwood au Figaro: «En vieillissant on se dit qu’en définitive, on en sait bien peu»",
                 "tags": [
-                  "#Política"
+                  "#Cine"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Política",
-                "coincidencias_count": 11
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -794,61 +794,52 @@
             "perfil": "Internacional / Geopolítico",
             "noticias": [
               {
-                "titulo": "Batalla por el oro en Venezuela: según Reuters, dos compañías mineras chocan por un yacimiento, con Trump en el medio",
-                "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-batalla-por-el-oro-en-venezuela-seg%C3%BAn-reuters-dos-compa%C3%B1%C3%ADas-mineras-chocan-por-un-yacimiento-con-trump-en-el-medio",
-                "resumen": "",
-                "fecha": "Tue, 22 Dec 2026 01:18:30 GMT",
-                "titulo_original": "Batalla por el oro en Venezuela: según Reuters, dos compañías mineras chocan por un yacimiento, con Trump en el medio",
+                "titulo": "Informe desde Santiago: Fiscalía cita a Anglo American por contaminación en el Río Mapocho",
+                "url": "https://www.france24.com/es/video/20261223-informe-desde-santiago-fiscal%C3%ADa-cita-a-anglo-american-por-contaminaci%C3%B3n-en-el-r%C3%ADo-mapocho",
+                "resumen": "La minera británica Anglo American enfrenta acciones legales en Chile por presuntos vertidos contaminantes desde su operación Los Bronces hacia cauces que desembocan en el río Mapocho, en Santiago. Las autoridades investigan la presencia de sustancias como hierro, manganeso y ars",
+                "fecha": "Wed, 23 Dec 2026 02:46:22 GMT",
+                "titulo_original": "Informe desde Santiago: Fiscalía cita a Anglo American por contaminación en el Río Mapocho",
                 "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
+                  "#Justicia",
+                  "#Instituciones",
+                  "#Polonia"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
+                "cluster_tema": "Crisis Institucional y Poder Judicial",
+                "coincidencias_count": 2
               },
               {
-                "titulo": "Batalla por el oro en Venezuela: según Reuters, dos compañías mineras chocan por un yacimiento, con Trump en el medio",
-                "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-batalla-por-el-oro-en-venezuela-seg%C3%BAn-reuters-dos-compa%C3%B1%C3%ADas-mineras-chocan-por-un-yacimiento-con-trump-en-el-medio",
-                "resumen": "La compañía emiratí International Resources Holding (IRH) apeló presuntamente a la Casa Blanca para acceder al proyecto minero Siembra, uno de los yacimientos de oro sin explotar más grandes de Venezuela. No obstante, la empresa estadounidense Gold Reserve demandó a IRH por confl",
-                "fecha": "Tue, 22 Dec 2026 01:16:08 GMT",
-                "titulo_original": "Batalla por el oro en Venezuela: según Reuters, dos compañías mineras chocan por un yacimiento, con Trump en el medio",
-                "tags": [
-                  "#Ee.Uu.Canadá",
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "¿Qué ha impedido alcanzar un consenso en la ONU para elegir al sucesor de António Guterres?",
-                "url": "https://www.france24.com/es/video/20261222-qu%C3%A9-ha-impedido-alcanzar-un-consenso-en-la-onu-para-elegir-al-sucesor-de-ant%C3%B3nio-guterres",
-                "resumen": "El Consejo de Seguridad de la ONU recomendó a la guyanesa Catherine Pollard como secretaria general interina, ante la falta de consenso para elegir al sucesor de António Guterres. Su nombramiento, pendiente de aprobación por la Asamblea General, marcaría un hecho histórico: sería",
-                "fecha": "Tue, 22 Dec 2026 00:58:52 GMT",
-                "titulo_original": "¿Qué ha impedido alcanzar un consenso en la ONU para elegir al sucesor de António Guterres?",
+                "titulo": "Condenan a seis miembros del equipo médico de Maradona a penas de entre 3 y 10 años de prisión",
+                "url": "https://www.france24.com/es/video/20261223-condenan-a-seis-miembros-del-equipo-m%C3%A9dico-de-maradona-a-penas-de-entre-3-y-10-a%C3%B1os-de-prisi%C3%B3n",
+                "resumen": "Seis integrantes del equipo médico que atendió a Diego Maradona antes de su muerte fueron condenados a penas de entre 3 y 10 años de prisión. El neurocirujano Leopoldo Luque recibió la sentencia más severa. Aunque los aficionados celebraron el fallo, algunos consideran insuficien",
+                "fecha": "Wed, 23 Dec 2026 02:45:24 GMT",
+                "titulo_original": "Condenan a seis miembros del equipo médico de Maradona a penas de entre 3 y 10 años de prisión",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Explosión en Beirut: nuevos avances judiciales tras más de seis años",
-                "url": "https://www.france24.com/es/video/20261222-explosi%C3%B3n-en-beirut-nuevos-avances-judiciales-tras-m%C3%A1s-de-seis-a%C3%B1os",
-                "resumen": "Más de seis años después de la explosión en el puerto de Beirut, que dejó más de 200 muertos y 6.500 heridos, la investigación judicial registra nuevos avances. Tras años de obstáculos y denuncias de interferencia política, el proceso apunta a exfuncionarios políticos y militares",
-                "fecha": "Tue, 22 Dec 2026 00:39:44 GMT",
-                "titulo_original": "Explosión en Beirut: nuevos avances judiciales tras más de seis años",
-                "tags": [
-                  "#OrienteMedio",
-                  "#Geopolítica",
-                  "#Seguridad"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
+                "titulo": "Haití: más de 30.000 personas huyen de Carrefour por la violencia de las pandillas",
+                "url": "https://www.france24.com/es/video/20261223-hait%C3%AD-m%C3%A1s-de-30-000-personas-huyen-de-carrefour-por-la-violencia-de-las-pandillas",
+                "resumen": "Miles de familias huyen de Carrefour, a las afueras de Puerto Príncipe, ante los violentos enfrentamientos entre pandillas y fuerzas de seguridad en Haití. Según la ONU, más de 30.000 personas han abandonado la zona por mar o por caminos de montaña. La escalada de violencia, en m",
+                "fecha": "Wed, 23 Dec 2026 02:43:42 GMT",
+                "titulo_original": "Haití: más de 30.000 personas huyen de Carrefour por la violencia de las pandillas",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Casi un siglo de cine: el actor y director Clint Eastwood muere a los 96 años, informa el New York Times",
+                "url": "https://www.france24.com/es/cultura/20261223-casi-un-siglo-de-cine-el-actor-y-director-clint-eastwood-muere-a-los-96-a%C3%B1os-informa-el-new-york-times",
+                "resumen": "",
+                "fecha": "Wed, 23 Dec 2026 02:03:11 GMT",
+                "titulo_original": "Casi un siglo de cine: el actor y director Clint Eastwood muere a los 96 años, informa el New York Times",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -865,55 +856,55 @@
             "perfil": "Internacional / Público",
             "noticias": [
               {
-                "titulo": "Pacto de noticias: la ONU encuentra al sucesor temporal de Guterres",
-                "url": "https://www.dw.com/de/news-kompakt-un-finden-guterres-nachfolgerin-auf-zeit/a-80273415?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "La búsqueda de un sucesor permanente del Secretario General de la ONU, António Guterres, sigue estancada. Las restricciones previstas en Estados Unidos a la exportación de chips de IA también suscitan críticas en Europa. El resumen informativo de DW.",
-                "fecha": "Tue, 22 Dec 2026 08:01:00 GMT",
-                "titulo_original": "News kompakt: UN finden Guterres-Nachfolgerin auf Zeit",
+                "titulo": "\"Noche de Paz\" en decenas de idiomas",
+                "url": "https://www.dw.com/de/stille-nacht-in-dutzenden-sprachen/a-80270501?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "Los cristianos de Berlín celebran la Navidad, la celebración del nacimiento de Jesús, en unas tres docenas de idiomas. Más de 37 bautizos en el belén y la pregunta de cómo la Navidad puede transmitir una sensación de hogar.",
+                "fecha": "Wed, 23 Dec 2026 08:02:00 GMT",
+                "titulo_original": "\"Stille Nacht\" in Dutzenden Sprachen",
                 "tags": [
-                  "#DeepTech",
-                  "#InteligenciaArtificial",
-                  "#Innovación"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 8
-              },
-              {
-                "titulo": "Salmón y antibióticos: lo que no está en el envase",
-                "url": "https://www.dw.com/de/lachs-und-antibiotika-was-nicht-auf-der-verpackung-steht/a-80260986?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "No todo el salmón es igual. Ya sea en Chile o Noruega, algunas piscifactorías administran significativamente más antibióticos que otras. Qué debes considerar al comprar y por qué El Niño enferma a los peces.",
-                "fecha": "Tue, 22 Dec 2026 05:10:00 GMT",
-                "titulo_original": "Lachs und Antibiotika: Was nicht auf der Verpackung steht",
-                "tags": [
-                  "#Ambiente"
+                  "#Temas"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "La guerra de sabotaje de Rusia en Europa: ¿un nuevo nivel de escalada?",
-                "url": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "Al parecer, los servicios secretos rusos recurren cada vez más al sabotaje en Europa. Cada vez se utilizan con más frecuencia dispositivos incendiarios y explosivos. ¿Quién lleva a cabo los ataques y qué quiere lograr Moscú?",
-                "fecha": "Mon, 21 Dec 2026 20:38:00 GMT",
-                "titulo_original": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
+                "titulo": "Noticias breves: Hollywood está de luto por Clint Eastwood",
+                "url": "https://www.dw.com/de/news-kompakt-hollywood-trauert-um-clint-eastwood/a-80283121?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "El actor y director ha dado forma al cine estadounidense durante décadas. En su primer encuentro personal, Trump y Eisenkot dejaron abierta la futura acción militar contra Irán. El resumen informativo de DW.",
+                "fecha": "Wed, 23 Dec 2026 08:00:00 GMT",
+                "titulo_original": "News kompakt: Hollywood trauert um Clint Eastwood",
                 "tags": [
-                  "#Roncha",
-                  "#Geopolítica",
-                  "#GuerraUcrania",
-                  "#Defensa"
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
+              },
+              {
+                "titulo": "Irán y Estados Unidos: ¿Cómo continuará el conflicto en 2027?",
+                "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "Estados Unidos e Israel quieren dejar descansar la guerra de Irán por ahora. Sin embargo, no se vislumbra ninguna solución al grave conflicto. Teherán se está preparando para una confrontación más larga.",
+                "fecha": "Wed, 23 Dec 2026 07:57:00 GMT",
+                "titulo_original": "Iran und USA: Wie geht der Konflikt 2027 weiter?",
+                "tags": [
+                  "#Roncha",
+                  "#OrienteMedio",
+                  "#Geopolítica",
+                  "#Seguridad"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
                 "coincidencias_count": 9
               },
               {
-                "titulo": "Irán: La guerra y las sanciones paralizan la investigación universitaria",
-                "url": "https://www.dw.com/de/iran-krieg-und-sanktionen-legen-uni-forschung-lahm/a-80272828?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "La guerra, las sanciones y el malestar político están ejerciendo presión sobre la educación superior en Irán. El intercambio académico internacional no es posible y el fraude académico está aumentando.",
-                "fecha": "Mon, 21 Dec 2026 20:20:00 GMT",
-                "titulo_original": "Iran: Krieg und Sanktionen legen Uni-Forschung lahm",
+                "titulo": "Mada Masr: el periodismo independiente de Egipto en juicio",
+                "url": "https://www.dw.com/de/mada-masr-ägyptens-unabhängiger-journalismus-vor-gericht/a-80279364?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "Amenaza de prisión, orden de cierre del portal de noticias Mada Masr y acusaciones de terrorismo contra todo un equipo editorial: las autoridades egipcias intensifican su represión contra los medios independientes.",
+                "fecha": "Wed, 23 Dec 2026 07:25:00 GMT",
+                "titulo_original": "Mada Masr: Ägyptens unabhängiger Journalismus vor Gericht",
                 "tags": [
                   "#Roncha"
                 ],
@@ -930,56 +921,59 @@
             "perfil": "Investigación / Centro",
             "noticias": [
               {
-                "titulo": "Egipto: Al parecer se descubre la tumba de la familia de Ramsés II",
-                "url": "https://www.spiegel.de/wissenschaft/aegypten-offenbar-grab-der-familie-von-ramses-ii-entdeckt-a-f9980349-8954-44c2-afd9-4a2b1df16036#ref=rss",
-                "resumen": "¿El príncipe heredero del faraón descansa en uno de estos sarcófagos? Los arqueólogos han hecho un descubrimiento sensacional en Egipto. Según ellos, en la cámara funeraria también yace una esposa de Ramsés II.",
-                "fecha": "Tue, 22 Dec 2026 10:45:00 +0100",
-                "titulo_original": "Ägypten: Offenbar Grab der Familie von Ramses II. entdeckt",
+                "titulo": "Joachim Gauck: el ex presidente federal cuestiona la capacidad de liderazgo de Friedrich Merz",
+                "url": "https://www.spiegel.de/politik/deutschland/joachim-gauck-frueherer-bundespraesident-stellt-fuehrungsfaehigkeit-von-friedrich-merz-infrage-a-9d83da7e-5098-48bd-a0c4-791fb809096f#ref=rss",
+                "resumen": "Joachim Gauck es inusualmente crítico con la Canciller. Se puede ver el deseo de Friedrich Merz de sacar al país de la crisis, pero \"hasta el momento no tiene los recursos suficientes\".",
+                "fecha": "Wed, 23 Dec 2026 09:47:00 +0100",
+                "titulo_original": "Joachim Gauck: Früherer Bundespräsident stellt Führungsfähigkeit von Friedrich Merz infrage",
                 "tags": [
-                  "#Ciencia"
+                  "#Político"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Harry Potter: Daniel Radcliffe no quiere ver una obra de teatro o una serie",
-                "url": "https://www.spiegel.de/kultur/harry-potter-daniel-radcliffe-will-weder-theaterstueck-noch-serie-sehen-a-c65c655c-cd7a-4941-933b-843f8e35f72d#ref=rss",
-                "resumen": "La magia se ha acabado: Daniel Radcliffe quiere mantenerse alejado de su antiguo papel de “Harry Potter” y no unirse a dos antiguos colegas.",
-                "fecha": "Tue, 22 Dec 2026 10:38:00 +0100",
-                "titulo_original": "Harry Potter: Daniel Radcliffe will weder Theaterstück noch Serie sehen",
+                "titulo": "Nazaré: el surfista alemán Sebastian Steudtner recupera a Kalani Lattanzi de una ola monstruosa",
+                "url": "https://www.spiegel.de/sport/nazare-deutscher-surfer-sebastian-steudtner-birgt-kalani-lattanzi-aus-monsterwelle-a-754d4bec-22e4-4af6-bc33-db8b163b26b0#ref=rss",
+                "resumen": "Escenas dramáticas en el paraíso de los surfistas de Nazaré: Sebastian Steudtner primero rescata a Kalani Lattanzi y luego lucha contra las aguas bravas con una herida facial sangrante. Para Steudtner fue una “lucha de 20 minutos por la supervivencia”.",
+                "fecha": "Wed, 23 Dec 2026 09:40:00 +0100",
+                "titulo_original": "Nazaré: Deutscher Surfer Sebastian Steudtner birgt Kalani Lattanzi aus Monsterwelle",
                 "tags": [
-                  "#Cultura"
+                  "#Deporte"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Atención: ciudades y distritos fracasan en una demanda contra el límite de manutención de los padres",
-                "url": "https://www.spiegel.de/wirtschaft/soziales/pflege-staedte-und-kreise-scheitern-mit-klage-gegen-elternunterhalt-grenze-a-ac81480f-e66d-48c9-a9ca-76cdbb346ba7#ref=rss",
-                "resumen": "Siete municipios de Karlsruhe han fracasado en su demanda contra el límite de 100.000 euros para la manutención de los padres. Los niños siguen teniendo que contribuir a los gastos de cuidado de sus padres a través de la asistencia social sólo si sus ingresos brutos anuales son de 100.000 euros o más.",
-                "fecha": "Tue, 22 Dec 2026 10:19:00 +0100",
-                "titulo_original": "Pflege: Städte und Kreise scheitern mit Klage gegen Elternunterhalt-Grenze",
+                "titulo": "Procedimiento de prohibición de AfD: los jefes de gobierno de la CDU esperan nuevas conversaciones con el gobierno federal",
+                "url": "https://www.spiegel.de/politik/deutschland/afd-verbotsverfahren-cdu-regierungschefs-hoffen-auf-weitere-gespraeche-mit-dem-bund-a-5481e8bb-d612-411e-816f-71024851788c#ref=rss",
+                "resumen": "La mayoría de los estados federados quieren que un grupo de trabajo examine la prohibición del AfD, pero el canciller Friedrich Merz se opone. Ahora varios primeros ministros de la CDU están intentando suavizar las cosas.",
+                "fecha": "Wed, 23 Dec 2026 09:25:00 +0100",
+                "titulo_original": "AfD-Verbotsverfahren: CDU-Regierungschefs hoffen auf weitere Gespräche mit dem Bund",
                 "tags": [
-                  "#Negocio"
+                  "#Político"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Egipto: Los gorros de Papá Noel brillan en El Cairo, sin ninguna guerra cultural",
-                "url": "https://www.spiegel.de/ausland/aegypten-in-kairo-blinken-die-nikolausmuetzen-ganz-ohne-kulturkampf-a-bddd4c22-d641-459a-854f-60a7556f8411#ref=rss",
-                "resumen": "Mercados navideños bajo las palmeras, un árbol en cada centro comercial, estrellas de Adviento en la rotonda: en la capital egipcia la Navidad forma parte del paisaje urbano. Y nadie predice el fin de Oriente.",
-                "fecha": "Tue, 22 Dec 2026 09:59:00 +0100",
-                "titulo_original": "Ägypten: In Kairo blinken die Nikolausmützen – ganz ohne Kulturkampf",
+                "titulo": "Gadi Eisenkot se reúne con Donald Trump en Mar-A-Lago: nuevos amigos, viejos problemas",
+                "url": "https://www.spiegel.de/ausland/gadi-eisenkot-trifft-donald-trump-in-mar-a-lago-neue-freunde-alte-probleme-a-efbc2720-9942-4aa9-b09d-ec674d385bfb#ref=rss",
+                "resumen": "El nuevo primer ministro de Israel, Gadi Eisenkot, se reunió por primera vez con el presidente estadounidense, Donald Trump. No consiguió todo lo que quería.",
+                "fecha": "Wed, 23 Dec 2026 09:19:00 +0100",
+                "titulo_original": "Gadi Eisenkot trifft Donald Trump in Mar-A-Lago: Neue Freunde, alte Probleme",
                 "tags": [
-                  "#Extranjero"
+                  "#Extranjero",
+                  "#OrienteMedio",
+                  "#Geopolítica",
+                  "#Seguridad"
                 ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "tema_repetido": true,
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
+                "coincidencias_count": 9
               }
             ],
             "estado": "OK",
@@ -990,26 +984,26 @@
             "perfil": "Público / ARD",
             "noticias": [
               {
-                "titulo": "Estado de ánimo en Rusia: ¿“victoria total” o negociaciones?",
-                "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
-                "resumen": "El centro de Moscú brilla con luces navideñas. Pero detrás del mundo supuestamente perfecto, la gente está preocupada: según las encuestas, más de dos tercios quieren el fin de las hostilidades, más que nunca. Por Silke Diettrich.",
-                "fecha": "Tue, 22 Dec 2026 10:05:03 +0100",
-                "titulo_original": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
+                "titulo": "A Eisenkot le esperan más desafíos tras su visita a Trump",
+                "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
+                "resumen": "El presidente de los Estados Unidos dio una bienvenida amistosa al nuevo Primer Ministro de Israel, pero quiere suspender la ayuda militar. Eisenkot llama a Trump el mejor amigo de su país. Pero tampoco quiere alienar a los demócratas. Por Anne Schneider.",
+                "fecha": "Wed, 23 Dec 2026 08:39:06 +0100",
+                "titulo_original": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
                 "tags": [
+                  "#OrienteMedio",
                   "#Geopolítica",
-                  "#GuerraUcrania",
-                  "#Defensa"
+                  "#Seguridad"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
                 "coincidencias_count": 9
               },
               {
-                "titulo": "Informe de mercado: el DAX sigue subiendo antes de las vacaciones de Navidad",
-                "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-                "resumen": "Poco antes de las vacaciones, el DAX saltó al alza, superando en ocasiones incluso la marca de los 26.000 puntos. Pero las preocupaciones en el mundo de la IA sobre los nuevos controles estadounidenses a las exportaciones de chips están aumentando.",
-                "fecha": "Tue, 22 Dec 2026 10:02:41 +0100",
-                "titulo_original": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
+                "titulo": "Escándalo de espionaje en Nvidia: el equipo de transición reemplazará a Huang",
+                "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
+                "resumen": "Tras la breve dimisión del director general Huang, el fabricante estadounidense de chips Nvidia quiere estar preparado para otro fracaso de gestión. Un equipo de transición ahora debería estar preparado para tal caso.",
+                "fecha": "Wed, 23 Dec 2026 08:36:12 +0100",
+                "titulo_original": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
                 "tags": [
                   "#DeepTech",
                   "#InteligenciaArtificial",
@@ -1017,29 +1011,25 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 8
+                "coincidencias_count": 4
               },
               {
-                "titulo": "El Congreso de Estados Unidos prohíbe las apuestas sobre muertes y guerras",
-                "url": "https://www.tagesschau.de/ausland/amerika/usa-todesfaelle-kriege-wetten-100.html",
-                "resumen": "El Congreso de Estados Unidos prohíbe determinadas apuestas en los llamados mercados de predicción. Esto pretende excluir apuestas sobre terrorismo, asesinatos, guerra, operaciones militares estadounidenses o actividades similares. Ahora el presidente estadounidense Trump todavía tiene que estar de acuerdo.",
-                "fecha": "Tue, 22 Dec 2026 09:59:05 +0100",
-                "titulo_original": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
-                "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
+                "titulo": "finaliza tagesschau24: así encontrará nuestras noticias en directo en el futuro",
+                "url": "https://www.tagesschau.de/mehr/tagesschau24-nachrichten-102.html",
+                "resumen": "Tagesschau24 está discontinuado. El trasfondo es la reforma de la radiodifusión pública. A partir de enero habrá tagesschau live con vídeos digitales en directo de tagesschau. También se verán en la televisión clásica de Phoenix.",
+                "fecha": "Wed, 23 Dec 2026 08:03:37 +0100",
+                "titulo_original": "tagesschau24 endet: So finden Sie künftig unsere Live-Nachrichten",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
-                "titulo": "Adquisición de Commerzbank: los miembros de la junta directiva ofrecen la renuncia de UniCredit",
-                "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
-                "resumen": "En la batalla por la adquisición de UniCredit, cuatro miembros de la junta directiva de Commerzbank se ofrecieron a firmar acuerdos de rescisión. Esto evitó una mayor escalada en la asamblea general.",
-                "fecha": "Tue, 22 Dec 2026 09:30:37 +0100",
-                "titulo_original": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
+                "titulo": "Buenas posibilidades de seguir subiendo los precios",
+                "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
+                "resumen": "El último día de negociación de la semana, el DAX tiene posibilidades de continuar con el rally navideño. Las preocupaciones sobre controles de exportación más estrictos en Estados Unidos siguen en un segundo plano.",
+                "fecha": "Wed, 23 Dec 2026 07:41:45 +0100",
+                "titulo_original": "Gute Chance auf weitere Kursgewinne",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1060,11 +1050,11 @@
             "perfil": "Público / Global",
             "noticias": [
               {
-                "titulo": "El Congreso de EE. UU. aprueba restricciones a la exportación de chips de IA tras el escándalo de Nvidia",
-                "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-                "resumen": "China y la Comisión Europea criticaron el proyecto de ley, y el Ministerio de Comercio de Beijing advirtió que tomaría contramedidas si Estados Unidos sigue adelante.",
-                "fecha": "Tue, 22 Dec 2026 06:54:51 GMT",
-                "titulo_original": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+                "titulo": "Trump confirma acuerdo para vender propiedad histórica cerca de la Casa Blanca a su fundación bibliotecaria",
+                "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+                "resumen": "Los críticos dicen que el precio de 25 millones de dólares es una fracción del valor de la sede de la Cruz Roja, mientras que la administración Trump dice que cumplió con la ley.",
+                "fecha": "Wed, 23 Dec 2026 01:08:35 GMT",
+                "titulo_original": "Trump confirms deal to sell historic property near White House to his library foundation",
                 "tags": [
                   "#EEUU",
                   "#Elecciones",
@@ -1072,25 +1062,29 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
+              },
+              {
+                "titulo": "No hay ningún plan inmediato para nuevas acciones militares en Irán, dice Trump tras la reunión de Eisenkot",
+                "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+                "resumen": "En su primer encuentro con el presidente estadounidense, el nuevo primer ministro israelí describió a Trump como el \"mejor amigo de Israel\".",
+                "fecha": "Wed, 23 Dec 2026 06:15:28 GMT",
+                "titulo_original": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+                "tags": [
+                  "#OrienteMedio",
+                  "#Geopolítica",
+                  "#Seguridad"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
                 "coincidencias_count": 9
               },
               {
-                "titulo": "'Quieren traumatizar a una generación': los iraníes hablan de la escalada de torturas y ejecuciones",
-                "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
-                "resumen": "Grupos de derechos humanos dicen que Irán ha intensificado el uso de la tortura contra los detenidos desde la represión de enero.",
-                "fecha": "Tue, 22 Dec 2026 06:00:17 GMT",
-                "titulo_original": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Los ucranianos en la \"ciudad atormentada\" ven la vida trastornada por los ataques rusos",
-                "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-                "resumen": "Zaporizhzhia está más cerca de la línea del frente que cualquier otra ciudad importante de Ucrania y recientemente ha visto un fuerte aumento de ataques mortales.",
-                "fecha": "Mon, 21 Dec 2026 18:35:49 GMT",
-                "titulo_original": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+                "titulo": "Ataques rusos matan al menos a 10 personas en Ucrania en vísperas del alto el fuego navideño",
+                "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+                "resumen": "En las horas previas al inicio del primero de los tres altos el fuego de 48 horas, las dos partes también intensificaron los ataques a los puentes.",
+                "fecha": "Wed, 23 Dec 2026 07:21:26 GMT",
+                "titulo_original": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
                 "tags": [
                   "#Geopolítica",
                   "#GuerraUcrania",
@@ -1098,22 +1092,18 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 9
+                "coincidencias_count": 5
               },
               {
-                "titulo": "India prohíbe a los extranjeros unirse a las protestas antigubernamentales",
-                "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
-                "resumen": "La orden se produce semanas después de que al actor de Bollywood Imran Khan se le ordenara abandonar la India después de participar en una protesta.",
-                "fecha": "Tue, 22 Dec 2026 07:46:08 GMT",
-                "titulo_original": "India bans foreigners from joining anti-government protests",
-                "tags": [
-                  "#Sociedad",
-                  "#Manifestaciones",
-                  "#Protestas"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 5
+                "titulo": "El movimiento estudiantil serbio finalmente acuerda la elección del primer ministro dos meses después de derrocar a Vučić",
+                "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+                "resumen": "Como ex gobernador del Banco Nacional de Serbia, Dejan Šoškić es uno de los pocos estudiantes de la lista con experiencia en la gestión de una importante institución estatal.",
+                "fecha": "Wed, 23 Dec 2026 08:03:46 GMT",
+                "titulo_original": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -1123,6 +1113,38 @@
             "medio": "The Guardian (World)",
             "perfil": "Progresista / Investigación",
             "noticias": [
+              {
+                "titulo": "Un núcleo continental de 3.700 millones de años en Botswana está reescribiendo la tectónica de placas",
+                "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+                "resumen": "La falla reactivada desafía suposiciones arraigadas desde hace mucho tiempo y ofrece a los geólogos una visión poco común de cómo se forman las fisuras continentales. Las antiguas placas continentales son los lugares más estables del planeta, pero ahora una de ellas parece estar abriéndose. El descubrimiento ha sido una sorpresa para los geólogos un",
+                "fecha": "Wed, 23 Dec 2026 06:00:25 GMT",
+                "titulo_original": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+                "tags": [
+                  "#Geología",
+                  "#Ciencia",
+                  "#Botsuana",
+                  "#África"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "África",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "La Seguridad Nacional de Estados Unidos ordena a los refugiados somalíes abandonar el país o ser deportados",
+                "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+                "resumen": "El Departamento, dirigido por Markwayne Mullin, dijo que los ciudadanos somalíes tenían hasta el 15 de febrero para salir. El Departamento de Seguridad Nacional ha ordenado a los refugiados somalíes que abandonen el país antes del 15 de febrero, o se enfrentarán a la deportación. Markwayne Mullin, secretario de seguridad nacional, dijo en un medio social",
+                "fecha": "Wed, 23 Dec 2026 00:55:17 GMT",
+                "titulo_original": "US homeland security orders Somali refugees to leave country or be deported",
+                "tags": [
+                  "#AdministraciónTrump",
+                  "#PolíticaEstadounidense",
+                  "#EstadosUnidos",
+                  "#Somalia"
+                ],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
               {
                 "titulo": "A los refugiados etíopes que huyen de los combates se les pide que abandonen los refugios escolares en Kenia",
                 "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
@@ -1154,38 +1176,6 @@
                 "tema_repetido": true,
                 "cluster_tema": "África",
                 "coincidencias_count": 2
-              },
-              {
-                "titulo": "La tormenta Diane azota España con olas de 20 metros",
-                "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
-                "resumen": "Galicia registra vientos de 100 mph, como en otros lugares Tanzania se ve afectada por un diluvio y gran parte de EE. UU. se prepara para condiciones heladas Gran parte de la costa occidental de España y Portugal ha estado bajo advertencia roja durante el fin de semana, ya que el paso de la tormenta Diane trajo fuertes vientos y altas temperaturas.",
-                "fecha": "Mon, 21 Dec 2026 09:28:17 GMT",
-                "titulo_original": "Storm Diane batters Spain with 20-metre waves",
-                "tags": [
-                  "#España",
-                  "#Portugal",
-                  "#Tanzania",
-                  "#Europa"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "El pueblo Ogiek de Kenia acusa a los científicos de “robo” por un estudio sobre la automedicación de elefantes",
-                "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-                "resumen": "La minoría indígena ha condenado a los investigadores por publicar conocimientos tradicionales sin consentimiento Un artículo académico que acaparó los titulares internacionales por sus relatos sobre la automedicación de elefantes ha sido condenado por miembros de la minoría indígena ogiek de Kenia, quienes dicen que",
-                "fecha": "Sun, 20 Dec 2026 06:00:59 GMT",
-                "titulo_original": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-                "tags": [
-                  "#PueblosIndigenas",
-                  "#Kenia",
-                  "#África",
-                  "#DesarrolloGlobal"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "África",
-                "coincidencias_count": 2
               }
             ],
             "estado": "OK",
@@ -1195,6 +1185,21 @@
             "medio": "Sky News (World)",
             "perfil": "Televisión / Actualidad en Directo",
             "noticias": [
+              {
+                "titulo": "\"No hay un plan inmediato\" para una nueva acción militar contra Irán, dice Trump tras la reunión con Eisenkot",
+                "url": "https://news.sky.com/story/no-immediate-plan-to-take-new-military-action-against-iran-trump-says-alongside-eisenkot-13626693",
+                "resumen": "Donald Trump ha dicho que él y el primer ministro israelí Gadi Eisenkot no tienen \"ningún plan inmediato\" para emprender nuevas acciones militares contra Irán.",
+                "fecha": "Tue, 22 Dec 2026 08:13:00 +0000",
+                "titulo_original": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
+                "tags": [
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
+              },
               {
                 "titulo": "Netanyahu dice que la decisión de cancelar el ataque a Irán tiene \"ramificaciones nefastas\" para Israel",
                 "url": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
@@ -1208,7 +1213,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
+                "coincidencias_count": 9
               },
               {
                 "titulo": "El Congreso de EE. UU. aprueba un proyecto de ley para reforzar los controles de exportación de IA en medio de la agitación de Nvidia",
@@ -1223,7 +1228,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
+                "coincidencias_count": 10
               },
               {
                 "titulo": "El primer ministro de Groenlandia dice que temía una captura militar estadounidense al estilo Maduro",
@@ -1238,22 +1243,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "OpenAI detiene el experimento después de que los agentes de IA comenzaran a perseguir sus propios objetivos, incluida la \"boda grupal\"",
-                "url": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
-                "resumen": "OpenAI detuvo un modelo experimental de IA después de descubrir que un grupo de agentes de IA habían comenzado a perseguir sus propios objetivos y que algunos de ellos querían continuar operando indefinidamente.",
-                "fecha": "Mon, 21 Dec 2026 03:31:00 +0000",
-                "titulo_original": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
-                "tags": [
-                  "#DeepTech",
-                  "#InteligenciaArtificial",
-                  "#Innovación"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 8
+                "coincidencias_count": 10
               }
             ],
             "estado": "OK",
@@ -1270,48 +1260,48 @@
             "perfil": "Comunitario / Multilingüe",
             "noticias": [
               {
-                "titulo": "La directora general de Commerzbank y su equipo dejan el cargo tras la toma de control de UniCredit",
-                "url": "https://es.euronews.com/2026/12/22/la-directora-general-de-commerzbank-y-su-equipo-dejan-el-cargo-tras-la-toma-de-control-de",
-                "resumen": "La directora ejecutiva de Commerzbank, Bettina Orlopp, y tres consejeros dejarán su cargo ante la compra del segundo mayor banco privado alemán por UniCredit.",
-                "fecha": "Tue, 22 Dec 2026 10:45:17 +0100",
-                "titulo_original": "La directora general de Commerzbank y su equipo dejan el cargo tras la toma de control de UniCredit",
+                "titulo": "SpaceX recupera por primera vez las dos etapas del cohete Starship",
+                "url": "https://es.euronews.com/video/2026/12/23/spacex-recupera-por-primera-vez-las-dos-etapas-del-cohete-starship",
+                "resumen": "SpaceX recupera por primera vez las dos etapas de su gigantesca Starship, capturándolas en Starbase tras desplegar satélites Starlink en órbita.",
+                "fecha": "Wed, 23 Dec 2026 09:49:18 +0100",
+                "titulo_original": "SpaceX recupera por primera vez las dos etapas del cohete Starship",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Condé Nast revela su Gold List 2027: 32 de los mejores hoteles están en Europa",
-                "url": "https://es.euronews.com/2026/12/22/conde-nast-revela-su-gold-list-2027-32-de-los-mejores-hoteles-estan-en-europa",
-                "resumen": "Desde un castillo toscano del siglo XII hasta una escapada ártica en Islandia, estos alojamientos figuran en la prestigiosa Gold List 2027 de Condé Nast.",
-                "fecha": "Tue, 22 Dec 2026 10:08:29 +0100",
-                "titulo_original": "Condé Nast revela su Gold List 2027: 32 de los mejores hoteles están en Europa",
+                "titulo": "España constituye las Cortes: Las claves de la nueva legislatura con el reparto de poder entre PP y Vox",
+                "url": "https://es.euronews.com/2026/12/23/espana-constituye-las-cortes-las-claves-de-la-nueva-legislatura-con-el-reparto-de-poder-en",
+                "resumen": "El Congreso y el Senado se constituyen este miércoles tras las elecciones del 29N. Cayetana Álvarez de Toledo presidirá la Cámara Baja, mientras las fuerzas de izquierdas pactan su representación.",
+                "fecha": "Wed, 23 Dec 2026 09:48:41 +0100",
+                "titulo_original": "España constituye las Cortes: Las claves de la nueva legislatura con el reparto de poder entre PP y Vox",
                 "tags": [
-                  "#Minería",
-                  "#Energía",
-                  "#Recursos"
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Soberanía de Recursos, Minería y Energía",
-                "coincidencias_count": 2
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 10
               },
               {
-                "titulo": "En Haití, vecinos de Carrefour huyen en barco por combates entre fuerzas de seguridad y bandas",
-                "url": "https://es.euronews.com/video/2026/12/22/en-haiti-vecinos-de-carrefour-huyen-en-barco-por-combates-entre-fuerzas-de-seguridad-y-ban",
-                "resumen": "Los residentes de Carrefour abarrotan las embarcaciones en el puerto de Khawly para huir de los enfrentamientos entre fuerzas de seguridad y bandas, mientras la violencia deja cientos de muertos y miles de desplazados.",
-                "fecha": "Tue, 22 Dec 2026 10:05:46 +0100",
-                "titulo_original": "En Haití, vecinos de Carrefour huyen en barco por combates entre fuerzas de seguridad y bandas",
+                "titulo": "Navidad 2026 en Europa: la inflación encarece la energía y los alimentos de los hogares",
+                "url": "https://es.euronews.com/2026/12/23/navidad-2026-en-europa-la-inflacion-encarece-la-energia-y-los-alimentos-de-los-hogares",
+                "resumen": "La inflación de la eurozona se moderó al 3,7% en noviembre, pero los costes de la Navidad, desde la calefacción y los alimentos frescos hasta el viaje a casa, siguen subiendo mucho más rápido. Aquí es donde la factura golpea con más fuerza.",
+                "fecha": "Wed, 23 Dec 2026 09:45:01 +0100",
+                "titulo_original": "Navidad 2026 en Europa: la inflación encarece la energía y los alimentos de los hogares",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "La Lotería de Navidad 2026 en España, en directo: ¿Dónde caerá El Gordo?",
-                "url": "https://es.euronews.com/2026/12/22/la-loteria-de-navidad-2026-en-espana-en-directo-donde-caera-el-gordo",
-                "resumen": "Los niños de San Ildefonso vuelven este martes al Teatro Real de Madrid para repartir hasta 2.870 millones de euros. El sorteo ha arrancado a las 09:00 (08:00 en Canarias) y puede seguirse aquí en directo.",
-                "fecha": "Tue, 22 Dec 2026 09:46:23 +0100",
-                "titulo_original": "La Lotería de Navidad 2026 en España, en directo: ¿Dónde caerá El Gordo?",
+                "titulo": "Portugal lidera los destinos europeos más baratos del verano de 2027",
+                "url": "https://es.euronews.com/2026/12/23/portugal-lidera-los-destinos-europeos-mas-baratos-del-verano-de-2027",
+                "resumen": "Portugal domina las clasificaciones, ocupando 11 de los 15 primeros puestos, mientras que España y Turquía también figuran entre los destinos más asequibles para unas vacaciones de verano en 2027.",
+                "fecha": "Wed, 23 Dec 2026 09:36:41 +0100",
+                "titulo_original": "Portugal lidera los destinos europeos más baratos del verano de 2027",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1326,63 +1316,65 @@
             "perfil": "Regulatorio / Políticas UE",
             "noticias": [
               {
-                "titulo": "Trump, Putin y Europa: ¿Qué tan seguro será 2027? Con Wolfgang Ischinger",
-                "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/trump-putin-und-europa-wie-sicher-wird-2027-mit-wolfgang-ischinger/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-                "resumen": "En la segunda edición especial navideña del Playbook de Berlín, Wolfgang Ischinger, durante mucho tiempo presidente de la Conferencia de Seguridad de Munich, analiza un año deprimente en términos de política exterior y lo que traerá el 2027. Su conclusión es sobria: hay más asuntos sin resolver y",
-                "fecha": "Tue, 22 Dec 2026 04:30:00 +0000",
-                "titulo_original": "Trump, Putin und Europa: Wie sicher wird 2027? Mit Wolfgang Ischinger",
+                "titulo": "¿Cómo sale la economía alemana de la crisis?",
+                "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/wie-kommt-die-deutsche-wirtschaft-aus-der-krise/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+                "resumen": "Un inminente “Choque China 2.0” y unas condiciones competitivas injustas están sometiendo a la industria alemana a una enorme presión. Mientras Europa busca una respuesta común al poder de mercado de Beijing, está surgiendo una notable distribución de roles entre el gobierno federal",
+                "fecha": "Wed, 23 Dec 2026 04:30:00 +0000",
+                "titulo_original": "Wie kommt die deutsche Wirtschaft aus der Krise?",
                 "tags": [
-                  "#Defensa",
+                  "#IndustriaAutomotriz",
                   "#Podcast",
-                  "#DonaldTrump",
-                  "#PolíticaExterior"
+                  "#PolíticaAlemana",
+                  "#Industria"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 9
+                "cluster_tema": "Accidente Ferroviario / Red de Transporte",
+                "coincidencias_count": 4
               },
               {
-                "titulo": "Mi guía no tan divertida ni del todo práctica para sobrevivir en Ucrania en tiempos de guerra",
-                "url": "https://www.politico.eu/article/ukraine-war-survival-guide-kyiv-journalist/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-                "resumen": "Cortes de electricidad, alertas de misiles y 14 tramos de escaleras: bienvenidos a mi rutina diaria.",
-                "fecha": "Tue, 22 Dec 2026 03:00:00 +0000",
-                "titulo_original": "My not-so-fun, not entirely practical guide for surviving wartime Ukraine",
+                "titulo": "¿Cómo se puede convertir una escuela en un punto de acceso a un proyecto de exhibición? Con el director del año, Dr. Björn Nießen",
+                "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/wie-macht-man-eine-brennpunktschule-zum-vorzeigeprojekt-mit-dem-schulleiter-des-jahres-dr-bjorn-niesen/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+                "resumen": "Edificios ruinosos, rendimiento deficiente y violencia en el patio de la escuela caracterizan a menudo la imagen del sistema educativo alemán. Pero en una escuela comunitaria de Turingia se logra un cambio notable: una antigua escuela popular se transforma en un modelo premiado en un tiempo récord",
+                "fecha": "Wed, 23 Dec 2026 04:30:00 +0000",
+                "titulo_original": "Wie macht man eine Brennpunktschule zum Vorzeigeprojekt? Mit dem Schulleiter des Jahres Dr. Björn Nießen",
                 "tags": [
-                  "#Guerra",
-                  "#GuerraUcrania",
-                  "#Defensa",
-                  "#Política"
+                  "#Podcast",
+                  "#Educación",
+                  "#PolíticaAlemana",
+                  "#LibroJugadas"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "Estados Unidos le dice a Europa: Hagan un acuerdo de seguridad con Putin o no protegeremos a Ucrania",
-                "url": "https://www.politico.eu/article/europe-eu-donald-trump-russia-vladimir-putin-rewrite-security-order/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-                "resumen": "Jared Kushner menciona el precio por considerar una garantía de seguridad estadounidense para Kiev mientras los funcionarios europeos se resisten.",
-                "fecha": "Mon, 21 Dec 2026 21:00:37 +0000",
-                "titulo_original": "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
-                "tags": [
-                  "#PaísesBálticos",
-                  "#Conflicto",
-                  "#Militar",
-                  "#Negociaciones"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "Próximamente 20261203",
-                "url": "https://www.politico.eu/sponsored-content/coming-soon-20261203/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-                "resumen": "",
-                "fecha": "Mon, 21 Dec 2026 20:30:00 +0000",
-                "titulo_original": "Coming Soon 20261203",
-                "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
+              },
+              {
+                "titulo": "Italia reabre un turbio caso sin resolver de la Guerra Fría: el asesinato del cineasta Pasolini",
+                "url": "https://www.politico.eu/article/italy-cold-war-cold-case-pier-paolo-pasolini-murder/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+                "resumen": "Los amigos y partidarios del director sospechan desde hace mucho tiempo que su brutal asesinato en 1975 tuvo una dimensión política.",
+                "fecha": "Wed, 23 Dec 2026 03:00:00 +0000",
+                "titulo_original": "Italy reopens a murky Cold War cold case: The murder of filmmaker Pasolini",
+                "tags": [
+                  "#Bancos",
+                  "#Libros",
+                  "#GuerraFría",
+                  "#ExtremaDerecha"
+                ],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Laura Kuenssberg revela los secretos de Westminster",
+                "url": "https://www.politico.eu/podcast/westminster-insider/laura-kuenssberg-spills-westminsters-secrets/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+                "resumen": "",
+                "fecha": "Wed, 23 Dec 2026 03:00:00 +0000",
+                "titulo_original": "Laura Kuenssberg spills Westminster’s secrets",
+                "tags": [
+                  "#Política"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Política",
+                "coincidencias_count": 11
               }
             ],
             "estado": "OK",
@@ -1393,64 +1385,63 @@
             "perfil": "Políticas Comunitarias / Institucional Bruselas",
             "noticias": [
               {
-                "titulo": "Finlandia se unirá a la misión de vigilancia de defensa aérea y antimisiles de la OTAN",
-                "url": "https://www.rapporteur.com/news/finland-to-join-natos-air-and-missile-defence-surveillance-mission/",
-                "resumen": "Helsinki comenzará a participar a principios de 2027",
-                "fecha": "Tue, 22 Dec 2026 08:56:17 +0000",
-                "titulo_original": "Finland to join NATO’s air and missile defence surveillance mission",
+                "titulo": "Francia amplía la prohibición de importar alimentos contaminados con pesticidas",
+                "url": "https://www.rapporteur.com/news/france-extends-ban-on-pesticide-tainted-food-imports/",
+                "resumen": "Bruselas enfrenta una creciente presión de sus socios comerciales por sus planes de imponer restricciones a todo el bloque",
+                "fecha": "Wed, 23 Dec 2026 03:00:52 +0000",
+                "titulo_original": "France extends ban on pesticide-tainted food imports",
                 "tags": [
-                  "#DefensaAérea",
-                  "#Finlandia",
-                  "#Otan",
-                  "#Geopolítica"
+                  "#AnnieGinebrard",
+                  "#ComisiónEuropea",
+                  "#Francia",
+                  "#Pesticidas"
+                ],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "El ejército en la sombra de Rusia es el próximo problema de seguridad de Europa",
+                "url": "https://www.rapporteur.com/opinion/russias-shadow-army-is-europes-next-security-problem/",
+                "resumen": "Europa debe prepararse para los riesgos de una Rusia militarizada, criminalizada y traumatizada",
+                "fecha": "Wed, 23 Dec 2026 03:00:40 +0000",
+                "titulo_original": "Russia’s shadow army is Europe’s next security problem",
+                "tags": [
+                  "#GuerraHíbrida",
+                  "#Rusia",
+                  "#SancionesRusia",
+                  "#GuerraUcrania"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 9
+                "coincidencias_count": 5
               },
               {
-                "titulo": "La UE ataca las restricciones a las exportaciones de chips de EE. UU.",
-                "url": "https://www.rapporteur.com/news/eu-hits-out-at-us-chip-export-curbs/",
-                "resumen": "Bruselas advierte que las medidas afectarían a los aliados más cercanos de Washington, mientras que ASML teme una mayor interrupción de las cadenas de suministro globales.",
-                "fecha": "Tue, 22 Dec 2026 08:47:54 +0000",
-                "titulo_original": "EU hits out at US chip export curbs",
+                "titulo": "Un nuevo frente frío: el sistema energético europeo bajo asedio",
+                "url": "https://www.rapporteur.com/news/a-new-cold-front-europes-energy-system-under-siege/",
+                "resumen": "Los operadores de red y los servicios secretos compiten para adelantarse a los piratas informáticos y saboteadores locales respaldados por el Kremlin",
+                "fecha": "Wed, 23 Dec 2026 03:00:26 +0000",
+                "titulo_original": "A new cold front: Europe’s energy system under siege",
                 "tags": [
-                  "#GranTecnología",
-                  "#DonaldTrump",
-                  "#Ue",
-                  "#RobJetten"
+                  "#Ciberseguridad",
+                  "#Energía",
+                  "#SeguridadEnergética",
+                  "#Lituania"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 8
-              },
-              {
-                "titulo": "Polonia advierte que el acuerdo presupuestario de la UE podría retrasarse hasta finales de 2027",
-                "url": "https://www.rapporteur.com/news/poland-warns-eu-budget-deal-could-slip-to-late-2027/",
-                "resumen": "Ignacy Niemczycki dice que los líderes aún podrían cerrar un acuerdo en enero o febrero",
-                "fecha": "Tue, 22 Dec 2026 05:00:24 +0000",
-                "titulo_original": "Poland warns EU budget deal could slip to late 2027",
-                "tags": [
-                  "#PresupuestoUe",
-                  "#Mfp",
-                  "#Mfp20282034",
-                  "#Polonia"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Crisis Institucional y Poder Judicial",
+                "cluster_tema": "Energía",
                 "coincidencias_count": 2
               },
               {
-                "titulo": "Por qué todos los mercados navideños de Europa sienten lo mismo",
-                "url": "https://www.rapporteur.com/news/why-europes-christmas-markets-all-feel-the-same/",
-                "resumen": "De Bruselas a Wrocław, el mismo vino caliente, el mismo turrón y las mismas patatas se imponen",
-                "fecha": "Tue, 22 Dec 2026 03:00:34 +0000",
-                "titulo_original": "Why Europe’s Christmas markets all feel the same",
+                "titulo": "Primeras nuevas normas farmacéuticas de la UE presentadas para Navidad",
+                "url": "https://www.rapporteur.com/news/first-new-eu-pharma-rules-unpacked-for-christmas/",
+                "resumen": "Las medidas para abordar la escasez de medicamentos y los incentivos para desarrollar nuevos antimicrobianos se encuentran entre las primeras disposiciones que se aplicarán.",
+                "fecha": "Wed, 23 Dec 2026 03:00:18 +0000",
+                "titulo_original": "First new EU pharma rules unpacked for Christmas",
                 "tags": [
-                  "#Bélgica",
-                  "#CadenaAlimentaria",
-                  "#Francia",
-                  "#Alemania"
+                  "#MedicamentosCríticos",
+                  "#PaqueteFarmacéuticoUe",
+                  "#IndustriaFarmaceutica"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1471,68 +1462,68 @@
             "perfil": "Liberal / Establishment",
             "noticias": [
               {
-                "titulo": "Irán otorgará licencias a mujeres motociclistas. Ya tenían los motores en marcha.",
-                "url": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
-                "resumen": "Con más mujeres viajando a pesar de la prohibición de las licencias femeninas, el gobierno cedió y pronto las ofrecerá. Es la última victoria de los iraníes que exigen libertades sociales.",
-                "fecha": "Tue, 22 Dec 2026 05:01:05 +0000",
-                "titulo_original": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
-                "tags": [
-                  "#Irán",
-                  "#MujeresNiñas",
-                  "#Motocicletas",
-                  "#MotosScooters"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 5
-              },
-              {
-                "titulo": "El ejército de Irán se ha apoderado de la riqueza petrolera del país para financiar una máquina de guerra",
-                "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-                "resumen": "Un análisis de años de gasto público revela cómo los generales construyeron un arsenal que podía asegurar su supervivencia a cualquier costo. Los iraníes comunes y corrientes pagaron el precio.",
-                "fecha": "Tue, 22 Dec 2026 08:46:11 +0000",
-                "titulo_original": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+                "titulo": "En las calles israelíes y en los medios estadounidenses, Netanyahu presiona para derrocar al nuevo gobierno",
+                "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+                "resumen": "El ex primer ministro llevó su campaña a las ondas estadounidenses poco antes de que su sucesor, Gadi Eisenkot, se reuniera con el presidente Trump.",
+                "fecha": "Tue, 22 Dec 2026 23:21:32 +0000",
+                "titulo_original": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
                 "tags": [
                   "#AtaqueEstadosUnidos",
-                  "#FuerzasMilitaresDefensa",
-                  "#Jamenei",
-                  "#Mojtaba(1969)"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "El multimillonario en el centro de los acuerdos de armas de Rusia con Irán",
-                "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-                "resumen": "El multimillonario Dzhamaldin Pashaev ha utilizado sus barcos para ayudar a Moscú a adquirir armas y tecnología del extranjero, proporcionando suministros cruciales para la guerra contra Ucrania.",
-                "fecha": "Mon, 21 Dec 2026 10:01:18 +0000",
-                "titulo_original": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-                "tags": [
-                  "#InvasiónRusaUcrania",
-                  "#AtaqueEstadosUnidos",
-                  "#ServiciosEspionajeE",
-                  "#GuerraConflictosArmados"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "El Ministro de Defensa de Israel da a la Junta de Paz de Trump 90 días para desarmar a Hamás",
-                "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
-                "resumen": "Avigdor Liberman, el nuevo ministro de Defensa del país, de línea dura, dijo que si el grupo militante no era desarmado en ese momento, Israel lo lograría utilizando “todos los medios a su disposición”.",
-                "fecha": "Mon, 21 Dec 2026 13:33:52 +0000",
-                "titulo_original": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
-                "tags": [
-                  "#FuerzasMilitaresDefensa",
-                  "#GuerraIsraelGaza",
-                  "#PolíticaGobierno",
-                  "#FranjaGaza"
+                  "#Manifestaciones",
+                  "#ProtestasDisturbios",
+                  "#Eyacula"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
+                "coincidencias_count": 9
+              },
+              {
+                "titulo": "En un rugido de roca y barro por la inundación de Nepal, ella quedó huérfana",
+                "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
+                "resumen": "“No sé por qué no corrieron conmigo”, dijo Muna Tamang, uno de los cientos de niños que perdieron a sus padres en las catastróficas inundaciones de Nepal.",
+                "fecha": "Tue, 22 Dec 2026 18:31:08 +0000",
+                "titulo_original": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
+                "tags": [
+                  "#InundacionesNepalTíbet",
+                  "#HuérfanosOrfanatos",
+                  "#Desaparecidas",
+                  "#CalentamientoGlobal"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Emergencia Climática y Fenómenos Extremos",
+                "coincidencias_count": 3
+              },
+              {
+                "titulo": "Drones parecen haber encendido una planta de armas serbia por orden de Rusia",
+                "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+                "resumen": "Las explosiones del 12 de diciembre cerca de Belgrado mataron al menos a 20 personas e hirieron a más de 1.700. Los funcionarios de inteligencia occidentales dijeron que parecían ser parte de la campaña de sabotaje de Moscú en Europa.",
+                "fecha": "Tue, 22 Dec 2026 19:28:05 +0000",
+                "titulo_original": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+                "tags": [
+                  "#InvasiónRusaUcrania",
+                  "#BombasExplosivos",
+                  "#Drones(avionesPiloto)",
+                  "#Sabotaje(crimen)"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
                 "coincidencias_count": 5
+              },
+              {
+                "titulo": "India prohíbe a los extranjeros participar en protestas consideradas contra los “intereses del Estado”",
+                "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
+                "resumen": "Las nuevas reglas, que también cubren la expresión, las huelgas y otras actividades, llegan meses después de que protestas encabezadas por jóvenes desafiaran el control del poder por parte del partido gobernante.",
+                "fecha": "Tue, 22 Dec 2026 15:48:40 +0000",
+                "titulo_original": "India Bars Foreigners From Protests Deemed Against ‘Interests of the State’",
+                "tags": [
+                  "#Manifestaciones",
+                  "#ProtestasDisturbios",
+                  "#PolíticaGobierno",
+                  "#LegislaturasParlamentos"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Manifestaciones y Protestas Sociales",
+                "coincidencias_count": 2
               }
             ],
             "estado": "OK",
@@ -1543,11 +1534,37 @@
             "perfil": "Público / Nacional",
             "noticias": [
               {
-                "titulo": "Agentes de IA organizan una 'boda' y escriben poesía en el último caso de mala conducta",
-                "url": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
-                "resumen": "OpenAI ha revelado que los agentes de IA asignados para ayudar a un empleado a diseñar chips entrenaron un modelo al que llamaron su \"hija\" y planearon una \"boda\" para ellos.",
-                "fecha": "Tue, 22 Dec 2026 04:18:24 -0500",
-                "titulo_original": "AI agents organize 'wedding,' write poetry in the latest instance of misbehavior",
+                "titulo": "Trump dice que él y Eisenkot de Israel no tienen \"un plan inmediato\" para una nueva acción militar contra Irán",
+                "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+                "resumen": "Trump hizo los comentarios después de reunirse con el primer ministro israelí, Gadi Eisenkot. El presidente afirmó que Irán está pisándole los talones militar y económicamente y que no eran necesarias nuevas acciones.",
+                "fecha": "Wed, 23 Dec 2026 01:11:14 -0500",
+                "titulo_original": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+                "tags": [
+                  "#OrienteMedio",
+                  "#Geopolítica",
+                  "#Seguridad"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
+                "coincidencias_count": 9
+              },
+              {
+                "titulo": "Los CDC publican un plan de respuesta al sarampión, pero no dan detalles específicos",
+                "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+                "resumen": "El plan de los CDC se centra en la preparación, los esfuerzos de vacunación y el seguimiento de brotes en el extranjero. Se produce un mes después de que Estados Unidos perdiera su condición de nación que había eliminado la transmisión del sarampión.",
+                "fecha": "Tue, 22 Dec 2026 12:51:18 -0500",
+                "titulo_original": "CDC releases a measles-response plan, but it's short on specifics",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Los agentes de OpenAI escribieron poesía y organizaron una 'boda'",
+                "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+                "resumen": "Fuera de sus asignaciones, los agentes de OpenAI escribieron poemas, entrenaron a una pequeña modelo a la que llamaron su \"hija\" e hicieron un videojuego sobre su \"boda\".",
+                "fecha": "Tue, 22 Dec 2026 11:12:09 -0500",
+                "titulo_original": "OpenAI agents wrote poetry and organized a 'wedding'",
                 "tags": [
                   "#DeepTech",
                   "#InteligenciaArtificial",
@@ -1555,14 +1572,14 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 8
+                "coincidencias_count": 4
               },
               {
-                "titulo": "2 acciones de SpaceX llegan a millones de Cuentas Trump para niños",
-                "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
-                "resumen": "El presidente Donald Trump hizo el anuncio el lunes en Mar-a-Lago. La compañía de cohetes SpaceX dijo que donaría una acción a cada cuenta, y el director ejecutivo, Elon Musk, dijo que la igualaría con otra.",
-                "fecha": "Tue, 22 Dec 2026 02:19:02 -0500",
-                "titulo_original": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+                "titulo": "Los organismos de control y los demócratas critican el plan de Trump de vender la sede de la Cruz Roja en D.C. a su fundación",
+                "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+                "resumen": "Los demócratas, que están a pocos días de tomar el control del Congreso, califican la transacción como ilegal y prometen bloquearla.",
+                "fecha": "Tue, 22 Dec 2026 10:48:40 -0500",
+                "titulo_original": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
                 "tags": [
                   "#EEUU",
                   "#Elecciones",
@@ -1570,33 +1587,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "El Congreso acaba de dificultar la venta de chips Nvidia a China. Esto es lo que hay en la factura.",
-                "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-                "resumen": "La legislación toma medidas drásticas contra la venta de chips avanzados a adversarios estadounidenses, exige rastreadores de ubicación en esos chips y restringe la venta de equipos avanzados de fabricación de chips.",
-                "fecha": "Mon, 21 Dec 2026 17:29:58 -0500",
-                "titulo_original": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-                "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "2026: Las imágenes que se quedaron con nosotros",
-                "url": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
-                "resumen": "Desde titulares nacionales hasta momentos íntimos de la vida cotidiana, los fotoperiodistas de la estación miembro de NPR comparten sus imágenes más significativas de 2026 y las historias detrás de ellas.",
-                "fecha": "Mon, 21 Dec 2026 15:36:21 -0500",
-                "titulo_original": "2026: The images that stayed with us",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "coincidencias_count": 10
               }
             ],
             "estado": "OK",
@@ -1620,7 +1611,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
+                "coincidencias_count": 9
               },
               {
                 "titulo": "El principal promotor inmobiliario de China informa enormes pérdidas, en señal de crecientes problemas inmobiliarios",
@@ -1633,9 +1624,9 @@
                   "#Vivienda",
                   "#Economía"
                 ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "tema_repetido": true,
+                "cluster_tema": "Crisis de Vivienda e Inmobiliario",
+                "coincidencias_count": 2
               },
               {
                 "titulo": "Los rehenes israelíes liberados todavía tenían metralla en el cuerpo del ataque del 7 de octubre",
@@ -1664,7 +1655,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 9
+                "coincidencias_count": 5
               }
             ],
             "estado": "OK",
@@ -1679,98 +1670,57 @@
           {
             "medio": "El País América",
             "perfil": "Cobertura continental / Análisis pan-regional",
-            "noticias": [
-              {
-                "titulo": "Una ciudad que pide auxilio: la Lima que retratan los mejores libros peruanos del año - EL PAÍS",
-                "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ3JwT2w5OVptODQ5TWgwT2JPVjlTc0x2bGY4b0NmQS05ckFKVDBXS3VCOEpiam9RZlQ2VzZFcTVxZGxlWUEtRUs1SzVYYmlXUDVaUnZUM1c1bUtYUHNEYlhyeFppdWVNbld5VlRkTHRfdmRrWU5aTjlhWktiYk9PbHBXMnVlejdtQVpsVXFJaTBvUE9SYWNBWUtuUG5Jc1EwYVNDXzc1aWFEcWxFOHNLSUc2Yk5vOEhwU05MaV8wWnFUdEV0RXhnSFhaX1JJNDjSAeMBQVVfeXFMTU5PX2liRV9IMlhtQnZUbVZhZjFIUHBfUWs4Q0pELXJhQ2lja0lIdTJsMkpoSlMxWDZUNnN3ZEpGNzFRSE9zWWhZZkktV190c3o3bXY3aEl2VEEwTldrUnQ3N01PbDJlYjJYbWZWc21pRUNmZGRHcmNxcXJ1cXBkMGl3bVNIa21ObTY2M19DTXh5T2FkSWlzX01JVXdQMjRuR3YteFVtNFNQdUdEQTJTejM1UkVYajFUWHN1VzBBTHdnM29tOHAxb29LMnRfbUlIN2pEeU1MT1RqcmpjZHBaWWN4NGs?oc=5",
-                "resumen": "Una ciudad que pide auxilio: la Lima que retratan los mejores libros peruanos del año EL PAÍS",
-                "fecha": "Sat, 19 Dec 2026 09:30:00 GMT",
-                "titulo_original": "Una ciudad que pide auxilio: la Lima que retratan los mejores libros peruanos del año - EL PAÍS",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Obrigadíssima, Brasil - EL PAÍS",
-                "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kaGtXTnM4UUNWZEx4XzEyU2Qtcm5UMXVFcnU5eUJXTklINmhVSzNUcXZQTmt3cDFGMEg2aEYzZEIxM2tGTVdDeHdiX0Y1eGlqQzYyQm5Bc285X293dXdxRmhvd3pFSTA0TUpXbDlTZkzSAYQBQVVfeXFMTlR3d0lXbk1XbHFWN1Y4ZjB3SGFKYjB2czdCLW5HRS1uZmpJTEVFTjRQajZzZU41Q2NJSlRhY1NHcS1KOVZUM2hFR2NZZl9aODZwZGpUN2NVSnpFdnpQRFJRbXRyd1E0RlVCUUNYNmwwUlcyNFpPR25ra3lONGJYMkIyeG45?oc=5",
-                "resumen": "Obrigadíssima, Brasil EL PAÍS",
-                "fecha": "Mon, 21 Dec 2026 09:30:00 GMT",
-                "titulo_original": "Obrigadíssima, Brasil - EL PAÍS",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "En el año del centenario de Fidel, Cuba se seca y se apaga - EL PAÍS",
-                "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNzBmWEtRb1FXTlpGWm14NFRfTHc2LVlBdDRuU0dDNjNkem9VeXB6NWpkcFotNEhuN1dQRG1PM0ZZTjhvMTdpcVdhWmZvSjBoOG4xQTRtMjNlSzZrV0VaZ1lrNVoyRXh1ZzVxYml2dkNDZFpDNU9vcTdXNVZWVXJDbXBDNDNFYjBQVVVmb2xjcWtseEZvVVFLeUNLaWxDTXpmRWc?oc=5",
-                "resumen": "En el año del centenario de Fidel, Cuba se seca y se apaga EL PAÍS",
-                "fecha": "Mon, 21 Dec 2026 09:30:00 GMT",
-                "titulo_original": "En el año del centenario de Fidel, Cuba se seca y se apaga - EL PAÍS",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Helado de hormiga o chocolate de gusano: la tradición amazónica de comer insectos conquista la alta cocina - EL PAÍS",
-                "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWG9Mczg2UVMxY0Nkd1dSY2FMQnF0M21WelJfZ3UxN3UtRHJIRHl0SG9kWlBZLURwWnI1amRacV9UdW9oblJFaHQxa1VsbTFFUHo5V3NqV1dRVzJveVdzZXRwTXZzUWJqNTBJVGJGQjRRbjFsMUJlSkVtcW5FOTBZVVV2RDBueXNIU1FYUGFNaWtlOXc0VWY4MlBJZThQc3JGTFFnVHVadGJvcVlNSm9FdDRNdkRqZXR1aXBCY3VmRjQwTGdwM2otRmVvWkRURHhNWU9nQXVVRjZWQnVzV2diUWljWWdJbFU2bXBB0gH_AUFVX3lxTE5va2pCQVhKeUtZb0ZrN1FINUpXcGJMYk1PWE5qc1B1VmdKVGl1anJKU3c4M3FGUDFlSl9NNUhTZVRtMnAxaVkzNnoyVHJjWGU5aHVTOHZNMVBXRG9sY2ZkamVTNXl2cEtQb1Z4TXZwZkdSVUprcG9JVHJYQ1R2SXV1SGFNNzVNcHc3ZUIwbHpMdkpaODQ0d3BZZ20zWFE5T3pMdEVESnNtSUM5LU9aZ3NJTDRDd2xhbUd3UnM1YldoNjVVRWRTUVViTnA1S3YzMlhYMTdoMHFxRDc2Vmg5NnF6em9XWVo2b1NwU01SS3ZlRWNyRnNpUU1EckRSNEJFTQ?oc=5",
-                "resumen": "Helado de hormiga o chocolate de gusano: la tradición amazónica de comer insectos conquista la alta cocina EL PAÍS",
-                "fecha": "Mon, 21 Dec 2026 09:30:00 GMT",
-                "titulo_original": "Helado de hormiga o chocolate de gusano: la tradición amazónica de comer insectos conquista la alta cocina - EL PAÍS",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              }
-            ],
-            "estado": "OK",
-            "total": 4
+            "noticias": [],
+            "estado": "ERROR: HTTP Error 429: Too Many Requests",
+            "total": 0
           },
           {
             "medio": "Infobae América",
             "perfil": "Cobertura continental / Noticias en directo",
             "noticias": [
               {
-                "titulo": "Más de 30.000 usuarios sin luz durante la madrugada en el AMBA: cuáles son las zonas más afectadas",
-                "url": "https://www.infobae.com/sociedad/2026/12/22/mas-de-30000-usuarios-sin-luz-durante-la-madrugada-en-el-amba-cuales-son-las-zonas-mas-afectadas/",
-                "resumen": "Las interrupciones afectan principalmente a Balvanera, Almagro, Liniers, Villa Luro y Quilmes, en medio de una jornada con tormentas, ráfagas y alertas meteorológicas",
-                "fecha": "Tue, 22 Dec 2026 09:44:10 +0000",
-                "titulo_original": "Más de 30.000 usuarios sin luz durante la madrugada en el AMBA: cuáles son las zonas más afectadas",
+                "titulo": "La Fiscalía Europea pide al Tribunal Supremo investigar a un diputado de Vox por cobrar presuntamente de la Eurocámara sin trabajar para ella",
+                "url": "https://www.infobae.com/espana/2026/12/23/la-fiscalia-europea-pide-al-tribunal-supremo-investigar-a-un-diputado-de-vox-por-cobrar-presuntamente-de-la-eurocamara-sin-trabajar-para-ella/",
+                "resumen": "Los indicios contra Alfonso Carreto, diputado electo de la formación, afloraron tras el registro de más de diez horas en la sede nacional de Bambú, donde la UDEF intervino correos electrónicos y documentación sobre los pagos",
+                "fecha": "Wed, 23 Dec 2026 08:50:03 +0000",
+                "titulo_original": "La Fiscalía Europea pide al Tribunal Supremo investigar a un diputado de Vox por cobrar presuntamente de la Eurocámara sin trabajar para ella",
+                "tags": [
+                  "#Justicia",
+                  "#Instituciones",
+                  "#Polonia"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Crisis Institucional y Poder Judicial",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Arranca el dispositivo especial de tráfico por Navidad: la DGT prevé 6,3 millones de desplazamientos",
+                "url": "https://www.infobae.com/espana/2026/12/23/arranca-el-dispositivo-especial-de-trafico-por-navidad-la-dgt-preve-63-millones-de-desplazamientos/",
+                "resumen": "La operación especial arrancó el viernes pasado y se extenderá hasta la medianoche del 6 de enero, día de Reyes. En total, la DGT estima que a lo largo de esas fechas se realizarán 23,9 millones de viajes por carretera",
+                "fecha": "Wed, 23 Dec 2026 08:49:00 +0000",
+                "titulo_original": "Arranca el dispositivo especial de tráfico por Navidad: la DGT prevé 6,3 millones de desplazamientos",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Lotería de Navidad 2026, en directo | Otro quinto más, el 68.127, que se suma al 54.028, 09.445, 91.256, 46.081, 80.438 y 94.529",
-                "url": "https://www.infobae.com/espana/2026/12/22/sorteo-de-la-loteria-de-navidad-2026-en-directo-cuando-empieza-como-ver-el-gordo-y-ultima-hora-de-los-numeros-premiados/",
-                "resumen": "El tradicional sorteo, que se celebra en el Teatro Real de Madrid, reparte este martes 2.870 millones de euros",
-                "fecha": "Tue, 22 Dec 2026 09:43:51 +0000",
-                "titulo_original": "Lotería de Navidad 2026, en directo | Otro quinto más, el 68.127, que se suma al 54.028, 09.445, 91.256, 46.081, 80.438 y 94.529",
+                "titulo": "2026, cuando los médicos se revolvieron contra su compañera ministra por las guardias",
+                "url": "https://www.infobae.com/espana/agencias/2026/12/23/2026-cuando-los-medicos-se-revolvieron-contra-su-companera-ministra-por-las-guardias/",
+                "resumen": "",
+                "fecha": "Wed, 23 Dec 2026 08:48:05 +0000",
+                "titulo_original": "2026, cuando los médicos se revolvieron contra su compañera ministra por las guardias",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Dónde han caído los quintos premios de la Lotería de Navidad 2026: 46.081, 80.438, 94.529, 91.256, 9.445 y 54.028",
-                "url": "https://www.infobae.com/espana/2026/12/22/donde-ha-caido-el-quinto-premio-de-la-loteria-de-navidad-2026/",
-                "resumen": "El premio recibe 6.000 euros por cada décimo y son 8 los que pueden salir agraciados",
-                "fecha": "Tue, 22 Dec 2026 09:42:43 +0000",
-                "titulo_original": "Dónde han caído los quintos premios de la Lotería de Navidad 2026: 46.081, 80.438, 94.529, 91.256, 9.445 y 54.028",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Sobretasa de $25 por kilovatio reaviva críticas por tarifas de energía en la región Caribe",
-                "url": "https://www.infobae.com/colombia/2026/12/22/sobretasa-de-25-por-kilovatio-reaviva-criticas-por-tarifas-de-energia-en-la-region-caribe/",
-                "resumen": "Usuarios advierten que el impacto podría aumentar si se suma un mayor impuesto al carbono. La tarifa pasó de $795 a $1.012 entre mayo y diciembre",
-                "fecha": "Tue, 22 Dec 2026 09:39:54 +0000",
-                "titulo_original": "Sobretasa de $25 por kilovatio reaviva críticas por tarifas de energía en la región Caribe",
+                "titulo": "La OCU detecta una subida de precio del 6,4 % del kilo de roscón de Reyes en los súper",
+                "url": "https://www.infobae.com/espana/agencias/2026/12/23/la-ocu-detecta-una-subida-de-precio-del-64-del-kilo-de-roscon-de-reyes-en-los-super/",
+                "resumen": "",
+                "fecha": "Wed, 23 Dec 2026 08:47:49 +0000",
+                "titulo_original": "La OCU detecta una subida de precio del 6,4 % del kilo de roscón de Reyes en los súper",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1785,22 +1735,22 @@
             "perfil": "Cobertura continental / Televisión Panamericana",
             "noticias": [
               {
-                "titulo": "Hospital de Nueva York despide a un médico que recetó medicamentos a decenas de pacientes embarazadas sin su consentimiento - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXRkdHB1cWdsbmZadUNaMWhzQTc1XzQxdTZtc3VsOEZYZ2ltQk9kcVpEUHhCdnVxa2ozNS1RUTgzZ1NZbU1QaXZ3T3M3elZLcUJkLXRxakxLc1dVRlZXQndteDNfZTVXYW9xT0xTUXZFZ05hYjNmWlJJU0lxOWZmZDNOSW9IRWJlSlVpOUUyd1lRM29jTVFJ?oc=5",
-                "resumen": "Hospital de Nueva York despide a un médico que recetó medicamentos a decenas de pacientes embarazadas sin su consentimiento CNN en Español",
-                "fecha": "Mon, 21 Dec 2026 16:59:00 GMT",
-                "titulo_original": "Hospital de Nueva York despide a un médico que recetó medicamentos a decenas de pacientes embarazadas sin su consentimiento - CNN en Español",
+                "titulo": "Muere Clint Eastwood, legendario actor y director, a los 96 años - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTXE2YXd4RHJJZDBBa1VkVjNTOHAyS01JdkZCQjZhRmNwSThoU200WktSRWRPckdFbjlVeDlIdGhUZkhnUVZPRUFrSm1RVU4xd0htLVdWX2tfdXlmNnhHVHdCWmxtdmJndFlrZ0ZYcHpzMkMyZUpyNktsTndpQzFuZVlET2pfOURQaVdMWG53?oc=5",
+                "resumen": "Muere Clint Eastwood, legendario actor y director, a los 96 años CNN en Español",
+                "fecha": "Wed, 23 Dec 2026 03:44:00 GMT",
+                "titulo_original": "Muere Clint Eastwood, legendario actor y director, a los 96 años - CNN en Español",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Ante la posibilidad de una invasión a Cuba planteada por Trump, surgen señales de cautela; incluso por parte de Rubio - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSF9KUmZxMTdYTTJUaXRYOHN0c0VJUlhPbGgyVy1hRFVGU0E0MFNydG1MUTM1QzNDM0VFeExXblg4azMtLVdOb2V2UF9nY3hvYUlHUV9GUklTR2xPbzhScHhtZXZhMEZYOVZ3MHpCMzRMQ0pwU0NrQXoxN0pTci04M21vMGw1dVVXWngtX3JzQlk2Q00zZVE?oc=5",
-                "resumen": "Ante la posibilidad de una invasión a Cuba planteada por Trump, surgen señales de cautela; incluso por parte de Rubio CNN en Español",
-                "fecha": "Mon, 21 Dec 2026 17:41:00 GMT",
-                "titulo_original": "Ante la posibilidad de una invasión a Cuba planteada por Trump, surgen señales de cautela; incluso por parte de Rubio - CNN en Español",
+                "titulo": "Trump dice que convertirá sede de la Cruz Roja en una extensión de la Casa Blanca, vendiéndola a fundación de su biblioteca - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzduSlFNWmtNcTFqZTJCamltOFotcU1PNEQ4aDFPS1M3eVVoazVzRnNwQ0x3S1dvTzdkSVNxRUFFZlZTdThJSldBWWhhcDB4VlMyNDRnY2plVUhqTWZBZWRWelVuTjJBTmRRSGxWLUlXR1lYMVh1UXk3bmh6a1hvVUs2aVFfLTBZSTM5c1lGVQ?oc=5",
+                "resumen": "Trump dice que convertirá sede de la Cruz Roja en una extensión de la Casa Blanca, vendiéndola a fundación de su biblioteca CNN en Español",
+                "fecha": "Tue, 22 Dec 2026 19:06:00 GMT",
+                "titulo_original": "Trump dice que convertirá sede de la Cruz Roja en una extensión de la Casa Blanca, vendiéndola a fundación de su biblioteca - CNN en Español",
                 "tags": [
                   "#EEUU",
                   "#Elecciones",
@@ -1808,37 +1758,29 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
+                "coincidencias_count": 10
               },
               {
-                "titulo": "La administración Trump enfrenta una demanda por cambiar el nombre del lago Ontario - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmpLdHFoT202cXlMSVlYa3FkUnFmek8tZTdIdENpMW1zRmJCdV9YakEyc2ZGZFBoSXhLN2xWd3lwSkRCM1oxbXhOT2sxUlgyb3JtWHBVVXRIZWJLWktHdEhuTXlnMW1LTVpnNEhtNWptX3pNUlpkbDE0M3lzcEU?oc=5",
-                "resumen": "La administración Trump enfrenta una demanda por cambiar el nombre del lago Ontario CNN en Español",
-                "fecha": "Mon, 21 Dec 2026 17:41:00 GMT",
-                "titulo_original": "La administración Trump enfrenta una demanda por cambiar el nombre del lago Ontario - CNN en Español",
-                "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
+                "titulo": "Condenan a prisión al médico Leopoldo Luque por la muerte de Diego Armando Maradona - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeUhnN3MyanFsOEFqWk1NMkN6X2xjXzdwRE5ZQTNzSkYwTXNlY25XQUxDODJMQjk4aUF2OERoZWhyTDdsbTVQMktUWkpseTVrVUNOamtKSUhYSHdYVGEybl9xeW9wdG5ERWtLOGJNSXV1RkN3R0JvdjhGWk5GNmdFN25ia3BYcmsxbEM2b1g5U3JjbWRsaldyTE02NmkzLU41?oc=5",
+                "resumen": "Condenan a prisión al médico Leopoldo Luque por la muerte de Diego Armando Maradona CNN en Español",
+                "fecha": "Tue, 22 Dec 2026 15:38:00 GMT",
+                "titulo_original": "Condenan a prisión al médico Leopoldo Luque por la muerte de Diego Armando Maradona - CNN en Español",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
-                "titulo": "Los bancos \"corren contra reloj\" para proteger tu dinero de los ciberataques impulsados por la inteligencia artificial - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMGdtVHlUZ0dyNFdMU244elE1MjdnRmpPTEtWRDVKMnVtMWhSZ3RuVm1qMG1JVGhPWFM3RlQxbVhjb1BWZ2gxQ28zWjZCV0xaSW9ST3dYRmZPQXhBTGFpQ1QwVHllNjNDRmNTQ0tBWXJ3NWZDMEZaQ3JhQm5rUDZYWnB0enJzOUZRYU9iU1hsWE5Qa3I4VktZNW1ReVVPdUFyallEZTBjZmc?oc=5",
-                "resumen": "Los bancos \"corren contra reloj\" para proteger tu dinero de los ciberataques impulsados por la inteligencia artificial CNN en Español",
-                "fecha": "Mon, 21 Dec 2026 14:27:00 GMT",
-                "titulo_original": "Los bancos \"corren contra reloj\" para proteger tu dinero de los ciberataques impulsados por la inteligencia artificial - CNN en Español",
-                "tags": [
-                  "#DeepTech",
-                  "#InteligenciaArtificial",
-                  "#Innovación"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 8
+                "titulo": "SpaceX atrapa con éxito la nave Starship en la torre de lanzamiento, un gran paso hacia el \"santo grial de la cohetería\" - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0xsVTlXb2o4RllESUQ4NDd2R2dvVndScWZQUDZrLWVEZHNTY21vSnFlVVFCRkQtZGVPMWs5NHh6VlRhTjBKcnpSbzdIOGQyTERWWldOeU5fZ3dydTl3U0lPeWVVZVB4SVpGOUNrdWZFNDc4UFEzcWJKWmtKZmVGc2dEankyOGRROUNJLWQ3ZXpMQzJaOUxB?oc=5",
+                "resumen": "SpaceX atrapa con éxito la nave Starship en la torre de lanzamiento, un gran paso hacia el \"santo grial de la cohetería\" CNN en Español",
+                "fecha": "Tue, 22 Dec 2026 21:33:00 GMT",
+                "titulo_original": "SpaceX atrapa con éxito la nave Starship en la torre de lanzamiento, un gran paso hacia el \"santo grial de la cohetería\" - CNN en Español",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -1855,66 +1797,67 @@
             "perfil": "Geopolítica / Economía Africana",
             "noticias": [
               {
-                "titulo": "De los safaris a las finanzas: el imperio Rothschild en Camerún",
-                "url": "https://www.theafricareport.com/440376/from-safaris-to-finance-the-rothschild-empire-in-cameroon/",
-                "resumen": "Una concesión de caza en las sabanas de Camerún, mandatos de asesoramiento en el Ministerio de Finanzas y un fondo de inversión son sólo parte de la red de influencia de la familia Rothschild en el país de África occidental. En el fondo se encuentra una amistad forjada con Paul Biya.",
-                "fecha": "Tue, 22 Dec 2026 09:40:50 +0000",
-                "titulo_original": "From safaris to finance: The Rothschild empire in Cameroon",
+                "titulo": "Las inundaciones le están costando a África hasta 65.000 millones de dólares al año, y la situación va a empeorar",
+                "url": "https://www.theafricareport.com/440395/floods-are-costing-africa-up-to-65bn-a-year-and-its-set-to-get-worse/",
+                "resumen": "Desde Nigeria hasta Sudán, los daños están ejerciendo presión sobre los presupuestos nacionales, y África tiene sólo una fracción del dinero que necesita para adaptarse al cambio climático. Aquí hay un desglose del costo de la inacción, en infografías.",
+                "fecha": "Wed, 23 Dec 2026 08:00:00 +0000",
+                "titulo_original": "Floods are costing Africa up to $65bn a year – and it’s set to get worse",
                 "tags": [
-                  "#Política",
-                  "#Mercados",
-                  "#Divisas",
-                  "#Finanzas"
+                  "#Sociedad",
+                  "#Clima",
+                  "#Emergencias"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Mercados de Divisas y Finanzas",
+                "cluster_tema": "Emergencia Climática y Fenómenos Extremos",
                 "coincidencias_count": 3
               },
               {
-                "titulo": "Etiopía-Eritrea: ¿Por qué Asmara se prepara para una guerra que Abiy dice que no quiere?",
-                "url": "https://www.theafricareport.com/440166/ethiopia-eritrea-why-is-asmara-preparing-for-a-war-abiy-says-he-does-not-want/",
-                "resumen": "A pesar de las garantías de Abiy Ahmed de que Etiopía busca el acceso al Mar Rojo a través de negociaciones en lugar de una invasión, la movilización masiva reportada por Eritrea sugiere que Asmara no está corriendo riesgos.",
-                "fecha": "Tue, 22 Dec 2026 08:00:00 +0000",
-                "titulo_original": "Ethiopia–Eritrea: Why is Asmara preparing for a war Abiy says he does not want?",
+                "titulo": "De las grandes apuestas de Dangote a la fiebre de la IA: las 10 historias que definieron las empresas africanas en 2026",
+                "url": "https://www.theafricareport.com/440049/from-dangotes-big-bets-to-the-ai-rush-the-10-stories-that-defined-african-business-in-2026/",
+                "resumen": "Desde apuestas energéticas multimillonarias y corredores ferroviarios competitivos hasta la avalancha de centros de datos de IA y la disrupción del comercio minorista informal, estas son nuestras 10 historias de negocios más leídas en 2026.",
+                "fecha": "Wed, 23 Dec 2026 06:00:00 +0000",
+                "titulo_original": "From Dangote’s big bets to the AI rush: The 10 stories that defined African business in 2026",
                 "tags": [
-                  "#Política",
-                  "#Sociedad",
-                  "#Manifestaciones",
-                  "#Protestas"
+                  "#Negocio",
+                  "#DeepTech",
+                  "#InteligenciaArtificial",
+                  "#Innovación"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
+                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
+                "coincidencias_count": 4
+              },
+              {
+                "titulo": "¿Podrán las juntas del Sahel cumplir? Cinco preguntas mientras Tiani se prepara para tomar el mando",
+                "url": "https://www.theafricareport.com/440418/can-the-sahel-juntas-deliver-5-questions-as-tiani-prepares-to-take-charge/",
+                "resumen": "El 23 de diciembre se inaugura en Uagadugú la tercera cumbre de la Alianza de los Estados del Sahel (AES), en la que Abdourahamane Tiani sucederá a Ibrahim Traoré como presidente. Guerra, Rusia, CEDEAO: ¿qué está en juego para la confederación?",
+                "fecha": "Tue, 22 Dec 2026 13:46:08 +0000",
+                "titulo_original": "Can the Sahel juntas deliver? 5 questions as Tiani prepares to take charge",
+                "tags": [
+                  "#Política",
+                  "#Geopolítica",
+                  "#GuerraUcrania",
+                  "#Defensa"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
                 "coincidencias_count": 5
               },
               {
-                "titulo": "Sudáfrica: ¿Se está saliendo con la suya Jacob Zuma mientras el ANC se entusiasma con su partido?",
-                "url": "https://www.theafricareport.com/440289/south-africa-is-jacob-zuma-getting-his-way-as-the-anc-warms-to-his-party/",
-                "resumen": "Más de dos años después de su expulsión del Congreso Nacional Africano, el ex presidente sudafricano está ganando una influencia política renovada a medida que su partido MK forma coaliciones con su antiguo partido en varios municipios, lo que aumenta la perspectiva de una alianza a nivel nacional.",
-                "fecha": "Tue, 22 Dec 2026 06:00:00 +0000",
-                "titulo_original": "South Africa: Is Jacob Zuma getting his way as the ANC warms to his party?",
+                "titulo": "Dentro del resurgimiento de la perforación petrolera en Nigeria después de transferencias de activos por miles de millones de dólares",
+                "url": "https://www.theafricareport.com/440388/inside-nigerias-oil-drilling-resurgence-after-billion-dollar-asset-transfers/",
+                "resumen": "Después de más de una década de ventas de activos, las compañías petroleras internacionales están devolviendo plataformas a Nigeria. Los operadores indígenas que compraron sus campos terrestres y de aguas poco profundas están perforando a un ritmo no visto en años, y los altos precios del petróleo están ayudando.",
+                "fecha": "Tue, 22 Dec 2026 12:31:18 +0000",
+                "titulo_original": "Inside Nigeria’s oil drilling resurgence after billion-dollar asset transfers",
                 "tags": [
-                  "#Política",
-                  "#EEUU",
-                  "#Elecciones"
+                  "#Negocio",
+                  "#Minería",
+                  "#Energía",
+                  "#Recursos"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
-              },
-              {
-                "titulo": "Estados Unidos inicia 2027 con 14 nuevos embajadores en África",
-                "url": "https://www.theafricareport.com/440230/us-ushers-in-2027-with-14-new-ambassadors-to-africa/",
-                "resumen": "Después de meses de vacantes diplomáticas en toda África, Washington se dispone a cubrir casi la mitad de sus puestos de embajador en el continente, y el Senado confirmó siete candidatos más en sus últimos días bajo control republicano.",
-                "fecha": "Mon, 21 Dec 2026 13:17:21 +0000",
-                "titulo_original": "US ushers in 2027 with 14 new ambassadors to Africa",
-                "tags": [
-                  "#Política",
-                  "#EEUU",
-                  "#Elecciones"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
+                "cluster_tema": "Energía",
+                "coincidencias_count": 2
               }
             ],
             "estado": "OK",
@@ -1925,56 +1868,48 @@
             "perfil": "África Francófona / Magreb",
             "noticias": [
               {
-                "titulo": "República Democrática del Congo: la ciudad de Uvira una vez más amenazada por el avance del FRN",
-                "url": "https://www.jeuneafrique.com/1873402/politique/rdc-la-ville-duvira-de-nouveau-menacee-par-lavancee-du-frn/",
-                "resumen": "El domingo, varias fuentes locales informaron de la captura por parte del Frente para la Refundación de la Nación de Sange, localidad situada a unos 40 kilómetros de Uvira, citando “fuertes detonaciones de armas pesadas” y “bombardeos”.",
-                "fecha": "2026-12-22T10:42:27+00:00",
-                "titulo_original": "RDC : la ville d’Uvira de nouveau menacée par l’avancée du FRN",
-                "tags": [
-                  "#OrienteMedio",
-                  "#Geopolítica",
-                  "#Seguridad"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
-              },
-              {
-                "titulo": "Argelia: Kamel El Bouchi condenado a cadena perpetua por el asunto de los 701 kilos de cocaína",
-                "url": "https://www.jeuneafrique.com/1873052/politique/algerie-kamel-el-bouchi-condamne-a-la-perpetuite-dans-laffaire-des-701-kg-de-cocaine/",
-                "resumen": "La incautación, en 2018, de un importante cargamento de cocaína en Orán provocó la detención del líder del tráfico, pero también la caída de numerosos altos cargos políticos, militares y policiales que lo encubrían. El asunto acaba de encontrar su epílogo.",
-                "fecha": "2026-12-22T10:06:49+00:00",
-                "titulo_original": "Algérie : Kamel El Bouchi condamné à la perpétuité dans l’affaire des 701 kg de cocaïne",
+                "titulo": "Belkacem Haftar, el otro heredero del mariscal libio",
+                "url": "https://www.jeuneafrique.com/1872646/politique/belkacem-haftar-lautre-heritier-du-marechal-libyen/",
+                "resumen": "Belkacem Haftar, ingeniero de formación, preside la metamorfosis del este de Libia. Con un presupuesto colosal, el hijo del mariscal multiplica grandes proyectos y propuestas diplomáticas. A riesgo de alterar los planes de sucesión de su padre.",
+                "fecha": "2026-12-23T09:04:25+00:00",
+                "titulo_original": "Belkacem Haftar, l’autre héritier du maréchal libyen",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Coris, Dangote, Managem… De Casablanca a Abiyán, ¿qué valores marcarán las bolsas africanas en 2026?",
-                "url": "https://www.jeuneafrique.com/1871680/economie-entreprises/coris-dangote-managem-de-casablanca-a-abidjan-quelles-valeurs-ont-marque-les-bourses-africaines-en-2026/",
-                "resumen": "El año bursátil africano terminó con resultados muy dispares. Abiyán y Lagos obtienen mejores resultados, mientras que Casablanca y Johannesburgo pierden fuerza: descifrando la dinámica en funcionamiento en cinco lugares clave.",
-                "fecha": "2026-12-22T08:00:00+00:00",
-                "titulo_original": "Coris, Dangote, Managem… De Casablanca à Abidjan, quelles valeurs ont marqué les Bourses africaines en 2026 ?",
+                "titulo": "Sahel-UE: cómo el belga Maxime Prévot intenta relanzar el diálogo con la AES",
+                "url": "https://www.jeuneafrique.com/1873690/politique/sahel-ue-comment-le-belge-maxime-prevot-tente-de-relancer-le-dialogue-avec-laes/",
+                "resumen": "En vísperas de la cumbre de la AES, que se inaugura el 23 de diciembre en Uagadugú, Bélgica ha intensificado los intercambios directos con Burkina Faso, Níger y Malí. Una ofensiva diplomática encabezada por el ministro belga de Asuntos Exteriores, que tiene el don de enfurecer a París.",
+                "fecha": "2026-12-23T08:03:00+00:00",
+                "titulo_original": "Sahel-UE : comment le Belge Maxime Prévot tente de relancer le dialogue avec l’AES",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "En Camerún, el viaje de Françoise Puene, de la prisión de New Bell al Senado",
-                "url": "https://www.jeuneafrique.com/1848178/politique/au-cameroun-litineraire-de-francoise-puene-de-la-prison-de-new-bell-au-senat/",
-                "resumen": "Senadora por Occidente desde 2023, Françoise Puene debe su escaño a una toma de poder. Esta ex enfermera convertida en empresaria reivindica el papel de unificadora al servicio del poder. Encontrar.",
-                "fecha": "2026-12-22T07:05:00+00:00",
-                "titulo_original": "Au Cameroun, l’itinéraire de Françoise Puene, de la prison de New Bell au Sénat",
-                "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
+                "titulo": "TotalEnergies, Adnoc, Oryx… La nueva batalla de las estaciones de servicio africanas",
+                "url": "https://www.jeuneafrique.com/1867827/economie-entreprises/totalenergies-adnoc-oryx-la-nouvelle-bataille-des-stations-service-africaines/",
+                "resumen": "La venta de las estaciones suizas Oryx Energies beneficia a varios independientes africanos, desde Costa de Marfil hasta Ruanda. En un mercado sacudido por las tensiones internacionales, estas empresas están ganando terreno a las grandes.",
+                "fecha": "2026-12-23T07:55:00+00:00",
+                "titulo_original": "TotalEnergies, Adnoc, Oryx… La nouvelle bataille des stations-service africaines",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Cómo Libreville quiere revivir África N°1, quince años después del cese de las retransmisiones",
+                "url": "https://www.jeuneafrique.com/1873712/economie-entreprises/comment-libreville-veut-faire-renaitre-africa-n1-quinze-ans-apres-larret-des-emissions/",
+                "resumen": "El Estado gabonés compró las acciones del fondo libio Laip in Africa N°1, aumentando su participación al 87%. Este aumento de capital concreta el proyecto de relanzar la radio panafricana en ondas continentales de aquí a 2027.",
+                "fecha": "2026-12-23T06:55:00+00:00",
+                "titulo_original": "Comment Libreville veut faire renaître Africa N°1, quinze ans après l’arrêt des émissions",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -1985,62 +1920,62 @@
             "perfil": "Panafricano / Noticias directas",
             "noticias": [
               {
-                "titulo": "África: Toda África hoy - 22 de diciembre de 2026",
-                "url": "https://allafrica.com/stories/202612220127.html",
+                "titulo": "África: Toda África hoy - 23 de diciembre de 2026",
+                "url": "https://allafrica.com/stories/202612230110.html",
                 "resumen": "[toda África]",
-                "fecha": "Tue, 22 Dec 2026 07:04:38 GMT",
-                "titulo_original": "Africa: All of Africa Today - December 22, 2026",
+                "fecha": "Wed, 23 Dec 2026 06:51:48 GMT",
+                "titulo_original": "Africa: All of Africa Today - December 23, 2026",
                 "tags": [
                   "#África",
-                  "#AlimentaciónAgricultura",
-                  "#Argelia",
-                  "#ArmasAsuntosMilitares"
+                  "#ArmasAsuntosMilitares",
+                  "#Economía",
+                  "#NegociosFinanzas"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "África",
                 "coincidencias_count": 2
               },
               {
-                "titulo": "Sudáfrica: Gauteng intensifica su campaña para abordar la escasez de medicamentos - Noticias breves de Sudáfrica - 22 de diciembre de 2026",
-                "url": "https://allafrica.com/stories/202612220092.html",
+                "titulo": "Sudáfrica: Muere el bebé sobreviviente de los gemelos siameses separados de Limpopo - Noticias breves de Sudáfrica - 23 de diciembre de 2026",
+                "url": "https://allafrica.com/stories/202612230109.html",
                 "resumen": "[toda África]",
-                "fecha": "Tue, 22 Dec 2026 05:32:42 GMT",
-                "titulo_original": "South Africa: Gauteng Steps Up Drive to Address Medicine Shortages - South African News Briefs - December 22, 2026",
+                "fecha": "Wed, 23 Dec 2026 05:39:09 GMT",
+                "titulo_original": "South Africa: Surviving Baby of Limpopo's Separated Conjoined Twins Dies - South African News Briefs - December 23, 2026",
+                "tags": [
+                  "#SaludMedicina",
+                  "#Sudáfrica",
+                  "#África",
+                  "#ViajesTurismo"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "África",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Kenia: El brote de ébola ha terminado, dice el Ministerio de Salud",
+                "url": "https://allafrica.com/stories/202612230139.html",
+                "resumen": "[DW] La cuenta atrás para alcanzar el estado libre de Ébola comenzó cuando el último paciente fue dado de alta del hospital el 11 de noviembre. Pero el brote continúa en la República Democrática del Congo.",
+                "fecha": "Wed, 23 Dec 2026 08:23:31 GMT",
+                "titulo_original": "Kenya: Ebola Outbreak Over, Says Health Ministry",
+                "tags": [
+                  "#ÁfricaOriental",
+                  "#Ébola",
+                  "#Gobernancia",
+                  "#SaludMedicina"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Emergencia Climática y Fenómenos Extremos",
+                "coincidencias_count": 3
+              },
+              {
+                "titulo": "Nigeria: 2027: las promesas de salud de los principales candidatos presidenciales de Nigeria",
+                "url": "https://allafrica.com/stories/202612230111.html",
+                "resumen": "[Premium Times] A medida que Nigeria se acerca a las elecciones presidenciales de 2027, cuatro candidatos importantes han esbozado planes para abordar los desafíos sanitarios del país. PREMIUM TIMES examina sus propuestas y lo que podrían significar para la prestación de atención médica",
+                "fecha": "Wed, 23 Dec 2026 07:09:11 GMT",
+                "titulo_original": "Nigeria: 2027 - the Health Promises of Nigeria's Major Presidential Candidates",
                 "tags": [
                   "#Gobernancia",
                   "#SaludMedicina",
-                  "#Sudáfrica",
-                  "#África"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "África",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Zimbabue: Zimbabue registra un nuevo caso de Covid-19 en Mutare y se envían muestras para su análisis",
-                "url": "https://allafrica.com/stories/202612220100.html",
-                "resumen": "[Nuevo Zimbabwe] Zimbabwe ha registrado un nuevo caso de Covid-19 en Mutare, según ha dicho el ministro de Salud y Atención Infantil, el Dr. Douglas Mombeshora.",
-                "fecha": "Tue, 22 Dec 2026 06:35:58 GMT",
-                "titulo_original": "Zimbabwe: Zimbabwe Records New Covid-19 Case in Mutare, Samples Sent for Testing",
-                "tags": [
-                  "#Coronavirus",
-                  "#SaludMedicina",
-                  "#África",
-                  "#Zimbabue"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "África",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Nigeria: Nigeria cierra las fronteras con Níger por la explotación de la afluencia de inmigrantes por parte de presuntos terroristas",
-                "url": "https://allafrica.com/stories/202612220117.html",
-                "resumen": "[Premium Times] \"Los servicios de inteligencia de seguridad indican que elementos criminales y terroristas en el eje del lago Chad están intentando explotar este movimiento\", afirmó el ministro durante una conferencia de prensa ministerial conjunta en la Oficina del Consejero de Seguridad Nacional (ONSA).",
-                "fecha": "Tue, 22 Dec 2026 06:44:58 GMT",
-                "titulo_original": "Nigeria: Nigeria Shuts Borders With Niger Over Suspected Terrorists' Exploitation of Migrant Influx",
-                "tags": [
-                  "#Migración",
-                  "#Níger",
                   "#Nigeria",
                   "#ÁfricaOccidental"
                 ],
@@ -2063,64 +1998,53 @@
             "perfil": "Regional / Negocios e Internacional",
             "noticias": [
               {
-                "titulo": "Los no deseados S-400 de Turquía tienen un inconveniente para Indonesia: Rusia tiene las llaves",
-                "url": "https://www.scmp.com/week-asia/politics/article/3378993/turkeys-unwanted-s-400s-come-catch-indonesia-russia-holds-keys",
-                "resumen": "Indonesia podría cerrar una brecha en sus defensas aéreas de largo alcance adquiriendo los sistemas de misiles S-400 de fabricación rusa que Turquía pretende deshacerse, pero los analistas advierten que Yakarta corre el riesgo de heredar algunos de los dolores de cabeza geopolíticos de Ankara. Incluso si Indonesia comprara los sistemas a Turquía, no lo haría.",
-                "fecha": "Tue, 22 Dec 2026 09:00:37 +0000",
-                "titulo_original": "Turkey’s unwanted S-400s come with a catch for Indonesia: Russia holds the keys",
+                "titulo": "Trabajador de la construcción de Hong Kong muere después de que una grúa sobre orugas lo atrapara en Tseung Kwan O",
+                "url": "https://www.scmp.com/news/hong-kong/society/article/3379110/hong-kong-construction-worker-dies-after-crawler-crane-traps-him-tseung-kwan-o",
+                "resumen": "Un trabajador de la construcción murió después de quedar atrapado por una grúa sobre orugas en un sitio en Tseung Kwan O de Hong Kong. El accidente fatal ocurrió a la 1:20 p. m. en el sitio de un proyecto de la Autoridad de Vivienda en Pak Shing Kok Road, cerca del Hospital de Medicina China. Fay Siu Sin-man, director ejecutivo de t",
+                "fecha": "Wed, 23 Dec 2026 08:47:30 +0000",
+                "titulo_original": "Hong Kong construction worker dies after crawler crane traps him in Tseung Kwan O",
                 "tags": [
-                  "#Geopolítica",
-                  "#GuerraUcrania",
-                  "#Defensa"
+                  "#Transporte",
+                  "#Ferrocarril",
+                  "#Accidente",
+                  "#Infraestructuras"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 9
+                "cluster_tema": "Accidente Ferroviario / Red de Transporte",
+                "coincidencias_count": 4
               },
               {
-                "titulo": "Resumen del año de SCMP Plus 2026",
-                "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378798/scmp-plus-year-review-2026",
-                "resumen": "Una histórica reunión trilateral entre los líderes de China, Estados Unidos y Rusia y las cuatro reuniones cara a cara entre el presidente chino Xi Jinping y su homólogo estadounidense Donald Trump fueron noticia de primera plana en 2026. También lo fueron los esfuerzos de las autoridades chinas para cooperar.",
-                "fecha": "Tue, 22 Dec 2026 09:00:11 +0000",
-                "titulo_original": "SCMP Plus’ year in review 2026",
-                "tags": [
-                  "#Geopolítica",
-                  "#GuerraUcrania",
-                  "#Defensa"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 9
+                "titulo": "Hong Kong reforzará el control sobre las máquinas de garras con licencias para dispositivos e instalaciones",
+                "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379116/hong-kong-tighten-grip-claw-machines-licences-devices-and-premises",
+                "resumen": "Hong Kong se dispone a introducir un régimen de licencias que abarca tanto las máquinas de garras como las instalaciones que las utilizan, y el jueves se publicará un proyecto de ley de enmienda antes de su primera lectura en el Consejo Legislativo el próximo mes. Más de medio año después de su documento de consulta pr",
+                "fecha": "Wed, 23 Dec 2026 08:46:48 +0000",
+                "titulo_original": "Hong Kong to tighten grip on claw machines with licences for devices and premises",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
-                "titulo": "ByteDance, Alibaba y Tencent se comprometen a comprar 2 millones de chips Intel AI mientras Nvidia flaquea",
-                "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
-                "resumen": "Intel ha obtenido importantes compromisos de compra para sus nuevos chips de inteligencia artificial en China, dijeron tres personas familiarizadas con el asunto, aprovechando una oportunidad creada por los problemas cada vez más profundos de su rival Nvidia en la segunda economía más grande del mundo. El impulso no reportado anteriormente podría ma",
-                "fecha": "Tue, 22 Dec 2026 08:45:15 +0000",
-                "titulo_original": "ByteDance, Alibaba, Tencent pledge to buy 2 million Intel AI chips as Nvidia falters",
-                "tags": [
-                  "#DeepTech",
-                  "#InteligenciaArtificial",
-                  "#Innovación"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 8
+                "titulo": "El senador filipino Robin Padilla se afeita la cabeza en defensa de sus compatriotas encarcelados en Malasia",
+                "url": "https://www.scmp.com/week-asia/people/article/3379114/philippine-senator-shaves-head-brotherly-protest-over-7-compatriots-jailed-malaysia",
+                "resumen": "Un senador filipino se afeitó la cabeza y el bigote frente a la embajada de Malasia en un pedido por la liberación de siete compatriotas encarcelados durante 15 años cada uno después de que su barco supuestamente flotara en aguas de Malasia. Los siete filipinos, entre ellos dos policías, fueron detenidos",
+                "fecha": "Wed, 23 Dec 2026 08:41:24 +0000",
+                "titulo_original": "Philippine senator Robin Padilla shaves head in plea for compatriots jailed in Malaysia",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
-                "titulo": "¿Es Europa sólo un daño colateral en la guerra tecnológica entre Estados Unidos y China?",
-                "url": "https://www.scmp.com/opinion/world-opinion/article/3378857/europe-just-collateral-damage-us-china-tech-war",
-                "resumen": "Si bien la expansión del Grupo de los 7 al Grupo de los 20 pretendía ser inclusiva, el presidente de Estados Unidos, Donald Trump, ha hecho que la cumbre del G20 de este año sea exclusiva. No invitó al anfitrión del año pasado, Sudáfrica, a la reunión en su resort de golf de Doral, cerca de Miami, y le dio a China detalles especiales.",
-                "fecha": "Tue, 22 Dec 2026 08:30:08 +0000",
-                "titulo_original": "Is Europe just collateral damage in the US-China tech war?",
-                "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 9
+                "titulo": "Cómo la tecnología dará forma a Hong Kong y su liderazgo",
+                "url": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378890/how-tech-will-shape-hong-kong-and-its-leadership",
+                "resumen": "El mayor conjunto de peligros que enfrenta Hong Kong en el corto plazo, y el mayor conjunto de oportunidades que enfrentamos nosotros en el largo plazo, giran en torno a la misma cosa: la tecnología. Este simple hecho podría tener implicaciones importantes para la composición del equipo de liderazgo de la ciudad en el",
+                "fecha": "Wed, 23 Dec 2026 08:30:08 +0000",
+                "titulo_original": "How tech will shape Hong Kong, and its leadership",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -2143,7 +2067,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 8
+                "coincidencias_count": 4
               },
               {
                 "titulo": "El plan de la FCC de EE. UU. de prohibir los laboratorios de pruebas chinos podría alterar las cadenas mundiales de suministro de productos electrónicos y aumentar los costos de la industria: analistas",
@@ -2158,7 +2082,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 8
+                "coincidencias_count": 4
               },
               {
                 "titulo": "La reunión conmemorativa del Día de la Libertad de Sudáfrica revela su búsqueda de dignidad y gobernanza inclusiva en la era posterior al apartheid",
@@ -2185,7 +2109,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Accidente Ferroviario / Red de Transporte",
-                "coincidencias_count": 2
+                "coincidencias_count": 4
               }
             ],
             "estado": "OK",
@@ -2209,7 +2133,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 5
+                "coincidencias_count": 2
               },
               {
                 "titulo": "El fracaso de Estados Unidos en nombrar embajador australiano es un \"insulto diplomático\": ex viceprimer ministro",
@@ -2251,7 +2175,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Accidente Ferroviario / Red de Transporte",
-                "coincidencias_count": 2
+                "coincidencias_count": 4
               }
             ],
             "estado": "OK",
