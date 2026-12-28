@@ -16,6 +16,12 @@
         "impacto": "Defiende mecanismos de oposición y protección de obras frente al entrenamiento no autorizado."
       },
       {
+        "titular": "An AI-generated sequel to beloved Chinese sitcom brings fan creativity, copyright protection and rules governing AI into focus",
+        "fuente": "Global Times Tech (Geopolítica de IA, Semiconductores y Robótica de China) (2026-12-25)",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8ydFlSTXlaZEhqTUpSRFcwRlZVWmg2MWNuZnIwRW1YRFY5bjB3TjFNcmtHbEdHMEZLTWZORUItaWIxaWJPN2I4bVlaSEJONV92QTR6T2JmWUxKTDlrSEJySlZ3?oc=5",
+        "impacto": "Coincidencia temática directa (copyright) con la hipótesis HIP-01."
+      },
+      {
         "titular": "Canva vs. Adobe Express: dos aplicaciones para diseñar sin ser diseñador",
         "fuente": "SafeCreative Noticias (Propiedad Intelectual e IA) (2026-12-23)",
         "url": "https://www.safecreative.org/tips/es/canva-vs-adobe-express-dos-aplicaciones-para-disenar-sin-ser-disenador/",
@@ -32,12 +38,6 @@
         "fuente": "The Authors Guild & Creadores Literarios EE.UU. (Litigios y Derechos IA) (2026-12-21)",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZkdMcG9yYjExWWRjVkNtZmlCUjBOdHNlaVZ6TUJDeGpQSXJJby1jTWVxaG5zNW9NdmVDZDVUbVdXN0JRRGFndkduQWVIR1Z5emhDQ3pJSzJuZ09aSTE1VXNjd0djdTNBaWx4YkRvT0RxZVozWk1jdFQxd3hfMXJiOFdKb005b0Z6eDBPOGdmZFhnaDRKSjl4WkJB?oc=5",
         "impacto": "Coincidencia temática directa (copyright) con la hipótesis HIP-01."
-      },
-      {
-        "titular": "Updating Claude’s constitution",
-        "fuente": "Anthropic Official News (Claude, Agentes y MCP) (2026-12-21)",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
-        "impacto": "Coincidencia temática directa (constitution) con la hipótesis HIP-01."
       }
     ],
     "senalesContra": [
@@ -78,34 +78,34 @@
     "totalSenales": 9,
     "senalesPro": [
       {
-        "titular": "Meeting the Moment: Building a Future Without Mass Surveillance",
-        "fuente": "EFF Deeplinks (Derechos Digitales, Privacidad y Criptografía) (2026-12-27)",
-        "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
+        "titular": "Everthine to Demo a 3D AI Companion With Cross-Session Memory at CES 2027",
+        "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNExEcUo1eGduSmdmd05ubEtyZjkwVUVvcDRVVWNlRlA2TEVlODFIS0pKdjhFQVh3ekpySlVxNXF4SjUxUEpLUF9HY0hEbm9jZFdQSlU3RnFRTmxpSWxiUjJGM09FT1V4dE9Od1c1U01KaDZabVZtaGc0Sks2UlZuaTJXYmJLQQ?oc=5",
+        "impacto": "Coincidencia temática directa (indie, studio) con la hipótesis HIP-02."
+      },
+      {
+        "titular": "ElevenLabs Default Voices End Dec 31: What Replaces Them",
+        "fuente": "Labs Creativos Occidentales (Midjourney, Meshy 3D, Runway, ElevenLabs, Luma, Flux) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbkFpS0lvOVN3Mlh1SnFsN2FlbHhYLUZGZDRlZm1hZnZ3VFZPbGxDQTE3eXNkOWwzMnVleGlxaXNsTWdWbVc1eWlOZmdWcUk5Y2VoWEtHcURsSmNtUmRKektubngxMFdoWG0teUROaGtsVnlUdDhtdXZKeUJBamd5cTd5dklJeVZiRXE4OUktd29FYVRfa1lPNQ?oc=5",
         "impacto": "Coincidencia temática directa (studio, vfx) con la hipótesis HIP-02."
       },
       {
-        "titular": "Meeting the Moment: A Global Fight for a Free Internet",
-        "fuente": "EFF Deeplinks (Derechos Digitales, Privacidad y Criptografía) (2026-12-25)",
-        "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+        "titular": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+        "fuente": "Xataka — Inteligencia Artificial y Tecnología (2026-12-28)",
+        "url": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
         "impacto": "Coincidencia temática directa (studio, vfx) con la hipótesis HIP-02."
       },
       {
-        "titular": "Osmo Film Set MCP Lets AI Agents Control ARRI, RED and Sony Cameras",
-        "fuente": "CineD (Cinematografía, Sensores y Herramientas IA) (2026-12-25)",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcGpmTjE2QnlYYldMcXgwUjVfc3BEcFNYcnQ0MGNDc296ei05QlY2QzJENFRVdHczRnltX2lCTEhwY3lnNkhpckhldm1qbVpmY3dEQ01yTDNBczZXTUw2NS0yeDBGc0o1eHNzR2RxN2d5U2pQRThzUzI3UlVOSHZtSUdJeXFyc0k?oc=5",
-        "impacto": "Coincidencia temática directa (studio, vfx) con la hipótesis HIP-02."
+        "titular": "China's draft AI Law submitted to NPC Standing Committee for 1st reading, outlining framework for AI development, governance",
+        "fuente": "Global Times Tech (Geopolítica de IA, Semiconductores y Robótica de China) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EcURrM242SWxqZjEwdmtDZDZtZXZIX3E0OUdsN2FwelF3d0tUbWxrelNRWjN0aWphc2d5WXdhVFZJRllLMl8tdGxDeVBHQWJ6Ulpobi1iSVFMQ3g5SW9QWEdn?oc=5",
+        "impacto": "Coincidencia temática directa (indie, studio) con la hipótesis HIP-02."
       },
       {
-        "titular": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
-        "fuente": "Xataka — Inteligencia Artificial y Tecnología (2026-12-25)",
-        "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
-        "impacto": "Coincidencia temática directa (studio, vfx) con la hipótesis HIP-02."
-      },
-      {
-        "titular": "Behind the Claude Shutdown: Insilico Medicine Hits Record Low, AI Drug Discovery Valuation Logic Shifts",
-        "fuente": "Radar IA en Ciencia, Biología Molecular y Materiales (Google News) (2026-12-25)",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlaHdRZVFoUnAwUWtjX1VsNThSRl9odkQwMC1sbmhWZVhvRGcwWEZRZ1hhbkdjSkYzWkxjSmpDNXNjQTdMcG5BclhQWXpXY2t2Zkl6TUE5eWk2YW5UNDFsSTZEck9ET0FlMlhGTzVhWFluVmZTZlE?oc=5",
-        "impacto": "Coincidencia temática directa (studio, vfx) con la hipótesis HIP-02."
+        "titular": "Garage: Open-Source 3D Miata Repair Guide Built With Claude Code and Three.js",
+        "fuente": "Radar Agentes de Código, SWE-Bench y Personal Software (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0Z0ajVCX19NdVFsZFlockk0SmY2MlBqNWRXMFBaM2pjeTFfaXE3SE1FUUFpbE52RExMRjJoWm1UZDJZYzR6c04wUExpU3BieGItYnFFV3UzOXp6TTRLcDhQNTRITzdPRlJDbW80elRJNVQ1OTdPMmlpWEs5am5jd1VUSUdKdWpHQUFaWmx1RmlSYi16VXFwMzc4UFI3UTlFOWFqU1hFODJ6cjRWSUNudkJYUFY?oc=5",
+        "impacto": "Coincidencia temática directa (indie, studio) con la hipótesis HIP-02."
       }
     ],
     "senalesContra": [
@@ -189,33 +189,33 @@
     "totalSenales": 6,
     "senalesPro": [
       {
+        "titular": "ElevenLabs Default Voices End Dec 31: What Replaces Them",
+        "fuente": "Labs Creativos Occidentales (Midjourney, Meshy 3D, Runway, ElevenLabs, Luma, Flux) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbkFpS0lvOVN3Mlh1SnFsN2FlbHhYLUZGZDRlZm1hZnZ3VFZPbGxDQTE3eXNkOWwzMnVleGlxaXNsTWdWbVc1eWlOZmdWcUk5Y2VoWEtHcURsSmNtUmRKektubngxMFdoWG0teUROaGtsVnlUdDhtdXZKeUJBamd5cTd5dklJeVZiRXE4OUktd29FYVRfa1lPNQ?oc=5",
+        "impacto": "Coincidencia temática directa (doblaje) con la hipótesis HIP-04."
+      },
+      {
+        "titular": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+        "fuente": "Xataka — Inteligencia Artificial y Tecnología (2026-12-28)",
+        "url": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+        "impacto": "Coincidencia temática directa (doblaje) con la hipótesis HIP-04."
+      },
+      {
         "titular": "Meeting the Moment: Building a Future Without Mass Surveillance",
         "fuente": "EFF Deeplinks (Derechos Digitales, Privacidad y Criptografía) (2026-12-27)",
         "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-without-mass-surveillance",
         "impacto": "Coincidencia temática directa (doblaje) con la hipótesis HIP-04."
       },
       {
-        "titular": "Meeting the Moment: A Global Fight for a Free Internet",
-        "fuente": "EFF Deeplinks (Derechos Digitales, Privacidad y Criptografía) (2026-12-25)",
-        "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-global-fight-free-internet",
+        "titular": "Insilico Medicine Leverages China Clinical Trial Infrastructure to Accelerate AI Drug Discovery",
+        "fuente": "Radar IA en Ciencia, Biología Molecular y Materiales (Google News) (2026-12-27)",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNHg2cFRxVm10Ulh2bG5HQnp1UXZnaXRJUEZmQVBzRVZRb3l4OHFwQ2JWRlFhSncyRjkyNzBhRVNQYjFyZ2xscFA3MlMxaklja3AyUlZYT01wYjZzVGdYZk1zY1lyeTNWLXl4MUZQSno1WjBQYlhLSThWZDVRQUoxbHUyTGtORUV5SUNhdS0wN2JaXzl2Z2tUOU5zcDR0cTV5a3pfMUtUUk0tNHVGM3FpY2Q5UkZ2Mjd0SFljQ1RiaUY?oc=5",
         "impacto": "Coincidencia temática directa (doblaje) con la hipótesis HIP-04."
       },
       {
-        "titular": "Osmo Film Set MCP Lets AI Agents Control ARRI, RED and Sony Cameras",
-        "fuente": "CineD (Cinematografía, Sensores y Herramientas IA) (2026-12-25)",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcGpmTjE2QnlYYldMcXgwUjVfc3BEcFNYcnQ0MGNDc296ei05QlY2QzJENFRVdHczRnltX2lCTEhwY3lnNkhpckhldm1qbVpmY3dEQ01yTDNBczZXTUw2NS0yeDBGc0o1eHNzR2RxN2d5U2pQRThzUzI3UlVOSHZtSUdJeXFyc0k?oc=5",
-        "impacto": "Coincidencia temática directa (doblaje) con la hipótesis HIP-04."
-      },
-      {
-        "titular": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
-        "fuente": "Xataka — Inteligencia Artificial y Tecnología (2026-12-25)",
-        "url": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
-        "impacto": "Coincidencia temática directa (doblaje) con la hipótesis HIP-04."
-      },
-      {
-        "titular": "Behind the Claude Shutdown: Insilico Medicine Hits Record Low, AI Drug Discovery Valuation Logic Shifts",
-        "fuente": "Radar IA en Ciencia, Biología Molecular y Materiales (Google News) (2026-12-25)",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlaHdRZVFoUnAwUWtjX1VsNThSRl9odkQwMC1sbmhWZVhvRGcwWEZRZ1hhbkdjSkYzWkxjSmpDNXNjQTdMcG5BclhQWXpXY2t2Zkl6TUE5eWk2YW5UNDFsSTZEck9ET0FlMlhGTzVhWFluVmZTZlE?oc=5",
+        "titular": "tamtom/phonedive: Free, open-source Skydive alternative for Android and iOS (iPhone). Control your phone with real-time voice & vision using Gemini Live, OpenAI Realtime, ChatGPT, DeepSeek, or Claude.",
+        "fuente": "Radar Open-Source Disruptivo (r/LocalLLaMA + HackerNews AI >100pts) (2026-12-27)",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHVG5zWWI2emFmTUVqWGJOYTVCMWtOUFhVVVVCR3g2QVBfU2xHdFE5Nm5oU005Z1ZKX0pJTWpITDZ1MjMwUTEtTkVRMA?oc=5",
         "impacto": "Coincidencia temática directa (doblaje) con la hipótesis HIP-04."
       }
     ],
@@ -239,34 +239,34 @@
     "totalSenales": 6,
     "senalesPro": [
       {
-        "titular": "Centros de datos de IA y el impacto climático del metano",
-        "fuente": "Radar Centros de Datos España (Consumo Eléctrico, Agua y Plan IA360) (2026-12-27)",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZUZFY2lOYjdSWTVDNzVubkl2bXR1SU5tX0J4UDlNZm55U09UVVFCQTR6QXo5WTFEN0l1UVN5MERScHhYY0lzZkpmazA3V3U0aEF5VTBtUFZzeWxFVnFQclVGbWJzejA3eURxRWxKTnBFQzRsV1ZQSXVlVEswLW5lYUdXdFAxZXc2NVZhbE1zVEtNQVdUVC1tTUZMbW9rUW03SmJ0UDNobDJaTUZqZ3R1VGpwNUhrcWJJYmlxaw?oc=5",
-        "impacto": "Coincidencia temática directa (agua, centros de datos) con la hipótesis HIP-05."
-      },
-      {
-        "titular": "Claude Code is the best Windows power-user tool I've installed, and I barely write code",
-        "fuente": "Radar Agentes de Código, SWE-Bench y Personal Software (Google News) (2026-12-27)",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOVcwaHNRSEFVLTBzbGFVVFNMaGRUWmpUYzFvckhVMkRUeEVnZndGdENreWx2X3BGc2pGbWRfZFlYOHpCV2VVLTVaRVA4TTFhTnljckFvb1NzeFRmcEpXRDdxa0pCUG8tWHphOE9RTHRSWHB0dmFYWVlhaXdpektrWFVGU0FrZXJsUDUwMzlBaEw4LWNoSVc3a0dSbnBEbEU2aTFHblJfRjcwRU1yRzRzRmUtdXAza0pH?oc=5",
+        "titular": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+        "fuente": "Reuters Technology & AI (Agentes Autónomos, Mercados y Brechas de Seguridad) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
         "impacto": "Coincidencia temática directa (hídrico) con la hipótesis HIP-05."
       },
       {
-        "titular": "Energía, centros de datos e IA: la encrucijada de 2026 para alimentar la economía digital sin frenar la descarbonización",
-        "fuente": "Radar Centros de Datos España (Consumo Eléctrico, Agua y Plan IA360) (2026-12-27)",
-        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNUtCSTBKOWxJMmdDYnJhcDUtU2c0ekozM0lxQnlnY0xNUW50YXc4UXRWMG1vS1dzdEFETWlJa3dCdHF2WVNNcV9Odm5idkN6eHZCRVQxQmJNT2lEXzFkNUtGVUViQ2RETzM5NkRycVllS01wN0xWQjRoNlppTUdUOC10dlNXVGdSb3ZiSHhzZFA3M1kxQjdlSFRxX3RrLWNSWS1rSXJQdktlaDZZclJnWU83cEh6UjZ3WkY3MGVZVm40TWpEN1pYMHVwaWFkMFFsWmhGS1lHSElxQlV6YVozZ0hhUldheGNiVmlpRG9XXzJXaVJ5bWthRlpRaEo3SjdNTll5VlVsai16dEpwT1JPQlNVcFVwMFg3MFl4NUdn0gGjAkFVX3lxTE8zN2RrUFdDby1Ha0ZFcS14Q1ZyYjhCeDVUUXFVZmMzbXJGRjNlcWpLRFpHbXRmdXhZUmt6MXlUdHpwc3NEclg1bnZTdnBFUDV1UWF5N0Vvckd0UDgtdkxrMGJTdTZIaVhYR0lDS2VHNDI0QWtQZ1dwTGJZRXZiLUxuTzNzbjY5MDRZWm51a05aUkVQb3g3MjV6SEtwYjg2cDhGS0JBR3pmUHMzSHNTUmZCMVhBbGM0UW1FNDZOS0h4cjBGOXAwTkIyRjExWkpoYmxFM1hGeHl3eGNGUEFPQWJ1emV1SDhpQ3haanVnOWI4dWloZWhHUjgyMEVGZk1NVUNIZnZDWFJwNWlaZHRiMS1BTUFfZVBqSU1scElQQWJkQ00yMA?oc=5",
-        "impacto": "Sitúa el acoplamiento entre centros de datos, red eléctrica y renovables como reto estructural."
+        "titular": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+        "fuente": "The Wall Street Journal — Tech & AI (Investigaciones Frontier y Fallos de Modelos) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkJWU1h2S21zSXVwMjdHakptSTU5Rnk2VEN6Vzhab0o2Z05pb21Ya0lpZkEzdy03dzk1NjFHQVlULUxzXzQ2WGVSYmxuTFA1S3VwNnN1bnFlYmc5aHRwSXlNUllxV21YaUlmRTh3eHprOXRuaEJaUVk3SG5DZkhSbW8yNXo4Mmo3TDlFckM1YWE4SHhXT0ktSjVXMGU2Z3NmM19WS1FnRzc0dUhIU01xYXlQTmk?oc=5",
+        "impacto": "Coincidencia temática directa (hídrico) con la hipótesis HIP-05."
       },
       {
-        "titular": "Avanza la IA... y también el rechazo a los centros de datos en el mundo",
-        "fuente": "Radar Centros de Datos España (Consumo Eléctrico, Agua y Plan IA360) (2026-12-27)",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObmJjMldPd19ESnM4X3RZUUx2ZTRRWDBPR2sxd0lNNDhIbk05VXJBUUFCZndsZkxwanpmYmRoel9GMzRQNFBiaVpkaEowQnNwMjl1NGNwWHpaQU5yZXFEZ0otWFFSSnprbUhUSkw0Z1I2cHhSNVg0RmNZenJmNlJ6dnZ0OGwyam9kaGfSAY8BQVVfeXFMTlRTOFZ4WEdTR1VzcUVtVHZxODVaQmF5Y3FLUTU0MFBEclltVFp4bWVfQm50VTVIdUJicnV3ZTcxZU12Slo3Z0Y5MUVNX0JQZkNKOHRvcjAyQ1RMSXhyNkRJWXFMOWhwXzZfT05DZHU0eWstVnZmY2JqOWhqVEhJbHNVUi02TzlKeXBNMEhSeUk?oc=5",
-        "impacto": "Evidencia los choques físicos por agua, electricidad y entorno en las ubicaciones elegidas."
+        "titular": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+        "fuente": "Data Center Dynamics (Geopolítica de Energía, Agua y Cómputo) (2026-12-28)",
+        "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+        "impacto": "Coincidencia temática directa (hídrico) con la hipótesis HIP-05."
       },
       {
-        "titular": "La falta de electricidad amenaza con desenchufar la fiebre de la IA",
-        "fuente": "Radar Centros de Datos España (Consumo Eléctrico, Agua y Plan IA360) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX1d3RGpYUlFPNjRlLW5NaXVkdXdZdGdqV01XZTNLdm1PMG1uQnRIbHZYNVgzbzhYaUVid1pWU3BoV2JNOGVvNWYzczVvQVdVSTFGUWdCZUtTSEtLTTZNZTNjQmxfa0E0ei16a1FNdzBzUVJqQ01VVllqX1VBeFNuWElPbzM5SDh1c0lMNTZMUkNYWEczdlhXRkpOdmlwekZ1Y0xOREZJX0VTNkVRM3k4YmEtWjZBbXg3cVZlQ9IB0AFBVV95cUxONm91d2lIYlI4X0twN2M3aTdRMnhvVU1ONFZXVHQ5LVg3RndCNkd4N0VrdWJfWVdYQ29Ma0poOUUyRTh0X2tUTFN3WEFRMVdRWVF4WVNxWTNLT0dYSjAwVjNYcGtCWWRLWV9TM0NVQnZRcjlDNExuT1dPZ2tzMkt0bnpJcFA5M2xKZkc1RFpKZVh6SUN0MVpfdUV6N2FqN2I2ODMzYm5jMmNOWkpKMlhEUWRtMzNSNFhicEhsV1FIdXh1SjR0cEUyY2dVYkIxVWcy?oc=5",
-        "impacto": "Coincidencia temática directa (electricidad, agua, centros de datos) con la hipótesis HIP-05."
+        "titular": "China's draft AI Law submitted to NPC Standing Committee for 1st reading, outlining framework for AI development, governance",
+        "fuente": "Global Times Tech (Geopolítica de IA, Semiconductores y Robótica de China) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EcURrM242SWxqZjEwdmtDZDZtZXZIX3E0OUdsN2FwelF3d0tUbWxrelNRWjN0aWphc2d5WXdhVFZJRllLMl8tdGxDeVBHQWJ6Ulpobi1iSVFMQ3g5SW9QWEdn?oc=5",
+        "impacto": "Coincidencia temática directa (hídrico) con la hipótesis HIP-05."
+      },
+      {
+        "titular": "Longsys Bringing Low-power, High-bandwidth Memory to Edge AI Devices",
+        "fuente": "Radar IA en Dispositivo, NPUs y Edge Computing (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaE5vTzY1bHBWSm1KZ3JTVGc0V1VLRFRyY2gtSE5YZm5jSGxxd0tkV2RFaFZSa25xQkpRRHhUcXEtV1JmbWJ1Vjl0cnhFMXJFakxEUHpWZjcybm1zeS1vc1ItRVhwS216SFdSTkhJbDMxc2lPaDF6RkplT3NtcVJyXzRDOUF5cFNtd21BNU9ER05TdFl3QTN3?oc=5",
+        "impacto": "Coincidencia temática directa (hídrico) con la hipótesis HIP-05."
       }
     ],
     "senalesContra": [
@@ -289,33 +289,33 @@
     "totalSenales": 6,
     "senalesPro": [
       {
-        "titular": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-        "fuente": "Labs Frontera Orientales (DeepSeek, Qwen, Kling, Seedance/ByteDance, Hailuo/MiniMax, Hunyuan) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVpQZ0QzazdrX1ZvRlA5YXFFc3pBNjdsRHlvaWNSb0NBU3VYT2RKaHpyMlE2dHkxTDRRWmpDTkFLQjFPVGhUSloxbHhaT0F1bm8yZ2RpYVdTeWdHMlR1Rk1EN003dEZLLTlOZkZLRGh5ZjZHSXU0RDZPbWtzUENHMnFBX1YxUkd6TGJJSDZIeFhDLTNBeFhVOWRNTXA5Y0Q3Q215UThTQ1NjbEtELV9iVTBIUkdabW9mN0U1Z25vSQ?oc=5",
+        "titular": "First-Gen AI Video Unicorns Trapped in Low-End Assembly-Line Grunt Work: Failing to Outcompete Seedance and Industry Leaders",
+        "fuente": "Labs Creativos Occidentales (Midjourney, Meshy 3D, Runway, ElevenLabs, Luma, Flux) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKS3c4Q1ZDYWxxbFExdVdRLXVKbk1yV2Z3Wi1VbXdZZTVQX04wZHFHSGZ6RGFOdXBrMmNRTnd5eG1sUUU0OXZza25vckhvNWJISmw0?oc=5",
+        "impacto": "Coincidencia temática directa (seedance) con la hipótesis HIP-06."
+      },
+      {
+        "titular": "Tencent Hy4.1 Flash: $0.05 a Task vs Deepseek at $0.40",
+        "fuente": "Labs Frontera Orientales (DeepSeek, Qwen, Kling, Seedance/ByteDance, Hailuo/MiniMax, Hunyuan) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTzJraXR6WTRmWkhLT2Z5dVExaUtLempVX1ZoZEhTaE5vNXR4QjJsQkRKUXR6LUNnbkdfUVhCYlZGdlZ0aTI4aGRDcW42ZjVjb1NqNngwN04zQ3oxMGszQjZ3STFUNmgyd0VZWVZzSFlBYm8wcXgwMWtELVRoclVVd211Z0ZOT3p0VlptajNURnFveFE?oc=5",
         "impacto": "Coincidencia temática directa (deepseek, qwen, kling) con la hipótesis HIP-06."
       },
       {
-        "titular": "Seedance 2.6 Prompt Playbook: Fights, Refs and Cost",
-        "fuente": "Labs Frontera Orientales (DeepSeek, Qwen, Kling, Seedance/ByteDance, Hailuo/MiniMax, Hunyuan) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGZGVTMDE5c0hUenRYM2hXVkk2OWVJcV9kdmxzYjdtcmttODB0cUVMN0p6WlQ3Mmt0RUdJb1hCcDBlaTdpYnJBWGZmVTE0X0Jsa0VPWEl4Um12Nlh2T0dST1BoUW9zNE9DTi1z?oc=5",
+        "titular": "DeepSeek puts Huawei chips to work training its latest AI model",
+        "fuente": "Labs Frontera Orientales (DeepSeek, Qwen, Kling, Seedance/ByteDance, Hailuo/MiniMax, Hunyuan) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0UzMlIzRjY2Q0oxSU5Xby14ZENnblNQX2EtZ3E2WUhHVVRIdFp0a3lPcnd2TmhJODVPeVhCVXZwX0dnU3BFRWhzSWY1Yk9YeHQ0N1NWU1hFY0tBb00zSWhxNzlqeXh6V19pNDFJd2NibWVpTmpzcUNkV3RzSmc1cWxjLXE?oc=5",
         "impacto": "Coincidencia temática directa (deepseek, qwen, kling) con la hipótesis HIP-06."
       },
       {
-        "titular": "DeepSeek Harness 0.4.0-rc.1: rc.2 Monday, Then a New Model?",
-        "fuente": "Labs Frontera Orientales (DeepSeek, Qwen, Kling, Seedance/ByteDance, Hailuo/MiniMax, Hunyuan) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PWXJ4dzU0azhoenRfbUZWcFlNV0dRSWhDd3hpWWl3MUhkZkIxeXNyUXpUbFdNYmg3bmE5ZTQyYmJKS250WDRYRHF5TGRNdFBEaW1xZTVlNnl1ZEFjVVdkTWlIZnZOcUJDV2RPMDRuSHN4clA1S2ZUa3gxb0JvUQ?oc=5",
+        "titular": "DeepSeek rushes to charge users as technology catch-up and IPO prospects flash warning signs",
+        "fuente": "Labs Frontera Orientales (DeepSeek, Qwen, Kling, Seedance/ByteDance, Hailuo/MiniMax, Hunyuan) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hMGUwOEd5TG13anRaOFhnYm5hMGpuVHBteFBxR2hORXBEbmZaZXFsQmRad1NBNDRaNVlwOVNBNldlM0h4TzZfVHlnX3VjOXIwdmVSQnlfQQ?oc=5",
         "impacto": "Coincidencia temática directa (deepseek, qwen, kling) con la hipótesis HIP-06."
       },
       {
-        "titular": "NPUs Prove To Be Crucial Additions When Paired With Snapdragon SoCs And Running Local AI Models; CPU Usage Reduced From 100% To 21% While Maintaining Token Speeds",
-        "fuente": "Radar IA en Dispositivo, NPUs y Edge Computing (Google News) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyN0NvOE8tLW1GendTNE9kSUxRdEQ4Y3J2eDcxVERCbGludTc3WUJ2YnBZS3VEaTF6NGZLWlRLcHhlb1lvcGJuWWhYSkg0VjlndDBBQ19XcTdSdkxfVl9vVk11SUlKOV9YRWNRSENBajnSAXZBVV95cUxNUVNWRTNONm0yZ3h6UHMxS2I3N2drcVQySTEwNHRWanpzVXEyWDMxZnlKMWlMckRHU0FWY3hSZHF0MEozWkEwMVp0UlRqMkZZRXgxaTFwZXZlc2RtYUV3c1pWZGdlQ0FfVEprTzRvVWZNc0JEdVRR?oc=5",
-        "impacto": "Fortalece el ecosistema de modelos ejecutables localmente sin pagar peaje a grandes nubes cerradas."
-      },
-      {
-        "titular": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
-        "fuente": "Labs Frontera Orientales (DeepSeek, Qwen, Kling, Seedance/ByteDance, Hailuo/MiniMax, Hunyuan) (2026-12-25)",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaUhpcW4xQ0MzUkZ3TC14Q2pVWTJtU3IxdFZxdmp1UF9DUFVaQk5GTWJfRHMyTjh4ckhuVU85VlZxcXJVOU1BbmdGMmZidHRfbC1ORHYwSTNDbEhvY2hqOWF2cWR3NHN3TlNuLXlWZ2cwRWk3cU96NF9JUGhtajVpZkhLT05vWUR0b0ZaVGQ3dGZ6eDNFdkVUaGVnMnFXNExUZkM5ZWtVOEJIeXBhM3JTU2Vza3ZMUGJBQmhYd2NTQkZkSWM?oc=5",
+        "titular": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
+        "fuente": "Labs Frontera Orientales (DeepSeek, Qwen, Kling, Seedance/ByteDance, Hailuo/MiniMax, Hunyuan) (2026-12-27)",
+        "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNMm5KRHdNUUJRRFc4N3ZUSnVOLTgtczd6Z3dHYklFVUptYy14WTFfVW5sc3dNNzRzZEI1RlBiYlRTWUgxa041VklaZDhjY2pGTVhCNTBfSm5zQ0FhM01KZDcyM25UWWtGYkdkaHp3NU9ES3o1MFl0MkxSTWV2dExlX2E4ODJFUzM5eEZQU3otVTVHWXRxTkdPalpxN3dLMFJtTVJWeG5ObjctV1ExeUp4WlNzdUxvVERPSDhtWmRoeDJ5c29tLS1NZkV6bFZQMjY1M1hMcXl0b3V5LXp6ZExleWdWdHN5cXhQUThTRGk5QmdrdWZmTXJPMFlfR0pKc3EtWWxsR2ZLVWlmTjZEVThyVUphNEZodTJIcEFRUEFnS0xoVV96ckJEZUVKTVBnek1zamJ2TEZkdU5kZTRMQUNjcTQwVkw3UnVRdnExc3lEVUx4UENGenBMN1piWTVZdUF0NVh3?oc=5",
         "impacto": "Coincidencia temática directa (deepseek, qwen, kling) con la hipótesis HIP-06."
       }
     ],
@@ -432,34 +432,34 @@
     "totalSenales": 5,
     "senalesPro": [
       {
+        "titular": "Everthine to Demo a 3D AI Companion With Cross-Session Memory at CES 2027",
+        "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNExEcUo1eGduSmdmd05ubEtyZjkwVUVvcDRVVWNlRlA2TEVlODFIS0pKdjhFQVh3ekpySlVxNXF4SjUxUEpLUF9HY0hEbm9jZFdQSlU3RnFRTmxpSWxiUjJGM09FT1V4dE9Od1c1U01KaDZabVZtaGc0Sks2UlZuaTJXYmJLQQ?oc=5",
+        "impacto": "Coincidencia temática directa (salud mental) con la hipótesis HIP-09."
+      },
+      {
+        "titular": "AI Companion Toys, Led by Eilik, Gain Popularity as a Christmas Gift This Holiday Season",
+        "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc0E2RW5oODctQ2U2Y2FVNzFucV9OOFFjelNfOW9KbDJYS05ORi1keFA2blBXV2YtM2FmMnZwQ2JtVFJBUjNkVk9ZOHN4TEFZNThSRkhBMkZ0UXRSRmdQSXBacWJhX0pqT2VfeDA4VWZsQ3R6SVZmbXlwV3ozU3llNHJZOXBPVkw1TTJ6NzU1UThfWGt1R2xsa0RfVG1kNDMzTUt2TlNlMGdvdllnLVpyVWZVejE1S2FHdjVteGQzSmlqVmJNYWhaUVd5QXdFbW1NUzkzS3JfRXlCRWxmMXppeHAxOEw?oc=5",
+        "impacto": "Coincidencia temática directa (salud mental) con la hipótesis HIP-09."
+      },
+      {
+        "titular": "Everthine Brings Its Interactive 3D AI Companion to CES 2027",
+        "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-27)",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWjFfY2g1b0R6Qm8yU2lvbzJtY0F3ejh0ZEl4M3NJV0taR3hfVjUxbU0zSTFBR0xRZkdEY0FzU0ktMWl2X3lMS3llOVhkS0R6RXN0cVBKYzA2QkpseWlKaE55cnFteVR2cDZVNmpVajBoOURVUFNVclUyWEt1TS1KcjNCWk1aOHRBT1BsT25kT21ENWt6VzRvdUVBOHpsLUoxMlpzQTdoLXhOMnQ3VmVIaGF2SmJwZW9aR1E4?oc=5",
+        "impacto": "Coincidencia temática directa (salud mental) con la hipótesis HIP-09."
+      },
+      {
+        "titular": "China Wants AI Companion Robots to Have an Emotional Kill Switch to Stop Human Dependency",
+        "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-27)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSHpOd2V4SWIwcHdqX0NIa2NGd3llbWlNR25yU0Y0NXlIZGNtaW1MYTRQcG9NNkp0ekR0Ym9fdlg1LWJqMDZRMkt5eEdiU2xTYWI2eDI3ZThvVXNvWUk4SjJmdmNnMjBZUEJBQzk5NHRGRWVQbzlDQVV0VzNGdlhGRU5nUmxlZw?oc=5",
+        "impacto": "Coincidencia temática directa (salud mental) con la hipótesis HIP-09."
+      },
+      {
         "titular": "AI companion company to host event to 'lose your virginity to AI'",
         "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-26)",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92Um1RelFuRFBMaDN4THE2VnJKUFAzcGZ2blNNWnREenhUendhejMwN1pTQzcyR1VGc2l1a2hBWld5ZUx0LXRRN0F4NmhwdEVJOEdtZ29HRWlNYmUya2hTREJNNExpeFpERElSWkFFcw?oc=5",
         "impacto": "Muestra el avance de productos orientados a suplir afectividad e intimidad humana mediante estímulos sintéticos."
-      },
-      {
-        "titular": "Silicon Valley’s ‘Willy Wonka’ Helps Rescue Tech Founders From AI Despair",
-        "fuente": "The Wall Street Journal — Tech & AI (Investigaciones Frontier y Fallos de Modelos) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VcVFLbk9BVFpUaXVTZDRWT2R0QTFseEwzcGJ6NHJMeWJZQS1YdmRWYXB3OHdaVGRXMFVvVGhtSk1xZTlRNGJhYTMwX2ZkR1pqNktDQlZMV2MzRGxVQmxLYTRGUFhDLTNWbW82a0Ywbjh1ZDRwTVh1eF9kVEVUQQ?oc=5",
-        "impacto": "Ilustra el vacío emocional y el agotamiento humano en plena aceleración productiva de la IA."
-      },
-      {
-        "titular": "WhalesBot Launches AI Companion Robot Pubbo for Children",
-        "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-24)",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeF9NZkluZ2Zjc0RPbDMyOUtOMFFBWUtVYTNtUl9scGk5WFRKTFRraFpVUjlWWmZLWTBpalRQUmNjZWt1Q2NPMy1FUm1ka2d0YktibllkX2Vma1VGem96cGFSaEs3S0RuMWV5VUVUZ3VHSHRHb3AyTExVb0duMm05NXF1NnNzRC05TTIzdTNORmxNMlFsWnhoQ0F3d1dwZTJqZjRVWllqaGVGRk5f?oc=5",
-        "impacto": "Coincidencia temática directa (salud mental) con la hipótesis HIP-09."
-      },
-      {
-        "titular": "Character.AI seeks a 75-day limit on injury claims, with minors exempt",
-        "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-24)",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcndrMUpWNXFpUEk3SkIxaDJmb0V0TkxXMmF5RS1lNjd2VnJXX0hYXzQzVHF6ekphclV1dVpuR0laRDVvbmdBQzFzOE5PVXM0UmVPYzU1V2dsOUR0VXV3RlM4MkVDdkJpU1ZsTUgtVmN2ZjhEMWdJQlk2eEhwc3J0VmpsSTFwMU01aENVYjFZQmc?oc=5",
-        "impacto": "Coincidencia temática directa (salud mental) con la hipótesis HIP-09."
-      },
-      {
-        "titular": "The agreement sets new rules for transferring Character.AI users’ chats and data",
-        "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-24)",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcXZwZllmdlRVWk0zenBZbkhrRzJxdjlpN015V21Xdmg5bXdpdWw4WGVLN2FRRnBUMEM2ZWpJQ01LTGdEcnk1YVotQ3NTTFR5aFg4dGRERnNMVHdsbjFkQzNEcXJDSkllcGJpNFBuOTNCejN6enlyWUZEWU9QX3JPSzByeFplRDVQOXFwdFlfdjBwT2xKV2YwWko2aUZOQk9OVUNlUUV3?oc=5",
-        "impacto": "Coincidencia temática directa (salud mental) con la hipótesis HIP-09."
       }
     ],
     "senalesContra": []
@@ -475,6 +475,24 @@
     "totalSenales": 5,
     "senalesPro": [
       {
+        "titular": "AI Companion Toys, Led by Eilik, Gain Popularity as a Christmas Gift This Holiday Season",
+        "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNc0E2RW5oODctQ2U2Y2FVNzFucV9OOFFjelNfOW9KbDJYS05ORi1keFA2blBXV2YtM2FmMnZwQ2JtVFJBUjNkVk9ZOHN4TEFZNThSRkhBMkZ0UXRSRmdQSXBacWJhX0pqT2VfeDA4VWZsQ3R6SVZmbXlwV3ozU3llNHJZOXBPVkw1TTJ6NzU1UThfWGt1R2xsa0RfVG1kNDMzTUt2TlNlMGdvdllnLVpyVWZVejE1S2FHdjVteGQzSmlqVmJNYWhaUVd5QXdFbW1NUzkzS3JfRXlCRWxmMXppeHAxOEw?oc=5",
+        "impacto": "Coincidencia temática directa (trabajo) con la hipótesis HIP-10."
+      },
+      {
+        "titular": "China Wants AI Companion Robots to Have an Emotional Kill Switch to Stop Human Dependency",
+        "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-27)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSHpOd2V4SWIwcHdqX0NIa2NGd3llbWlNR25yU0Y0NXlIZGNtaW1MYTRQcG9NNkp0ekR0Ym9fdlg1LWJqMDZRMkt5eEdiU2xTYWI2eDI3ZThvVXNvWUk4SjJmdmNnMjBZUEJBQzk5NHRGRWVQbzlDQVV0VzNGdlhGRU5nUmxlZw?oc=5",
+        "impacto": "Coincidencia temática directa (robot, trabajo) con la hipótesis HIP-10."
+      },
+      {
+        "titular": "Shenzhen's AI-powered tennis robots draw growing attention",
+        "fuente": "Global Times Tech (Geopolítica de IA, Semiconductores y Robótica de China) (2026-12-26)",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95OXoxNGpMb2wyWlJacFdQXy00dkpWM2o1ZHBKYl93cC1qcjRiYk1VdDg5UzNOblF4LVhyQkM0Q19Yeko1WXpjM2ktcmVibEZXcHZoamJKMF9Ob2VFaXNrN2NR?oc=5",
+        "impacto": "Coincidencia temática directa (robot, trabajo) con la hipótesis HIP-10."
+      },
+      {
         "titular": "MiniMax MoRA-World Pairs 33B Video-Diffusion Neural Simulator With Physics, Lifts Real-Robot Success From 18% to 66%",
         "fuente": "Labs Frontera Orientales (DeepSeek, Qwen, Kling, Seedance/ByteDance, Hailuo/MiniMax, Hunyuan) (2026-12-25)",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkRVcmt3LVdxUUdQLU5ESEdGRjVmWkx2NXFLaUMwY0pweXk3NWlHTHNHWTdLQkFQcXVXR2NnU1g2Q1JBN29ZVnV2R2s1SmtQV1JibDRuandTZjlBd2R6c1F5MVI4VC0ycGtBT09GTkF2b2hNaE44aTktVWpzZUtoQVpQdWJNQXUwR3dLMGlPQnZXSk1DazJhQ1NYUFN5SFNCQXpj?oc=5",
@@ -485,24 +503,6 @@
         "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-24)",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeF9NZkluZ2Zjc0RPbDMyOUtOMFFBWUtVYTNtUl9scGk5WFRKTFRraFpVUjlWWmZLWTBpalRQUmNjZWt1Q2NPMy1FUm1ka2d0YktibllkX2Vma1VGem96cGFSaEs3S0RuMWV5VUVUZ3VHSHRHb3AyTExVb0duMm05NXF1NnNzRC05TTIzdTNORmxNMlFsWnhoQ0F3d1dwZTJqZjRVWllqaGVGRk5f?oc=5",
         "impacto": "Coincidencia temática directa (robot, trabajo) con la hipótesis HIP-10."
-      },
-      {
-        "titular": "Character.AI seeks a 75-day limit on injury claims, with minors exempt",
-        "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-24)",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcndrMUpWNXFpUEk3SkIxaDJmb0V0TkxXMmF5RS1lNjd2VnJXX0hYXzQzVHF6ekphclV1dVpuR0laRDVvbmdBQzFzOE5PVXM0UmVPYzU1V2dsOUR0VXV3RlM4MkVDdkJpU1ZsTUgtVmN2ZjhEMWdJQlk2eEhwc3J0VmpsSTFwMU01aENVYjFZQmc?oc=5",
-        "impacto": "Coincidencia temática directa (trabajo) con la hipótesis HIP-10."
-      },
-      {
-        "titular": "Santa's new helpers: Robots, AI and autonomous trucks",
-        "fuente": "Axios AI & Tech (Primicias Geopolíticas, Seguridad y Filtraciones Washington) (2026-12-24)",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVptdWRZc1R3bVgyV0VMeFlxTHB4MDJsMFFLOEo1aERKb043UThXYVd3VGhxcFlZMGppQ1phR3E1NkVxcDh5aWpGQ2xpc1pPeE5yMEJtWDhhNG1RTFNEYkJSbnVDVWhMZG1ycHhRU2wxOWJtWjdtdGMxbzlVOTdQTTRxMGI1UQ?oc=5",
-        "impacto": "Coincidencia temática directa (robot, trabajo) con la hipótesis HIP-10."
-      },
-      {
-        "titular": "Automations cron trigger and more in Copilot for JetBrains",
-        "fuente": "Radar Agentes de Código, SWE-Bench y Personal Software (Google News) (2026-12-24)",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOU84UkVjc1NHX29vdmNKOTBxX0F2MlhEaEhVTEU2NngyZk5abU9fVV9vb1BMdkVWSHNoZEpVOTUwVlZ0RUNxcklJOEZWNGhWNllRb28wN1hXZGxEYVhvSkNNbnlFMkhuRS1XX2hiaC16WlR3OER4ZGNHN05tbHV6SzRLalNkOHB5ZVlyUEZMT05FNXYzUnZlSXFiVFdWbXV2dm5HQlBsbw?oc=5",
-        "impacto": "Coincidencia temática directa (automation, labor) con la hipótesis HIP-10."
       }
     ],
     "senalesContra": []
@@ -518,34 +518,34 @@
     "totalSenales": 9,
     "senalesPro": [
       {
-        "titular": "Claude Code is the best Windows power-user tool I've installed, and I barely write code",
-        "fuente": "Radar Agentes de Código, SWE-Bench y Personal Software (Google News) (2026-12-27)",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOVcwaHNRSEFVLTBzbGFVVFNMaGRUWmpUYzFvckhVMkRUeEVnZndGdENreWx2X3BGc2pGbWRfZFlYOHpCV2VVLTVaRVA4TTFhTnljckFvb1NzeFRmcEpXRDdxa0pCUG8tWHphOE9RTHRSWHB0dmFYWVlhaXdpektrWFVGU0FrZXJsUDUwMzlBaEw4LWNoSVc3a0dSbnBEbEU2aTFHblJfRjcwRU1yRzRzRmUtdXAza0pH?oc=5",
-        "impacto": "Coincidencia temática directa (agent, agente, claude code) con la hipótesis HIP-11."
-      },
-      {
-        "titular": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
-        "fuente": "Radar Agentes de Código, SWE-Bench y Personal Software (Google News) (2026-12-27)",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1weGJFQ3A4QnFuVjdLVDRJTkxLTmo1SnZpbHlWNDhvcndiMWtYY0FQVDlQLVNKbmplMGtHaGVlblJxQmhRc1FpYUxFeFRrM0JLRlM4UG16RmYzX0FaWWJmY1hWWWZhUzFIWUFialgxWVQ0OUE10gF0QVVfeXFMTXB4YkVDcDhCcW5WN0tUNElOTEtOajVKdmlseVY0OG9yd2Ixa1hjQVBUOVAtU0puamUwa0doZWVuUnFCaFFzUWlhTEV4VGszQktGUzhQbXpGZjNfQVpZYmZjWFZZZmFTMUhZQWJqWDFZVDQ5QTU?oc=5",
-        "impacto": "Coincidencia temática directa (agent, agente, copilot) con la hipótesis HIP-11."
-      },
-      {
-        "titular": "Claude Code on Windows 11: Plain-English Diagnostics and the Need to Review Commands",
-        "fuente": "Radar Agentes de Código, SWE-Bench y Personal Software (Google News) (2026-12-27)",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeWU3a3kxdHpzWWktVGVrY2lDTkd2ZFYyUW5veFRpeFVzWWV0aVdMcE12Qk1CSmxLT2NzWm9Rd2ExSmp1OUdXQ1l4Q0hDUlJTMXJoQU9vTXBRNUZONDE5ZUNxNkI5Q2UzWkVERFpXcWZUemhSWkJ5djRaMDdkUHRRLTBsZUZfRHBpV0hzZGVTNzlXNTBsYjlXcExsMy1IXzdjRjhfVk11VTZRLXNGZXNpdWRlX0t6Sk1lbnVsWF93?oc=5",
-        "impacto": "Coincidencia temática directa (agent, agente, claude code) con la hipótesis HIP-11."
-      },
-      {
-        "titular": "AI productivity gap may widen in 2027 as companies struggle to turn adoption into measurable gains: McKins",
-        "fuente": "Radar Adopción Empresarial Real, ROI y Métricas de Productividad (Google News) (2026-12-27)",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQSmhPSTNobUNJWFF0N01sXzNXNXRUUEgxd1lCTWJNZVc2SDBVemJWTGUzLXdaMER2Q1N1b2dQSzJDR3dLdlhHTUplUklXdkNOR0o2c0xERTdlOTBSYVNSckhwdU4tbFZKcS05OFRFamFNaUR6Vk96YTQ1Z1dEZGFUd05RSmtueEx0NEFLOTFSSXlCb2tRTGpLZkhNNXR3anF6U0ZQWmR5S1ljYlF2YVZzcmV6Zk83dEl5NXZSUDNVUkw0emxUdjgtWUFTelVUM19LUkJOa3RWMzBDZXVsQnR6QzAxMUFVUkVqUDJXV3hoazVsaFJqVVVXTUt6b3lUNVNoWklhUTVFTzhMUFlrOXdNNF9mTy1mR1ZYZEHSAZ8CQVVfeXFMT2lRZ0dZVnk0a3o5MjVoXzctcGZkVjZIcEN6by1ESEFMUnhNTWZjS1hEZHBaMHZ3VXdTMkZDOHQzZ1hDTnBWWF9GZmJKeTREanUtVTVjXzZtTHhPSVQyWGhXenpfc3U0TDJKb0JhY25XNVFNRDhxT2hYY1dzODdoUlc4cnJyYVlhd1hJdnVnTGM4RHJxSDI3Wm4xU3Jmd0RJcjVMOUVJVERabTFtR1dkd2RWS1RHcVlsb1k4N3dRVnF0YkZKSXM1bU12N2cxYW1xMy04R0QyV0lOano0bHBZa0RsclcwOTJadWotODFIaHI5YTh4MEFzdjNIZTkwZ3BSaHZkLXNnWUh3OGRRN1dhWHlXTzBNNHRkV0V4YjR1LXc?oc=5",
+        "titular": "Berlinale Retrospective programa 22 títulos con historias de resistencia frente a la IA, la vigilancia y el dominio social",
+        "fuente": "Rubik Audiovisual (Cine Español, Festivales, Guion y Políticas) (2026-12-28)",
+        "url": "https://rubik-audiovisual.com/berlinale-retrospective-programa-22-titulos-con-historias-de-resistencia-frente-a-la-ia-la-vigilancia-y-el-dominio-social/?utm_source=rss&utm_medium=rss&utm_campaign=berlinale-retrospective-programa-22-titulos-con-historias-de-resistencia-frente-a-la-ia-la-vigilancia-y-el-dominio-social",
         "impacto": "Coincidencia temática directa (presupuesto) con la hipótesis HIP-11."
       },
       {
-        "titular": "Orlando Health Contains AI Cyberattack After Systems Disruption",
-        "fuente": "Radar Ciberseguridad Ofensiva y Ataques Automatizados con IA (Google News) (2026-12-27)",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12bXNoTTRNczFMYjdHcHE1TW1MaUtjTjlLbnNSSmRtMDhncms1bjFTYkg3c2FqS2lvVS0tbnVnMkJ3UUZoOVBXV0JIUTY4MklfMVVCV1puSjZEWjBqbXFmSlZFWQ?oc=5",
-        "impacto": "Confirma la automatización creciente de vectores ofensivos frente a defensas hospitalarias."
+        "titular": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
+        "fuente": "Reuters Technology & AI (Agentes Autónomos, Mercados y Brechas de Seguridad) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
+        "impacto": "Coincidencia temática directa (agent, agente) con la hipótesis HIP-11."
+      },
+      {
+        "titular": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+        "fuente": "Reuters Technology & AI (Agentes Autónomos, Mercados y Brechas de Seguridad) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+        "impacto": "Coincidencia temática directa (agent, agente) con la hipótesis HIP-11."
+      },
+      {
+        "titular": "Measuring AI Pilot ROI in Pharma Marketing – with Kellen Winters of Novartis",
+        "fuente": "Radar Adopción Empresarial Real, ROI y Métricas de Productividad (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vWVFDVGJ3bTRyZ0ZZbFZhMEJGRmtwazhvMXgtOGRwb2RRdjQ1Sk9pZ0I4Y1NVTmZWcXlXSTJ0bElfRjRzcVhEN2dmN21GcTRuVEFRVUFEakgwWkJFRHd1RlZUUzdEVm1aV09NbjZ3?oc=5",
+        "impacto": "Coincidencia temática directa (presupuesto) con la hipótesis HIP-11."
+      },
+      {
+        "titular": "First-Gen AI Video Unicorns Trapped in Low-End Assembly-Line Grunt Work: Failing to Outcompete Seedance and Industry Leaders",
+        "fuente": "Labs Creativos Occidentales (Midjourney, Meshy 3D, Runway, ElevenLabs, Luma, Flux) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKS3c4Q1ZDYWxxbFExdVdRLXVKbk1yV2Z3Wi1VbXdZZTVQX04wZHFHSGZ6RGFOdXBrMmNRTnd5eG1sUUU0OXZza25vckhvNWJISmw0?oc=5",
+        "impacto": "Coincidencia temática directa (presupuesto) con la hipótesis HIP-11."
       }
     ],
     "senalesContra": [
@@ -592,6 +592,12 @@
         "impacto": "Ilustra la presión termodinámica y la paradoja de consumo pese a ganancias de eficiencia por chip."
       },
       {
+        "titular": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
+        "fuente": "Labs Frontera Orientales (DeepSeek, Qwen, Kling, Seedance/ByteDance, Hailuo/MiniMax, Hunyuan) (2026-12-27)",
+        "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNMm5KRHdNUUJRRFc4N3ZUSnVOLTgtczd6Z3dHYklFVUptYy14WTFfVW5sc3dNNzRzZEI1RlBiYlRTWUgxa041VklaZDhjY2pGTVhCNTBfSm5zQ0FhM01KZDcyM25UWWtGYkdkaHp3NU9ES3o1MFl0MkxSTWV2dExlX2E4ODJFUzM5eEZQU3otVTVHWXRxTkdPalpxN3dLMFJtTVJWeG5ObjctV1ExeUp4WlNzdUxvVERPSDhtWmRoeDJ5c29tLS1NZkV6bFZQMjY1M1hMcXl0b3V5LXp6ZExleWdWdHN5cXhQUThTRGk5QmdrdWZmTXJPMFlfR0pKc3EtWWxsR2ZLVWlmTjZEVThyVUphNEZodTJIcEFRUEFnS0xoVV96ckJEZUVKTVBnek1zamJ2TEZkdU5kZTRMQUNjcTQwVkw3UnVRdnExc3lEVUx4UENGenBMN1piWTVZdUF0NVh3?oc=5",
+        "impacto": "Coincidencia temática directa (efficiency) con la hipótesis HIP-12."
+      },
+      {
         "titular": "¿Qué ocurrirá si estalla la burbuja de la inteligencia artificial? No será para tanto",
         "fuente": "Radar Burbuja IA y Sostenibilidad Financiera España/Latam (Google News ES) (2026-12-26)",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQakJPaTRTMDZuYk1sOGZIeGZFWFZxMmpWZW1HeU9NeDV1X2puZVA2OVdVOW0tdmt4V1RidXJBcEhtaks4Vzk2OFhnNWVncmtrMVk4QkJiLXRFSWJIdUhQN2hPc1RpYS1IVXJSakFCSExHaFlkMUxaZnJPWFhtZ3l2SUctSzBwVXZCbjNYR2Jac2dkY19tZ3RTN0tPTFBEVU9xSXRUcGFBZklvV1pSSFRxZUp3?oc=5",
@@ -607,12 +613,6 @@
         "titular": "Arthur Hayes advierte que Bitcoin podría caer a 10.000 dólares si estalla la burbuja de la IA",
         "fuente": "Radar Burbuja IA y Sostenibilidad Financiera España/Latam (Google News ES) (2026-12-26)",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGd3MmJTVUwwZzBZY1VSN0RoTks0V0Z0X1lHLWJHLWhwZ1lVQXozTElrNWdibHpsbm8yYXFQdENENVNIRmRsRjdlcHRSbTd5cjFXZWtkMG43MklkRl9SMEd4Zk5udER3UGJSWWphS0l6dUU2S1ZiTU9VYzdqNU1wSGZvbGxMVThtMEFIVTEtTU1YQTZ5U1dnWG1RT2tnSzBiTDVWM1g4WFBkRkwwclZDcWdWcGN3UTBybGxWa3pFUkRqZDQ?oc=5",
-        "impacto": "Coincidencia temática directa (sostenibilidad) con la hipótesis HIP-12."
-      },
-      {
-        "titular": "Los inversores examinan el riesgo de la burbuja de IA en 2027",
-        "fuente": "Radar Burbuja IA y Sostenibilidad Financiera España/Latam (Google News ES) (2026-12-25)",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oQi1yZ1RNOGl2R2NIM2JUYVZBOXl4dmRERGMwOFRMY0UxOGt2aGtaejVLam9CM3hVVnBzVUVVaFpGZHd0eHUwSl9Xa1lrTXVHX3Bsd1ZEZ2hfZkFuSEdNQnRWaVBGb3U3cDE0V0dianBUYlU?oc=5",
         "impacto": "Coincidencia temática directa (sostenibilidad) con la hipótesis HIP-12."
       }
     ],
@@ -672,6 +672,12 @@
     "totalSenales": 6,
     "senalesPro": [
       {
+        "titular": "Naver Cloud hack raises security questions over defense AI plans",
+        "fuente": "Radar Defensa, Drones Autónomos y Contratación Militar IA (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5YU9jYThJSXlrQ3BGZnNfVGdMWHc0T1R0b2xpOEJ3dGU1NTRTLVhCdFhYd1lvTWREMFdNdmE0UHJPdnl5ZUpzQ0sxaXhZOHQ3bk53NjNtQXhFRmNBeE9lNGJxNy1kTGxOWXRPd2V1QlJfejEyM29IUjJR0gGOAUFVX3lxTFBnQTNxeU1RaEpGS2RRZHZ5bWVrSjFmTXp1OThjeHNWRnlSbzVGVWFqLWtxd0VDZ21vcHhrZlNxS3pyVVdxdnhUb1dSbG1HdnIwQV9PLV82WkhNdTRXWlQ2MTNGM0h0Y01xVHZ6TXBPcVBHZFpmcU45WFAxUmtCcm9pcWxXMU5udHNPOUkwcFE?oc=5",
+        "impacto": "Coincidencia temática directa (militar) con la hipótesis HIP-14."
+      },
+      {
         "titular": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
         "fuente": "Radar Ciberseguridad Ofensiva y Ataques Automatizados con IA (Google News) (2026-12-27)",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZzhyX1ZPclg2Q3ItcVFmaTRrckM1S3pzbzdRQVNxN2d5Qmp5VGNRSTJJRHVyUmlZOEtsZ2hfNE15WENkZVlVakNQQmdhelExYnVPa3JDU3BqaGZrakFGamVXWnZNck80VTh1bVRuSVFOaGQ0eWlrVW9BRjJ1dHE0WUN3b2ktaUc5aml2YkxwaDE4cUhuZnZSWkFoNk5pRllzZ0ltcnMtMXJOUGZWbFV1Wl9FZ9IBuAFBVV95cUxPRGsxX2J4emlrdmRiOGo4dnpCTEtIUmNHQTFyOHFCVVhWSm5fVzk1YXotY2l6TE9uY0NRMU56SGJ1Nm4yN0dSZFh0dVNNX1J1QUZmRjJXcklaS0FwTzRHTk5BMFd3bUdVdTdOcDZIZE1MbTMzOGFYWVpLcnNwWkZPZS1Fb01HTmJEUHhYNWh1VXJPU09jWEdSMnIxb3dHel9XSFJpM3BJVjBJU283UnVENVJGYURtNjNr?oc=5",
@@ -694,12 +700,6 @@
         "fuente": "Radar Ciberseguridad Ofensiva y Ataques Automatizados con IA (Google News) (2026-12-27)",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12bXNoTTRNczFMYjdHcHE1TW1MaUtjTjlLbnNSSmRtMDhncms1bjFTYkg3c2FqS2lvVS0tbnVnMkJ3UUZoOVBXV0JIUTY4MklfMVVCV1puSjZEWjBqbXFmSlZFWQ?oc=5",
         "impacto": "Caso tangible de incidente asistido por IA que paraliza parcialmente la infraestructura digital sanitaria."
-      },
-      {
-        "titular": "Trump, Xi Agree On Human Role In Military AI, Bessent Says",
-        "fuente": "Radar Defensa, Drones Autónomos y Contratación Militar IA (Google News) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbjRmakxpd1g1a3NNcTFBLVBic1pIVjlVX2RWYzNPUzh3Tk1saFlnSDhIeU1ud3JVR2ltTlZjd2xBNmZWak15T1RJX0o4VktvbWMwcGd5eGQxT0VRVkVGV0pxei12NzFZdlFiUTFzcEstQktRRmY4NGhsdTYtOHFHSlRUUGtaV3V3ZVA4NGlSdw?oc=5",
-        "impacto": "Coincidencia temática directa (military, militar) con la hipótesis HIP-14."
       }
     ],
     "senalesContra": [
@@ -722,33 +722,33 @@
     "totalSenales": 9,
     "senalesPro": [
       {
-        "titular": "Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped — He'd Bet On Crypto And Gold For 5x Returns",
-        "fuente": "Radar Global Burbuja IA, Deuda de GPUs y Riesgo Neocloud (Google News Tech/Finance) (2026-12-27)",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU3JPa25YSWZzOWUtTTY3S2lON3lmT3pSMHlta3dyME1INEl6QXp6NWc0NkQzRHlETUdpYWVzNTA4d19CX2hrX2NicUduU2VfdGU1RU9tU0dKajQwb3pldzlzZEhLdV96X0Q5RzlxRTRjeGpPcFU3NERhRnhLX3RBRFlQeWdLbnpqUUlLZVRLbWw3QnItcXN6S1h6RUdxdlk?oc=5",
-        "impacto": "Apunta directamente al riesgo de apalancamiento en infraestructura de Oracle y exposición financiera en OpenAI."
+        "titular": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+        "fuente": "The Wall Street Journal — Tech & AI (Investigaciones Frontier y Fallos de Modelos) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkJWU1h2S21zSXVwMjdHakptSTU5Rnk2VEN6Vzhab0o2Z05pb21Ya0lpZkEzdy03dzk1NjFHQVlULUxzXzQ2WGVSYmxuTFA1S3VwNnN1bnFlYmc5aHRwSXlNUllxV21YaUlmRTh3eHprOXRuaEJaUVk3SG5DZkhSbW8yNXo4Mmo3TDlFckM1YWE4SHhXT0ktSjVXMGU2Z3NmM19WS1FnRzc0dUhIU01xYXlQTmk?oc=5",
+        "impacto": "Coincidencia temática directa (wall street) con la hipótesis HIP-15."
       },
       {
-        "titular": "¿Qué ocurrirá si estalla la burbuja de la inteligencia artificial? No será para tanto",
-        "fuente": "Radar Burbuja IA y Sostenibilidad Financiera España/Latam (Google News ES) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQakJPaTRTMDZuYk1sOGZIeGZFWFZxMmpWZW1HeU9NeDV1X2puZVA2OVdVOW0tdmt4V1RidXJBcEhtaks4Vzk2OFhnNWVncmtrMVk4QkJiLXRFSWJIdUhQN2hPc1RpYS1IVXJSakFCSExHaFlkMUxaZnJPWFhtZ3l2SUctSzBwVXZCbjNYR2Jac2dkY19tZ3RTN0tPTFBEVU9xSXRUcGFBZklvV1pSSFRxZUp3?oc=5",
-        "impacto": "Coincidencia temática directa (burbuja) con la hipótesis HIP-15."
+        "titular": "Oracle Stock Shows Where An AI Bubble Would Burst",
+        "fuente": "Radar Global Burbuja IA, Deuda de GPUs y Riesgo Neocloud (Google News Tech/Finance) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaGY2dHlqb0VBQ292aEVHRlpGWVd3d2d2ZWViZUcxYk5TUGhUYl95UVFKQjRQLVJJOXZjOWRrNVFJM1BZc0E5SGQ1X0d3dG5rcDBkSGl1S3d0dnAxdmFFeXFFbTJlQkRmQmFobElQYjFlSmxQUXJLek91SUFWSXVJaXRMLU53ZXNrZkJiVVl3RWpXQWxuWkttSGVSV0VhSFJCTmxZMG9Da1JuUzNONGlj?oc=5",
+        "impacto": "Coincidencia temática directa (burbuja, bubble, neocloud) con la hipótesis HIP-15."
       },
       {
-        "titular": "De la burbuja de la inteligencia artificial al desplome del petróleo: los ocho riesgos económicos globales de 2027",
-        "fuente": "Radar Burbuja IA y Sostenibilidad Financiera España/Latam (Google News ES) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaGNXUWx4eVNfQ0czNjdabU40RmJUUkl3amU1NmpkNmM2YnpmUUNGUXlnOTN4b3o2MHBVemNjcWN6a0lxLVBmWTBGYVZwdUhnc1lObGRLTUVDYlZNV2tNeV9lSmdKQWxlSnVQeno1LXFDb2hqdFRodDR2Rm84VGtxUFRxOGdPcWp4TVA0VTNoZEFtT1pEV1Y3LXVCVG91cENYWnI3NUo3bGlFZmNCOHZMUlRKZ1ZuSkY5a3JoMUpqdDJLUFhyaGZ6SlEzbVJXenZGZnpEalB1VnZyRFdRb2ZvR1E2N0MyVzlsX0ow0gHwAUFVX3lxTE53Z0hYZVN6VkdPNHBMblpOYVRmWkFXaE4zVkJvM1RTTXFOM2V3b25BU1J4Y0lkTkcwWXBSZDJOZGItYUthR3FWaTByMXo5R2c5UFpqUk1YUTVrSVJwYVRYNjlKUTZCTlViNmtJS21iYXgxTHpraXcwUG9oaVhxamt5bFJNS29jQlZUQ1ZnRjFKdzNkT0poNVd0cnRUdFJVTzZvUC1GaE5QNUJFa29QUmtrbHY0b3BSY2VDTVdSZEgtaDZRMUtTQ0VRVmRBSWVLWXBDRVIxQXdRTlNsbVpVSUZTcVVLVXJXMmhJRjlFVVBnbQ?oc=5",
-        "impacto": "Coincidencia temática directa (burbuja) con la hipótesis HIP-15."
+        "titular": "CoreWeave Stock Falls 5% Premarket, With Nebius and Oracle, as OpenAI Misses Q4 Targets: FT Reports",
+        "fuente": "Radar Global Burbuja IA, Deuda de GPUs y Riesgo Neocloud (Google News Tech/Finance) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XYXdocWNxTlBxMi1sVWQxdzZtSHlzckI2WkZhUGkyNUxodkdHUm5vSDQza1hJN3R3bERHWkZqekJiU2JLdXVuMGY3dzZwcTFDMUpGMzZ3d3RhS0xCU1BJSzRsRElNX3BpUnJIUU93ejBYU2FYaDZtNXZHbWo?oc=5",
+        "impacto": "Coincidencia temática directa (burbuja, neocloud, coreweave) con la hipótesis HIP-15."
       },
       {
-        "titular": "Arthur Hayes advierte que Bitcoin podría caer a 10.000 dólares si estalla la burbuja de la IA",
-        "fuente": "Radar Burbuja IA y Sostenibilidad Financiera España/Latam (Google News ES) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaGd3MmJTVUwwZzBZY1VSN0RoTks0V0Z0X1lHLWJHLWhwZ1lVQXozTElrNWdibHpsbm8yYXFQdENENVNIRmRsRjdlcHRSbTd5cjFXZWtkMG43MklkRl9SMEd4Zk5udER3UGJSWWphS0l6dUU2S1ZiTU9VYzdqNU1wSGZvbGxMVThtMEFIVTEtTU1YQTZ5U1dnWG1RT2tnSzBiTDVWM1g4WFBkRkwwclZDcWdWcGN3UTBybGxWa3pFUkRqZDQ?oc=5",
-        "impacto": "Coincidencia temática directa (burbuja) con la hipótesis HIP-15."
+        "titular": "Technodollar at Davos 2027: AI CapEx, FX volatility and stablecoins",
+        "fuente": "Radar Global Burbuja IA, Deuda de GPUs y Riesgo Neocloud (Google News Tech/Finance) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQzVHTkhWRWJONTRabUdPaExsZElLWll3ZGZIMV9pQldEa0tEQ0x0LURpbWVSNjNWVGE3akRlSG96ZTBzNkZKOUJfOUs3bXVOczduc0hHdEhmM01ELTQwd1BXQ1BNU1ktaG1sd1BxcVdGYVVWLXJXcjJEWndNVGZqSmdxUnVBUldrR0VBT1N3QTlFU3I1aHlDQ2ZCVXYzdjlZSHhrN0xWa3ltUlhEb3ZqbmF3?oc=5",
+        "impacto": "Coincidencia temática directa (burbuja, neocloud, capex) con la hipótesis HIP-15."
       },
       {
-        "titular": "What Worries Investors Most Right Now Isn't an AI Bubble",
-        "fuente": "Radar Global Burbuja IA, Deuda de GPUs y Riesgo Neocloud (Google News Tech/Finance) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYXA1WmllQU0wLXlDelR0TDJrT05nb1BCanNaRjBneXh6VDlsVDZNVWFLVmNKWlhuN2hHbW1UQVVLNXp2NE80Uk1mamhaak1mYTlMSk5Ba05IWWlfMHZneVhhYnU5ODVXS0xuLUdjS0dOME5fUkt1WldJMG1XYWk0Z2ZnUGhNRkdkcFN3bw?oc=5",
+        "titular": "AI Bubble Talk Is Fading - This 9.2% Payer’s Discount Hasn’t Yet",
+        "fuente": "Radar Global Burbuja IA, Deuda de GPUs y Riesgo Neocloud (Google News Tech/Finance) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMUpvWXEwS0x3VzBMSEl1a1JrT2lhdG5Zc3dObUk2SjYzSGhoVVB0NDc2NFUwdG0tdE9PenVBSzFSSkxfczd3TXdOdXROa2dJTEpDNmctWjkxYXhVXzg1SXhDbFRUcWxmVUJHTzV3VVRrbzZGcGpkQTlWLTRQbnhXaFZ5Rnd0TDA1NGFJc3ZVNDZJYkNpQVZaY3YwbVZlOWJjZUZUN3o3MA?oc=5",
         "impacto": "Coincidencia temática directa (burbuja, bubble, neocloud) con la hipótesis HIP-15."
       }
     ],
@@ -790,6 +790,18 @@
     "totalSenales": 5,
     "senalesPro": [
       {
+        "titular": "After Microsoft’s big Copilot push, Satya Nadella wonders if AI “will actually leave people better off”",
+        "fuente": "Radar Agentes de Código, SWE-Bench y Personal Software (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ0R6MWROcnFyTGpwcjJlbGd2ZkpjYmlMM3JfQ2lBZzk5OWtfTnhSdS15dGJHbFpEcnVBT0dwSjkteWU2VldiOEsyTUhBVUdyTm5WbkM2S0paX1VFVHRPWndNQ2FBZWtVWVZkOGtDYVp0am9oZGRvNG5ud0luLUY5cGZHNWVWOWtYU1VHV2FjQ05MTjJnMFpDcHNtSjJjdnQ2aVR0dFNrMWtObE55RjQ3RHdqekx3ME54N21aR0llSHZSUVdWS3BxaFppdw?oc=5",
+        "impacto": "Coincidencia temática directa (copilot, personal software, swe-bench) con la hipótesis HIP-16."
+      },
+      {
+        "titular": "Garage: Open-Source 3D Miata Repair Guide Built With Claude Code and Three.js",
+        "fuente": "Radar Agentes de Código, SWE-Bench y Personal Software (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc0Z0ajVCX19NdVFsZFlockk0SmY2MlBqNWRXMFBaM2pjeTFfaXE3SE1FUUFpbE52RExMRjJoWm1UZDJZYzR6c04wUExpU3BieGItYnFFV3UzOXp6TTRLcDhQNTRITzdPRlJDbW80elRJNVQ1OTdPMmlpWEs5am5jd1VUSUdKdWpHQUFaWmx1RmlSYi16VXFwMzc4UFI3UTlFOWFqU1hFODJ6cjRWSUNudkJYUFY?oc=5",
+        "impacto": "Coincidencia temática directa (claude code, personal software, swe-bench) con la hipótesis HIP-16."
+      },
+      {
         "titular": "Claude Code is the best Windows power-user tool I've installed, and I barely write code",
         "fuente": "Radar Agentes de Código, SWE-Bench y Personal Software (Google News) (2026-12-27)",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOVcwaHNRSEFVLTBzbGFVVFNMaGRUWmpUYzFvckhVMkRUeEVnZndGdENreWx2X3BGc2pGbWRfZFlYOHpCV2VVLTVaRVA4TTFhTnljckFvb1NzeFRmcEpXRDdxa0pCUG8tWHphOE9RTHRSWHB0dmFYWVlhaXdpektrWFVGU0FrZXJsUDUwMzlBaEw4LWNoSVc3a0dSbnBEbEU2aTFHblJfRjcwRU1yRzRzRmUtdXAza0pH?oc=5",
@@ -806,18 +818,6 @@
         "fuente": "Radar Agentes de Código, SWE-Bench y Personal Software (Google News) (2026-12-27)",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeWU3a3kxdHpzWWktVGVrY2lDTkd2ZFYyUW5veFRpeFVzWWV0aVdMcE12Qk1CSmxLT2NzWm9Rd2ExSmp1OUdXQ1l4Q0hDUlJTMXJoQU9vTXBRNUZONDE5ZUNxNkI5Q2UzWkVERFpXcWZUemhSWkJ5djRaMDdkUHRRLTBsZUZfRHBpV0hzZGVTNzlXNTBsYjlXcExsMy1IXzdjRjhfVk11VTZRLXNGZXNpdWRlX0t6Sk1lbnVsWF93?oc=5",
         "impacto": "Coincidencia temática directa (claude code, personal software, saas) con la hipótesis HIP-16."
-      },
-      {
-        "titular": "Isle of Man Government Adds SharePoint and Copilot While Retaining Local Servers; Microsoft Reliance Questioned",
-        "fuente": "Radar Agentes de Código, SWE-Bench y Personal Software (Google News) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS0gxdFRndzhfbFRRemQxQlBRejg2dXFON21UZ0NIOERIYWxndlZDSk96bW9iczZCdWdmUVVJNXZXMWlRa0hlTkV3S3BFZWNZYXZyWmEwMU1tLXd0ZEtZekVkLUtWYWhDT0tMRjhvWnNaYXNnQmV6Z3JjYUF4Y1loZDJGWjRCRHg4QV9JSlp6ZDc5a0g4UFpqdGYtX0I4d2wwR3NVYWJkMzk3UXFiZjBNdDhSSUZwTWsyWXh3VjNvaFZCSXJRS2JtY1NuR1BhQ0d6cjJhUzRZNlczbE5wMW9OQ1R3?oc=5",
-        "impacto": "Coincidencia temática directa (copilot, personal software, swe-bench) con la hipótesis HIP-16."
-      },
-      {
-        "titular": "Anthropic is developing Playable pages for Claude",
-        "fuente": "TestingCatalog (Rastreo de Filtraciones, Pruebas A/B y Funciones Ocultas) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbXNRaEpUU19zMXlUSTgwdWVabkV2bmVzNU9yeGhxQkExbmczbHBwUmszN0M2VDdXSWZpYTZZbzhsWmczRFNTNGV3RGdlTWZHNmliZExYeHJkQ0hyc1VlR2FUc1l4SFNUeHBHdEhNOVhCbFQyTHhxWHBYZFNaeXRIZTBrTHlfQWF4?oc=5",
-        "impacto": "Acelera la generación instantánea de interfaces interactivas a medida en lugar de software tradicional."
       }
     ],
     "senalesContra": []
@@ -832,6 +832,12 @@
     "traccionScore": 98,
     "totalSenales": 5,
     "senalesPro": [
+      {
+        "titular": "What’s Next in Retail Tech for 2027: Architecting the 'Invisible AI' and Agentic Commerce Core Across APAC",
+        "fuente": "Radar Comercio Agéntico, Desintermediación y Protocolos de Compra (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQzMza0lBd1djN3JpbERNQ25naV9FRFlnU3VKRndrRXdaU19EdUxUeFFnOS1EcEh4MWtqMkpuTVRjNl9scjRwRmxHNEIxMmVadlFZWmtSM04ydUxmb1dxcGtjUFJTQzNvcVc2N0tXQVI0LUFVcF96WEUydXc0NVlKQUE1REpoc0dxWFZSXzZGS2ZnN1ZJRF9JdkhtQkIwLU9OQWVzekVzTzRRRzh4cjRMQWM5UjNZWmdVUVVhR1BPNmhVNHozT2U3bDNvMXNfaVlJdUVUb0NqWkdBLUFXdXc?oc=5",
+        "impacto": "Coincidencia temática directa (agentic commerce, comercio agéntico, desintermediación) con la hipótesis HIP-17."
+      },
       {
         "titular": "Zero-Click Hits the Balance Sheet: How AI Answers Are Rewriting Content Economics - K-EnterTech Hub",
         "fuente": "Radar Comercio Agéntico, Desintermediación y Protocolos de Compra (Google News) (2026-12-27)",
@@ -855,12 +861,6 @@
         "fuente": "Radar Comercio Agéntico, Desintermediación y Protocolos de Compra (Google News) (2026-12-24)",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRjRlNWlSelhyODNGTjhYWWdCb2MtcUNWelR0VFljaHI5R0ZrR2dNOGdGbHFHLXpta0I0ZzUydVJnRWhfM081Yndvb2M1TmJ2czBkUjFhd053TjlpVktkUkJlSDNFTkpLWTJnV21sM0ExQTFNY3N3ZEpYWVhPeVgxZWItbEtiaHZtR1pybg?oc=5",
         "impacto": "Coincidencia temática directa (comercio agéntico, ai overviews, desintermediación) con la hipótesis HIP-17."
-      },
-      {
-        "titular": "Google tests detailed ad summaries in AI Overviews",
-        "fuente": "Radar Comercio Agéntico, Desintermediación y Protocolos de Compra (Google News) (2026-12-24)",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOREVwQnp6VWhVd0dsN3pEejgwMkFuS0hGM1k4RVIwdGZoZGxCMkFramkzT2R1NE9Mak9YODhLbzNyLU1sSzBhek5rNWVYQjhiaGhxb1BkRllRQllkNDV4UldaZWZzeEIxWTJEeUdnT3pUWDZZUVNnZ3hDYzZ3N05XOWV3dTByVDgxWUdTT0FHcw?oc=5",
-        "impacto": "Coincidencia temática directa (comercio agéntico, ai overviews, desintermediación) con la hipótesis HIP-17."
       }
     ],
     "senalesContra": []
@@ -876,10 +876,22 @@
     "totalSenales": 7,
     "senalesPro": [
       {
+        "titular": "Insilico Medicine Leverages China Clinical Trial Infrastructure to Accelerate AI Drug Discovery",
+        "fuente": "Radar IA en Ciencia, Biología Molecular y Materiales (Google News) (2026-12-27)",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNHg2cFRxVm10Ulh2bG5HQnp1UXZnaXRJUEZmQVBzRVZRb3l4OHFwQ2JWRlFhSncyRjkyNzBhRVNQYjFyZ2xscFA3MlMxaklja3AyUlZYT01wYjZzVGdYZk1zY1lyeTNWLXl4MUZQSno1WjBQYlhLSThWZDVRQUoxbHUyTGtORUV5SUNhdS0wN2JaXzl2Z2tUOU5zcDR0cTV5a3pfMUtUUk0tNHVGM3FpY2Q5UkZ2Mjd0SFljQ1RiaUY?oc=5",
+        "impacto": "Coincidencia temática directa (drug discovery, materiales) con la hipótesis HIP-18."
+      },
+      {
         "titular": "AI drug discovery market seen reaching $6.9 billion by 2029",
         "fuente": "Radar IA en Ciencia, Biología Molecular y Materiales (Google News) (2026-12-26)",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SejhoM2g1TUxhZ1I1Y0x5N2YyekRqMGk1M0stWHNGam9zQjNzZVVENWhkNVpvc1MtQzNqaVdzUWhLSnVRMEpoTDcybHdqVEZ5QUNqRUJwWlltYzA?oc=5",
         "impacto": "Coincidencia temática directa (drug discovery, materiales) con la hipótesis HIP-18."
+      },
+      {
+        "titular": "Department of Health – Abu Dhabi and Isomorphic Labs Collaborate to Advance AI Drug Discovery Research",
+        "fuente": "Radar IA en Ciencia, Biología Molecular y Materiales (Google News) (2026-12-26)",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3FQZ2ZzZGdKbDJRZDlvTUZ6Y3dYcmhsQzA2Vng0cWR6bWZEOEUtRUlZYl9pbXg4RHJYeVRzal9lTjJ2SjNoaXMxVFdZNlVWaVVxYW5oeEwyOUlkNlhlbzdWRXZVcmIxam1SY2ZuYmtYcUZodlpFcFF1ZS1OM1czbEI1WnE2LV9SdVlZUDVQYXJmcTdtdmZtQi1pSVlZcVI0bHFUSkNNdw?oc=5",
+        "impacto": "Coincidencia temática directa (drug discovery) con la hipótesis HIP-18."
       },
       {
         "titular": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold?",
@@ -891,18 +903,6 @@
         "titular": "Behind the Claude Shutdown: Insilico Medicine Hits Record Low, AI Drug Discovery Valuation Logic Shifts",
         "fuente": "Radar IA en Ciencia, Biología Molecular y Materiales (Google News) (2026-12-25)",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlaHdRZVFoUnAwUWtjX1VsNThSRl9odkQwMC1sbmhWZVhvRGcwWEZRZ1hhbkdjSkYzWkxjSmpDNXNjQTdMcG5BclhQWXpXY2t2Zkl6TUE5eWk2YW5UNDFsSTZEck9ET0FlMlhGTzVhWFluVmZTZlE?oc=5",
-        "impacto": "Coincidencia temática directa (drug discovery, materiales) con la hipótesis HIP-18."
-      },
-      {
-        "titular": "Dong-A ST joins Lilly’s AI drug discovery network as Korean participation grows",
-        "fuente": "Radar IA en Ciencia, Biología Molecular y Materiales (Google News) (2026-12-24)",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TTkdRLVBrcVlxbmtha2FxQ2xBN2kxMDZuWmpVc2ttZWcwcFBFY1BFUlRJcnhicUZkMjZXd1VGV0lhLW9JZ05uUGQ2RWU1R20xa3NjSlBZQktkM0tubTRWQy1heG5INzktY2Y2bXRR0gFyQVVfeXFMUG03emRfMFN1R19TSVNybmk1c205TXE5elRUZ0JwZXRwNUV2OS12ZUZsMmN6UzRvaVRMdk1JRWNmOVBTQ3JBRHRMczhJeU1fZjN4dk5zdElwNUlsQnRHZ2lrZTdzWTVQR0pqdXhXaWNjSHp3?oc=5",
-        "impacto": "Coincidencia temática directa (drug discovery, materiales) con la hipótesis HIP-18."
-      },
-      {
-        "titular": "Korean drugmaker Dong-A ST joins Lilly AI drug discovery platform",
-        "fuente": "Radar IA en Ciencia, Biología Molecular y Materiales (Google News) (2026-12-24)",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVmRYTWxQd21IR093QUhDZ2tHM3FfSTlyMDJOQzhxTjBuRXVXdk9nMWdKVjN6a3piVkc4dTFnc21fcGJJSVVkU3BBeVFoNXdTMEJsd0ltUmZMWGkySFBhbndyWDNtdy1qMm9Za0Y4dzJyd1VsN1g4?oc=5",
         "impacto": "Coincidencia temática directa (drug discovery, materiales) con la hipótesis HIP-18."
       }
     ],
@@ -932,6 +932,18 @@
     "totalSenales": 6,
     "senalesPro": [
       {
+        "titular": "China Wants AI Companion Robots to Have an Emotional Kill Switch to Stop Human Dependency",
+        "fuente": "Radar Compañeros Virtuales, Apego Humano y Salud Mental (Google News) (2026-12-27)",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSHpOd2V4SWIwcHdqX0NIa2NGd3llbWlNR25yU0Y0NXlIZGNtaW1MYTRQcG9NNkp0ekR0Ym9fdlg1LWJqMDZRMkt5eEdiU2xTYWI2eDI3ZThvVXNvWUk4SjJmdmNnMjBZUEJBQzk5NHRGRWVQbzlDQVV0VzNGdlhGRU5nUmxlZw?oc=5",
+        "impacto": "Coincidencia temática directa (logística, fábrica) con la hipótesis HIP-19."
+      },
+      {
+        "titular": "Shenzhen's AI-powered tennis robots draw growing attention",
+        "fuente": "Global Times Tech (Geopolítica de IA, Semiconductores y Robótica de China) (2026-12-26)",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95OXoxNGpMb2wyWlJacFdQXy00dkpWM2o1ZHBKYl93cC1qcjRiYk1VdDg5UzNOblF4LVhyQkM0Q19Yeko1WXpjM2ktcmVibEZXcHZoamJKMF9Ob2VFaXNrN2NR?oc=5",
+        "impacto": "Coincidencia temática directa (logística, fábrica) con la hipótesis HIP-19."
+      },
+      {
         "titular": "MiniMax MoRA-World Pairs 33B Video-Diffusion Neural Simulator With Physics, Lifts Real-Robot Success From 18% to 66%",
         "fuente": "Labs Frontera Orientales (DeepSeek, Qwen, Kling, Seedance/ByteDance, Hailuo/MiniMax, Hunyuan) (2026-12-25)",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYkRVcmt3LVdxUUdQLU5ESEdGRjVmWkx2NXFLaUMwY0pweXk3NWlHTHNHWTdLQkFQcXVXR2NnU1g2Q1JBN29ZVnV2R2s1SmtQV1JibDRuandTZjlBd2R6c1F5MVI4VC0ycGtBT09GTkF2b2hNaE44aTktVWpzZUtoQVpQdWJNQXUwR3dLMGlPQnZXSk1DazJhQ1NYUFN5SFNCQXpj?oc=5",
@@ -948,18 +960,6 @@
         "fuente": "Axios AI & Tech (Primicias Geopolíticas, Seguridad y Filtraciones Washington) (2026-12-24)",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVptdWRZc1R3bVgyV0VMeFlxTHB4MDJsMFFLOEo1aERKb043UThXYVd3VGhxcFlZMGppQ1phR3E1NkVxcDh5aWpGQ2xpc1pPeE5yMEJtWDhhNG1RTFNEYkJSbnVDVWhMZG1ycHhRU2wxOWJtWjdtdGMxbzlVOTdQTTRxMGI1UQ?oc=5",
         "impacto": "Coincidencia temática directa (logística, fábrica) con la hipótesis HIP-19."
-      },
-      {
-        "titular": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
-        "fuente": "Xataka — Inteligencia Artificial y Tecnología (2026-12-23)",
-        "url": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
-        "impacto": "Coincidencia temática directa (fabrica) con la hipótesis HIP-19."
-      },
-      {
-        "titular": "Pony.ai, Uber and Verne Plan to Launch Robotaxi Service in Berlin in 2027",
-        "fuente": "Radar Robótica Humanoide y Vehículos Autónomos (Google News) (2026-12-23)",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTHpCampoVzZTN2ZfQlZvdmd0ckZtREJMUFA0VFpGbGFWWXJSNmFVb0VJaDdvTGFFNWswTjhFdE0zSzRrV3dnWm5MUThDcEpKa0thVmFYZ0taQ2NrSHdqWFRHZjcxVW1wdE4ybU1aMTdKNGNkQm9lcHhGQ0dKRmhxeHc5UnZJdkphTS1PaUtoYzl3cTRoaHZRNzBJS0wxRk1IOEE5QlZBQWg3QmlBZ1pDRjZueDZoTmJ6WTgzTVd2Y3c3eVp1M2tMMzB5MDNXQQ?oc=5",
-        "impacto": "Avance concreto hacia el despliegue comercial de flotas de vehículos autónomos en grandes ciudades europeas."
       }
     ],
     "senalesContra": [
@@ -1224,34 +1224,34 @@
     "totalSenales": 5,
     "senalesPro": [
       {
+        "titular": "Longsys Bringing Low-power, High-bandwidth Memory to Edge AI Devices",
+        "fuente": "Radar IA en Dispositivo, NPUs y Edge Computing (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaE5vTzY1bHBWSm1KZ3JTVGc0V1VLRFRyY2gtSE5YZm5jSGxxd0tkV2RFaFZSa25xQkpRRHhUcXEtV1JmbWJ1Vjl0cnhFMXJFakxEUHpWZjcybm1zeS1vc1ItRVhwS216SFdSTkhJbDMxc2lPaDF6RkplT3NtcVJyXzRDOUF5cFNtd21BNU9ER05TdFl3QTN3?oc=5",
+        "impacto": "Coincidencia temática directa (edge ai, npu, en dispositivo) con la hipótesis HIP-24."
+      },
+      {
+        "titular": "NVIDIA Enters the Arena of Cutting-Edge AI Models! Competing “Side-by-Side” with Its Largest Customer May Create New Opportunities for ASIC Manufacturers",
+        "fuente": "Radar IA en Dispositivo, NPUs y Edge Computing (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQjZtUU1OTHFRV3FmdWxhUVRXd092V3VYYk8tMFc4azBSOFI5VjFLOUdHQ0FpZWdoZnBlUUJha0gyRl9obW1sNTRkdVR6OVZEdFVPSTlLcmxaTGpGdWUxVUFTN0thT0h2SGh0VDR0SWxEZnk5S2ZtaldxMUJJakowdElHYlFqeVpNWnh3QXREYmVuMjJVdVpnYUZGRDQ2NTVQcUlHaFR3?oc=5",
+        "impacto": "Coincidencia temática directa (edge ai, npu, en dispositivo) con la hipótesis HIP-24."
+      },
+      {
+        "titular": "Axiomtek AIE901 Edge AI Mini PC Preview: Jetson Thor T5000, 128GB Shared Memory and 4x25GbE",
+        "fuente": "Radar IA en Dispositivo, NPUs y Edge Computing (Google News) (2026-12-28)",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNUtveHBSYU1Ra1BqZzlZMkZIRGhuYVZSUmVNelVqM29hX05UMExCcElaUUF3SUpseXNLVjcxS2F4TmNVcHZoZWxkb0dOSWg5SDRXM2N2dmFlRjJLQURDeEdkbGNROVozQThHcmRFbmNqTXhHamFsMjlnSHhkQ1VCdXZKY3haWjRxTk5BOU55NE0xTXMzNGpxc2JaTjJFMVlrX01zM041RC14ZmxaUmhKRDJ3YWRsaXhObTJUdzZ6M2gzOXNsdkE?oc=5",
+        "impacto": "Coincidencia temática directa (edge ai, npu, jetson thor) con la hipótesis HIP-24."
+      },
+      {
+        "titular": "Nvidia Targets Cutting-Edge AI Models, Announces Jensen Huang",
+        "fuente": "Radar IA en Dispositivo, NPUs y Edge Computing (Google News) (2026-12-27)",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjluY0FHYWFwVEExbjlfNEN5eHdiNzhvbkdCVmk4RXdEZ1VWMkV2NlFzczgtMWtPUTRDbUZ1NTBsaWFvU1cyZ2prSjEwOEFSUkR1VVFsS3o3a1VvLXZwcDFWaWFjcm5Ib1ZDOEpfRG5lVjlESk9POVM4c2VqR3o1azl6anl2cjEtWkFxeTNzSXk2cF82QlR1VA?oc=5",
+        "impacto": "Coincidencia temática directa (edge ai, npu, en dispositivo) con la hipótesis HIP-24."
+      },
+      {
         "titular": "mEinstein Details On-Device AI Capabilities Across Family, Finance, Health, Travel, and Daily Life",
         "fuente": "Radar IA en Dispositivo, NPUs y Edge Computing (Google News) (2026-12-26)",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWU0zREdCdE1zaTFidFBuRGxKMXlJdElBNjBDWUFRMTUtWVVwaGRkR0g1M09UUVdUWWpKQWVySWVMYUZOUmNxM0VEYmloLTBWRTBnTDNtSGk5TkdxM0VrRkRFMVllRXJWN2dMV0hMbDZzc2ZjRUdKZGs5V1BuejJkaWlSVW1CTVYweFpablo2WWVFc2t2NnVOV2pIOG1UQXdrOVZ6Ql9FNHBXVlFRcFRlWUI5Rmw5OWs?oc=5",
         "impacto": "Coincidencia temática directa (on-device, npu, en dispositivo) con la hipótesis HIP-24."
-      },
-      {
-        "titular": "Amlogic Edge AI Developer Portal",
-        "fuente": "Radar IA en Dispositivo, NPUs y Edge Computing (Google News) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13M0xEWHJrUE43cm9yd01vaUFnSVJlYmNSVFRWOVFac0ZQOFhZZWRIeTFucWE3dUNtaTBkdmQ0WWI4TGtSQ3UyOHNybW84UURkcTJ6YlNYQnRsemZaZ0hxQnJoakxlbzZSVFphdW5rV2hFU1Bk?oc=5",
-        "impacto": "Coincidencia temática directa (edge ai, npu, en dispositivo) con la hipótesis HIP-24."
-      },
-      {
-        "titular": "NPUs Prove To Be Crucial Additions When Paired With Snapdragon SoCs And Running Local AI Models; CPU Usage Reduced From 100% To 21% While Maintaining Token Speeds",
-        "fuente": "Radar IA en Dispositivo, NPUs y Edge Computing (Google News) (2026-12-26)",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyN0NvOE8tLW1GendTNE9kSUxRdEQ4Y3J2eDcxVERCbGludTc3WUJ2YnBZS3VEaTF6NGZLWlRLcHhlb1lvcGJuWWhYSkg0VjlndDBBQ19XcTdSdkxfVl9vVk11SUlKOV9YRWNRSENBajnSAXZBVV95cUxNUVNWRTNONm0yZ3h6UHMxS2I3N2drcVQySTEwNHRWanpzVXEyWDMxZnlKMWlMckRHU0FWY3hSZHF0MEozWkEwMVp0UlRqMkZZRXgxaTFwZXZlc2RtYUV3c1pWZGdlQ0FfVEprTzRvVWZNc0JEdVRR?oc=5",
-        "impacto": "Prueba cuantitativa del papel crítico de las NPUs para hacer usable y eficiente la IA local."
-      },
-      {
-        "titular": "mEinstein Highlights Shift Toward Personal Data Ownership While Advancing Investment Plans to Scale On-Device AI",
-        "fuente": "Radar IA en Dispositivo, NPUs y Edge Computing (Google News) (2026-12-25)",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQc3lmMWJfY3g3cDlFajk0amhPZFpBVmxkWGN0MkhwNHhGM3BqdzBlV2U3SWpldkVDbHFESEZkSUY0ak1vZ1NxOVg0eDdkSHBxVWZOUlp6bDVXNExwQjE2VlVjUFc5NlVzaGluVVd0bGRsQm96ME1WamU0VWF4TjdBOXV1UFZjUk54eDUzSV94M3ZCTVNyeFc4cThoRDN5T0VzemIwTDV5QUF3aVN6MnhvTkJtTkdGLTVrS0ptU0lPNzdDUThGNXVMRHY1NDdmTXdyZUVGanE2Z19iQmVlclJPbmcyX1JqRkEwWUE?oc=5",
-        "impacto": "Coincidencia temática directa (on-device, npu, en dispositivo) con la hipótesis HIP-24."
-      },
-      {
-        "titular": "Axiomtek previews NVIDIA Jetson Thor edge AI system with quad 25GbE",
-        "fuente": "Radar IA en Dispositivo, NPUs y Edge Computing (Google News) (2026-12-25)",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFhGQzVXd2ZheXUzY3R0UGNvd2p5ZEU3UlZRSHM2U3BONC1zUG5rbE1TUFdyRERWRlZTaU1kN1RjSTVyU1hOMlVwZmNqS0RCVlBJZ0tJZmctb2ZlUzMyNFZuREVhaFhWUTRtWHZrV2ltd1VtVGctdHRhaEVnQklLX2lNRm9VRk5tRlRiazYybTlGOWdFLXVF?oc=5",
-        "impacto": "Coincidencia temática directa (edge ai, npu, jetson thor) con la hipótesis HIP-24."
       }
     ],
     "senalesContra": []
