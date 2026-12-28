@@ -1,5 +1,5 @@
 {
-  "fechaGeneracion": "2026-12-28T11:42:38.633Z",
+  "fechaGeneracion": "2026-12-28T11:44:03.614Z",
   "fuentesConfig": {
     "ES": {
       "nombre": "España",
@@ -207,56 +207,51 @@
     }
   },
   "noticiasHoy": {
-    "fecha": "2026-12-27",
-    "timestamp": "2026-12-27 12:32:52",
+    "fecha": "2026-12-28",
+    "timestamp": "2026-12-28 11:41:58",
     "analisisEspana": {
-      "porcentaje_domestico": "75% Enfoque Doméstico",
+      "porcentaje_domestico": "42% Doméstico / 58% Exterior",
       "monotema": {
-        "titulo": "Agenda Fragmentada (Sin Monotema Hegemónico • 17% Máximo)",
-        "descripcion": "Dispersión informativa en las 6 cabeceras: la atención se reparte de forma dividida entre 'Elecciones y Pugna Institucional EE.UU.' (4 titulares) y 'Pp' (2 aperturas), sin un relato único unánime."
+        "titulo": "Agenda Fragmentada (Sin Monotema Hegemónico • 29% Máximo)",
+        "descripcion": "Dispersión informativa en las 6 cabeceras: la atención se reparte de forma dividida entre 'Guerra Ucrania / Rusia / Frente Oriental' (7 titulares) y 'Cuba' (4 aperturas), sin un relato único unánime."
       },
       "polarizacion": {
         "titulo": "Divergencia de Agenda: Foco Editorial Escindido",
-        "descripcion": "Fractura de selección de apertura: mientras la prensa progresista (El País, elDiario.es) vuelca su portada en 'Elecciones y Pugna Institucional EE.UU.' (2 de 8 titulares), las cabeceras conservadoras (El Mundo, ABC) priorizan 'Accidente Ferroviario / Red de Transporte' (1 aperturas), reflejando dos jerarquías informativas contrapuestas."
+        "descripcion": "Fractura de selección de apertura: mientras la prensa progresista (El País, elDiario.es) vuelca su portada en 'Guerra Ucrania / Rusia / Frente Oriental' (5 de 8 titulares), las cabeceras conservadoras (El Mundo, ABC) priorizan 'Cuba' (3 aperturas), reflejando dos jerarquías informativas contrapuestas."
       },
       "contraste": {
-        "titulo": "Eclipsamiento por Foco Local (75% Doméstico)",
-        "descripcion": "El predominio de la controversia política y social interna relega a un segundo plano acontecimientos internacionales de primer orden cubiertos en el resto del mundo, como Conflicto Oriente Medio (Gaza / Líbano) y Tecnología Disruptiva, IA y Biotecnología."
+        "titulo": "Agenda Dividida: 42% Doméstico / 58% Exterior",
+        "descripcion": "Pese al reparto equilibrado entre noticias nacionales e internacionales, el foco exterior se polariza en torno a EE.UU., omitiendo corrientes de fondo que marcan el día en otros continentes, como Tecnología Disruptiva, IA y Biotecnología y Política."
       }
     },
     "puntosCiegos": [
       {
         "id": "PC-01",
-        "titulo": "Conflicto Oriente Medio (Gaza / Líbano)",
-        "titular_noticia": "En el Líbano, Hezbolá anuncia la muerte de su líder militar, Bilal Abou Issa, en un bombardeo israelí al sur de Beirut; El este del país también afectado por huelgas.",
-        "impacto": "Asimetría informativa: Mientras 5 cabeceras internacionales en DE, FR, UK, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
+        "titulo": "Tecnología Disruptiva, IA y Biotecnología",
+        "titular_noticia": "Singapur se convierte en el primer país en acusar a Megaspeed en el escándalo de los chips de Nvidia",
+        "impacto": "Asimetría informativa: Mientras 3 cabeceras internacionales en CHINA, UK priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
         "bloques_afectados": [
-          "DE",
-          "FR",
-          "UK",
-          "US"
+          "CHINA",
+          "UK"
         ]
       },
       {
         "id": "PC-02",
-        "titulo": "Tecnología Disruptiva, IA y Biotecnología",
-        "titular_noticia": "Los robots llegan para aprovechar los conocimientos de los trabajadores de las fábricas europeas",
-        "impacto": "Asimetría informativa: Mientras 5 cabeceras internacionales en CHINA, EU, LATAM, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
+        "titulo": "Política",
+        "titular_noticia": "Ibrahim Mahama, mujeres que lideran, cocaína… ¿Qué ocupará los titulares en Ghana en 2026?",
+        "impacto": "Asimetría informativa: Mientras 3 cabeceras internacionales en AFRICA priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
         "bloques_afectados": [
-          "CHINA",
-          "EU",
-          "LATAM",
-          "US"
+          "AFRICA"
         ]
       },
       {
         "id": "PC-03",
-        "titulo": "África",
-        "titular_noticia": "Boko Haram mata a 56 soldados chadianos en medio de un aumento de la violencia yihadista",
-        "impacto": "Asimetría informativa: Mientras 4 cabeceras internacionales en AFRICA, UK priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
+        "titulo": "Crisis de Vivienda e Inmobiliario",
+        "titular_noticia": "Elecciones presidenciales de 2027: la conversión de Marine Le Pen a la jubilación financiada aún deja preguntas sin respuesta",
+        "impacto": "Asimetría informativa: Mientras 2 cabeceras internacionales en FR, US priorizan este hito, la prensa nacional en España le dedica cero menciones en portada.",
         "bloques_afectados": [
-          "AFRICA",
-          "UK"
+          "FR",
+          "US"
         ]
       }
     ],
@@ -270,67 +265,67 @@
             "perfil": "Centro-Izquierda / Generalista",
             "noticias": [
               {
-                "titulo": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
-                "url": "https://elpais.com/espana/elecciones-generales/2026-12-27/feijoo-pide-a-los-grupos-que-no-iran-a-consultas-con-el-rey-que-reconsideren-su-postura.html",
-                "resumen": "“Es compatible la discrepancia ideológica con el respeto”, advierte el líder del PP",
-                "fecha": "Sun, 27 Dec 2026 11:41:58 GMT",
-                "titulo_original": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
+                "titulo": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
+                "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+                "resumen": "El presidente estadounidense dice que el objetivo era eliminar un “programa de drones”, tilda la operación de “éxito absoluto” y afirma que no contempla más bombardeos por el momento. El régimen cubano responde: “Patria o muerte, venceremos”",
+                "fecha": "Mon, 28 Dec 2026 11:32:54 GMT",
+                "titulo_original": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
                 "tags": [
-                  "#EleccionesGenerales",
-                  "#GobiernoEspaña",
-                  "#CongresoDiputados",
-                  "#Senado"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
-                "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
-                "resumen": "El PP quiere llegar con nuevo presidente al Consejo Europeo de enero y busca un compromiso para cinco Presupuestos, pero Vox se resiste a fijar plazos y mantiene la incógnita sobre su entrada en el Gobierno",
-                "fecha": "Sun, 27 Dec 2026 04:30:01 GMT",
-                "titulo_original": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
-                "tags": [
-                  "#GobiernoEspaña",
-                  "#Pp",
-                  "#Vox",
-                  "#AlbertoNúñezFeijóo"
+                  "#Cuba",
+                  "#EstadosUnidos",
+                  "#AtaquesMilitares",
+                  "#Misiles"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Pp",
-                "coincidencias_count": 2
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
               },
               {
-                "titulo": "Objetivo: abundancia para la España de los 50 millones de habitantes",
-                "url": "https://elpais.com/eps/2026-12-27/objetivo-abundancia-para-la-espana-de-los-50-millones-de-habitantes.html",
-                "resumen": "España está vacía y apretada a la vez. Esa rareza es su mayor oportunidad. Bienvenidos a una utopía para el país que viene",
-                "fecha": "Sun, 27 Dec 2026 04:30:00 GMT",
-                "titulo_original": "Objetivo: abundancia para la España de los 50 millones de habitantes",
+                "titulo": "Ataque de EE UU a Cuba, en vivo | Díaz-Canel, presidente de Cuba: “Ha sido un ataque limitado, pero totalmente injustificado”",
+                "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+                "resumen": "EE UU ataca la isla para “eliminar su programa de drones y misiles” y asegura que no tiene previstas más ofensivas",
+                "fecha": "Mon, 28 Dec 2026 11:28:37 GMT",
+                "titulo_original": "Ataque de EE UU a Cuba, en vivo | Díaz-Canel, presidente de Cuba: “Ha sido un ataque limitado, pero totalmente injustificado”",
                 "tags": [
-                  "#Población",
-                  "#España",
-                  "#Ine",
-                  "#Sociedad"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "2026, el año en el que Rusia estiró las líneas rojas de Europa",
-                "url": "https://elpais.com/internacional/2026-12-27/2026-el-ano-en-el-que-rusia-estiro-las-lineas-rojas-de-europa.html",
-                "resumen": "La preocupación crece en el continente ante la posibilidad de que los ataques híbridos de Putin contra los países que prestan apoyo a Kiev deriven en algún momento en una escalada más allá de Ucrania",
-                "fecha": "Sun, 27 Dec 2026 04:45:01 GMT",
-                "titulo_original": "2026, el año en el que Rusia estiró las líneas rojas de Europa",
-                "tags": [
-                  "#UniónEuropea",
-                  "#Rusia",
-                  "#Ucrania",
+                  "#América",
+                  "#Latinoamérica",
+                  "#Cuba",
                   "#EstadosUnidos"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
+              },
+              {
+                "titulo": "Las imágenes del supuesto armamento y drones que EE UU dice haber destruido en el ataque en Cuba",
+                "url": "https://elpais.com/us/2026-12-28/las-imagenes-del-supuesto-armamento-y-drones-que-ee-uu-dice-haber-destruido-en-el-ataque-en-cuba.html",
+                "resumen": "Trump asegura que que ha lanzado el ataque para eliminar el programa de misiles y drones de La Habana",
+                "fecha": "Mon, 28 Dec 2026 09:01:40 GMT",
+                "titulo_original": "Las imágenes del supuesto armamento y drones que EE UU dice haber destruido en el ataque en Cuba",
+                "tags": [
+                  "#AtaqueEstadosUnidos",
+                  "#DonaldTrump",
+                  "#EstadosUnidos",
+                  "#Norteamérica"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
+              },
+              {
+                "titulo": "Un vecino graba el sonido de las explosiones durante el ataque de EE UU a Cuba: “Eso no son truenos, son bombas”",
+                "url": "https://elpais.com/internacional/2026-12-28/un-vecino-graba-el-sonido-de-las-explosiones-durante-el-ataque-de-ee-uu-a-cuba-eso-no-son-truenos-son-bombas.html",
+                "resumen": "Las imágenes, obtenidas desde una terraza de La Habana, han sido verificadas y distribuidas por la agencia Reuters",
+                "fecha": "Mon, 28 Dec 2026 11:25:08 GMT",
+                "titulo_original": "Un vecino graba el sonido de las explosiones durante el ataque de EE UU a Cuba: “Eso no son truenos, son bombas”",
+                "tags": [
+                  "#Cuba",
+                  "#EstadosUnidos",
+                  "#DonaldTrump",
+                  "#AtaquesMilitares"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Cuba",
                 "coincidencias_count": 4
               }
             ],
@@ -342,67 +337,63 @@
             "perfil": "Centro-Derecha / Generalista",
             "noticias": [
               {
-                "titulo": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
-                "url": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html",
-                "resumen": "El PSOE entra al choque as Leer",
-                "fecha": "Sun, 27 Dec 2026 12:06:39 +0100",
-                "titulo_original": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
+                "titulo": "Trump anuncia que el Ejército de Estados Unidos ha lanzado un \"ataque de precisión\" contra objetivos militares en Cuba",
+                "url": "https://www.elmundo.es/internacional/2026/12/28/6b320dcee9cf4ae5278b457a.html",
+                "resumen": "El presidente de EEUU dice haber eliminado el programa de drones y misiles del régimen y amenaza con un golpe \"mucho más potente\" si hay respuesta Leer",
+                "fecha": "Mon, 28 Dec 2026 11:29:20 +0100",
+                "titulo_original": "Trump anuncia que el Ejército de Estados Unidos ha lanzado un \"ataque de precisión\" contra objetivos militares en Cuba",
                 "tags": [
-                  "#Política",
-                  "#Pp",
-                  "#Psoe",
-                  "#FelipeVi"
+                  "#EstadosUnidos",
+                  "#Internacional",
+                  "#Cuba",
+                  "#América"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Accidente Ferroviario / Red de Transporte",
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
+              },
+              {
+                "titulo": "Miguel Díaz-Canel confirma un herido: \"Las fuerzas armadas revolucionarias están preparadas para el combate y listas para repeler cualquier agresión\"",
+                "url": "https://www.elmundo.es/internacional/2026/12/28/6b321f48fc6c83ea748b457e.html",
+                "resumen": "Para el Ministerio de Exteriores de la isla, la operación es un \"ataque inaceptable contra la soberanía y la integridad territorial de Cuba, así como contra los principios fundamentales de la paz y la seguridad internacionales\" Leer",
+                "fecha": "Mon, 28 Dec 2026 12:29:02 +0100",
+                "titulo_original": "Miguel Díaz-Canel confirma un herido: \"Las fuerzas armadas revolucionarias están preparadas para el combate y listas para repeler cualquier agresión\"",
+                "tags": [
+                  "#Cuba",
+                  "#EstadosUnidos"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Cuba",
                 "coincidencias_count": 4
               },
               {
-                "titulo": "El PSOE denuncia el \"paripé\" de la negociación de PP y Vox con una \"agenda ultra\" ya pactada: \"¿A qué juegan? ¿A ver si Abascal quiere o no quiere?\"",
-                "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/27/6b30f6d9fdddffd6628b4580.html",
-                "resumen": "Pilar Bernabé critica que Feijóo y Abascal estén jugando a \"repartirse los asientos\" ante las dudas de Vox sobre su entrada en el futuro gobierno Leer",
-                "fecha": "Sun, 27 Dec 2026 13:12:38 +0100",
-                "titulo_original": "El PSOE denuncia el \"paripé\" de la negociación de PP y Vox con una \"agenda ultra\" ya pactada: \"¿A qué juegan? ¿A ver si Abascal quiere o no quiere?\"",
+                "titulo": "Cuba: Que llegue el primero de enero",
+                "url": "https://www.elmundo.es/internacional/2026/12/28/6b30c234fc6c834b0b8b458c.html",
+                "resumen": "El encargado de negocios de la Embajada de EEUU en La Habana nos dijo a un grupo de exiliados en Madrid que la isla sería libre en 2026; ¿tendrá que pedirnos que sigamos esperando? Leer",
+                "fecha": "Mon, 28 Dec 2026 11:34:49 +0100",
+                "titulo_original": "Cuba: Que llegue el primero de enero",
                 "tags": [
-                  "#Psoe",
-                  "#PilarBernabé",
-                  "#Valencia",
-                  "#Pp"
+                  "#Cuba",
+                  "#Latinoamérica"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Pp",
-                "coincidencias_count": 2
+                "cluster_tema": "Cuba",
+                "coincidencias_count": 4
               },
               {
-                "titulo": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
-                "url": "https://www.elmundo.es/espana/2026/12/27/6b30fa3ae85eceba308b4577.html",
-                "resumen": "El grupo estará integrado por 12 senadores y será el tercero con mayor representación de la Cámara Alta Leer",
-                "fecha": "Sun, 27 Dec 2026 12:47:13 +0100",
-                "titulo_original": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
+                "titulo": "Así ha sido la operación limitada contra un adversario sin capacidad de respuesta: el cazabombardero F-35 y las 32 bombas que han sido suficientes",
+                "url": "https://www.elmundo.es/internacional/2026/12/28/6b324384fdddff54078b4597.html",
+                "resumen": "Queda más que a la vista el estado de depauperación de la Defensa cubana Leer",
+                "fecha": "Mon, 28 Dec 2026 12:26:46 +0100",
+                "titulo_original": "Así ha sido la operación limitada contra un adversario sin capacidad de respuesta: el cazabombardero F-35 y las 32 bombas que han sido suficientes",
                 "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
+                  "#Cuba",
+                  "#EstadosUnidos",
+                  "#PabloPardo"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 10
-              },
-              {
-                "titulo": "El insospechado poder de la confianza: por qué su desaparición tiene la culpa de todos nuestros problemas (y cómo podemos recuperarla)",
-                "url": "https://www.elmundo.es/papel/historias/2026/12/26/6b2be1cde9cf4a01358b457d.html",
-                "resumen": "Nuestros niveles de fe en el prójimo, en las instituciones y en nosotros mismos se han desplomado a niveles mínimos. Y la Historia alerta de que cuando la confianza cae, las sociedades se autodestruyen. ¿Cómo podemos recuperarla antes de que sea demasiado tarde? Leer",
-                "fecha": "Sun, 27 Dec 2026 02:48:38 +0100",
-                "titulo_original": "El insospechado poder de la confianza: por qué su desaparición tiene la culpa de todos nuestros problemas (y cómo podemos recuperarla)",
-                "tags": [
-                  "#Sociedad",
-                  "#Ensayo",
-                  "#Cultura",
-                  "#InteligenciaArtificial"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Cultura",
-                "coincidencias_count": 2
+                "cluster_tema": "Cuba",
+                "coincidencias_count": 4
               }
             ],
             "estado": "OK",
@@ -413,44 +404,56 @@
             "perfil": "Conservador / Tradicional",
             "noticias": [
               {
-                "titulo": "Muere la pianista Rosa Capilla tras ser asaltada en la calle el día de Navidad",
-                "url": "https://www.abc.es/espana/cataluna/muere-pianista-rosa-capilla-tras-asaltada-calle-20261227123306-nt.html",
-                "resumen": "La pianista Rosa Capilla falleció el sábado después de haber sido asaltada el día de Navidad en una calle de Vilasar de Mar (Barcelona), donde dos personas le realizaron un tirón por el que cayó al suelo y le provocó una conmoción. Capilla tenía 93 años y, según ha informado el a",
-                "fecha": "Sun, 27 Dec 2026 13:21:12 +0100",
-                "titulo_original": "Muere la pianista Rosa Capilla tras ser asaltada en la calle el día de Navidad",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "titulo": "La DGT pone fecha al fin de los patinetes sin certificado: no podrán circular desde el 22 de enero",
+                "url": "https://www.abc.es/motor/reportajes/dgt-pone-fecha-fin-patinetes-certificado-podran-20261228072703-nt.html",
+                "resumen": "La Dirección General de Tráfico (DGT) ha puesto en marcha la cuenta atrás definitiva para la regularización de los patinetes eléctricos y el resto de vehículos de movilidad personal (VMP) en España. El próximo 22 de enero de 2027 concluirá la moratoria que permitía circular a los",
+                "fecha": "Mon, 28 Dec 2026 12:39:36 +0100",
+                "titulo_original": "La DGT pone fecha al fin de los patinetes sin certificado: no podrán circular desde el 22 de enero",
+                "tags": [
+                  "#Sociedad",
+                  "#Manifestaciones",
+                  "#Protestas"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Manifestaciones y Protestas Sociales",
+                "coincidencias_count": 6
               },
               {
-                "titulo": "Predator: el caballo de Troya israelí se vuelve contra el Gobierno griego",
-                "url": "https://www.abc.es/internacional/predator-caballo-troya-israeli-vuelve-gobierno-griego-20261227014648-nt.html",
-                "resumen": "El periodista Thanasis Kukakis, especializado en reportajes económicos y financieros, llevaba tiempo tras la pista de unas presuntas irregularidades relacionadas con uno de los tramos del rescate financiero concedido a Grecia por la Unión Europea. Un día, comenzó a notar cambios ",
-                "fecha": "Sun, 27 Dec 2026 13:20:38 +0100",
-                "titulo_original": "Predator: el caballo de Troya israelí se vuelve contra el Gobierno griego",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "titulo": "El ataque, al detalle: cazas F-35, 32 bombas guiadas y cuatro almacenes destruidos sin resistencia",
+                "url": "https://www.abc.es/internacional/ataque-eeuu-sobre-cuba-cazas-f35-bombas-20261228111617-nt.html",
+                "resumen": "Estados Unidos ha vuelto a sacudir el tablero geopolítico con un «ataque de precisión» contra Cuba. Tras comenzar 2026 derribando al régimen chavista y golpear a mitad de año al de los ayatolás, Donald Trump parece dispuesto a cerrar el año apuntando al castrismo . El Ejército es",
+                "fecha": "Mon, 28 Dec 2026 12:38:06 +0100",
+                "titulo_original": "El ataque, al detalle: cazas F-35, 32 bombas guiadas y cuatro almacenes destruidos sin resistencia",
+                "tags": [
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 9
               },
               {
-                "titulo": "Serbia vota en unas presidenciales con los líderes del movimiento estudiantil como favoritos",
-                "url": "https://www.abc.es/internacional/serbia-vota-presidenciales-lideres-movimiento-universitario-favoritos-20261227105145-nt.html",
-                "resumen": "Serbia elige este domingo a su nuevo presidente en unos comicios que deberían confirmar el dominio de la Lista Estudiantil, mayoritaria en el Parlamento desde noviembre, en medio de las dudas y el impacto por la reciente explosión de una fábrica de armamento que dejó veinte muert",
-                "fecha": "Sun, 27 Dec 2026 13:18:44 +0100",
-                "titulo_original": "Serbia vota en unas presidenciales con los líderes del movimiento estudiantil como favoritos",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "titulo": "Estados Unidos publica las imágenes de los drones cubanos para justificar el ataque",
+                "url": "https://www.abc.es/internacional/gobierno-trump-publica-imagenes-drones-cubanos-justificar-20261228094409-nt.html",
+                "resumen": "El jefe del Pentágono, Pete Hegseth, aseguró que el «ataque de precisión» lanzado contra La Habana este lunes alcanzó un «astillero naval» y destruyó «armamento ofensivo» que representaba una amenaza para Estados Unidos. Junto a este comunicado, Hegseth ha publicado una serie de ",
+                "fecha": "Mon, 28 Dec 2026 12:37:35 +0100",
+                "titulo_original": "Estados Unidos publica las imágenes de los drones cubanos para justificar el ataque",
+                "tags": [
+                  "#Geopolítica",
+                  "#GuerraUcrania",
+                  "#Defensa"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
               },
               {
-                "titulo": "Feijóo insta a los grupos nacionalistas que se replanteen el plantón al Rey: «En realidad es mala educación»",
-                "url": "https://www.abc.es/espana/feijoo-insta-grupos-nacionalistas-replanteen-planton-rey-20261227130005-nt.html",
-                "resumen": "El líder del Partido Popular Alberto Núñez Feijóo ha pedido que «reconsideren su posición» a todos los grupos parlamentarios que no piensan asistir a la ronda de contactos iniciada por el Rey Felipe VI. El pasado jueves anunció que recibirá los días 28 y 29 de diciembre a los par",
-                "fecha": "Sun, 27 Dec 2026 13:17:45 +0100",
-                "titulo_original": "Feijóo insta a los grupos nacionalistas que se replanteen el plantón al Rey: «En realidad es mala educación»",
+                "titulo": "La Iglesia vuelve a abrir sus puertas a los miguelianos, disueltos por abusos en 2014",
+                "url": "https://www.abc.es/sociedad/iglesia-vuelve-abrir-puertas-miguelianos-disueltos-abusos-20261228021338-nt.html",
+                "resumen": "Los miguelianos pasaron de cantar en los templos a protagonizar la sección de sucesos de los telediarios. De contar con el respaldo de obispos y cardenales a verse envueltos en el escándalo por las denuncias de abusos sexuales, maltrato psicológico y apropiación de bienes contra ",
+                "fecha": "Mon, 28 Dec 2026 12:33:23 +0100",
+                "titulo_original": "La Iglesia vuelve a abrir sus puertas a los miguelianos, disueltos por abusos en 2014",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -465,68 +468,63 @@
             "perfil": "Izquierda Progresista / Digital",
             "noticias": [
               {
-                "titulo": "La ola de ciberataques desborda el \"escudo digital\" del Gobierno",
-                "url": "https://www.eldiario.es/tecnologia/ola-ciberataques-desborda-escudo-digital-gobierno_1_13757653.html",
-                "resumen": "Solo un tercio de los 3.260 millones anunciados iba a ciberseguridad, los grandes contratos de ciberdefensa militar no se adjudicaron hasta diciembre de 2025 y la ley que debía reforzar la protección de las empresas ni siquiera llegó al Congreso “Puede colapsar las defensas”: den",
-                "fecha": "Sat, 26 Dec 2026 20:29:35 +0000",
-                "titulo_original": "La ola de ciberataques desborda el \"escudo digital\" del Gobierno",
+                "titulo": "Estados Unidos ataca Cuba",
+                "url": "https://www.eldiario.es/internacional/eeuu-ataca-cuba_1_13761088.html",
+                "resumen": "Donad Trump amenazó en la noche del domingo a Cuba asegurando que contaba con un plan de fabricación de drones y misiles Trump eleva la amenaza sobre Cuba y dice que EEUU “tiene la oportunidad de liberar” la isla EEUU ha lanzado un ataque sobre Cuba. Tras unas últimas horas en la",
+                "fecha": "Mon, 28 Dec 2026 07:25:02 +0000",
+                "titulo_original": "Estados Unidos ataca Cuba",
                 "tags": [
-                  "#Ciberataques",
-                  "#Ciberseguridad",
-                  "#PedroSánchez",
-                  "#Gobierno"
+                  "#EstadosUnidos",
+                  "#Cuba",
+                  "#DonaldTrump",
+                  "#Geopolítica"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 10
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
               },
               {
-                "titulo": "Acceden al canal de Telegram oficial de la Ertzaintza y del Departamento de Seguridad para publicar una estafa",
-                "url": "https://www.eldiario.es/euskadi/acceden-canal-telegram-oficial-ertzaintza-departamento-seguridad-publicar-estafa-informatica_1_13760297.html",
-                "resumen": "Las fuentes consultadas explican que se ha borrado el mensaje al detectarlo y que se están analizando las circunstancias de lo sucedido para aclarar cómo se ha podido producir La Ertzaintza confirma la desaparición de los ocho agentes del grupo especializado en delitos viales, Et",
-                "fecha": "Sun, 27 Dec 2026 08:39:41 +0000",
-                "titulo_original": "Acceden al canal de Telegram oficial de la Ertzaintza y del Departamento de Seguridad para publicar una estafa",
+                "titulo": "Las imágenes de \"drones y misiles\" con las que Trump justifica el ataque a Cuba",
+                "url": "https://www.eldiario.es/internacional/imagenes-drones-misiles-trump-justifica-ataque-cuba_3_13761696.html",
+                "resumen": "Trump ha acusado a Cuba de estar fabricando misiles y drones para justificar el ataque militar sin contar con el respaldo del Congreso Estados Unidos ataca Cuba EN DIRECTO - Sigue el minuto a minuto y las reacciones al ataque Estados Unidos ha lanzado un ataque sobre Cuba este lu",
+                "fecha": "Mon, 28 Dec 2026 11:16:42 +0000",
+                "titulo_original": "Las imágenes de \"drones y misiles\" con las que Trump justifica el ataque a Cuba",
                 "tags": [
-                  "#Euskadi",
-                  "#Ertzaintza",
-                  "#BingenZupiria",
-                  "#Telegram"
+                  "#DonaldTrump",
+                  "#Cuba",
+                  "#Geopolítica",
+                  "#GuerraUcrania"
                 ],
+                "tema_repetido": true,
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
+              },
+              {
+                "titulo": "El ataque de EEUU a Cuba, en directo | Díaz Canel evita una \"escalada militar\" pero \"responderá con firmeza ante cualquier agresión\"",
+                "url": "https://www.eldiario.es/internacional/ataque-eeuu-cuba-directo-trump-amenaza-nuevas-agresiones-si-hay-respuesta-habana_133_13761118.html",
+                "resumen": "El presidente de Cuba, Miguel Díaz Canel, ha respondido este lunes al ataque que EEUU ha lanzado contra su país. Ha asegurado que es un ataque “limitado e injustificado”. Si bien, ha abogado por no “dar pretextos para una escalada militar”. El líder cubano asegura, sin embargo, q",
+                "fecha": "Mon, 28 Dec 2026 08:02:54 +0000",
+                "titulo_original": "El ataque de EEUU a Cuba, en directo | Díaz Canel evita una \"escalada militar\" pero \"responderá con firmeza ante cualquier agresión\"",
+                "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Del 'caso Begoña Gómez' al 'caso Peinado', un abuso judicial sin castigo",
-                "url": "https://www.eldiario.es/politica/caso-begona-gomez-caso-peinado-abuso-judicial-castigo_129_13759589.html",
-                "resumen": "El instructor de la causa contra la mujer del presidente imputó en falso a seis personas con vulneración de sus derechos. El sustituto del juez archivó poco antes de las elecciones el procedimiento contra el empresario en el que se basó la apertura de la investigación El juez arc",
-                "fecha": "Sat, 26 Dec 2026 20:29:35 +0000",
-                "titulo_original": "Del 'caso Begoña Gómez' al 'caso Peinado', un abuso judicial sin castigo",
+                "titulo": "¿Con qué derecho puede Estados Unidos atacar Cuba?",
+                "url": "https://www.eldiario.es/opinion/zona-critica/derecho-estados-unidos-atacar-cuba_129_13760829.html",
+                "resumen": "Trump no es una anomalía sino una exacerbación. En política internacional hace lo mismo que anteriores presidentes, pero yendo mucho más lejos, y con menos miramientos y ningún disimulo. Si Trump puede atacar Cuba sin que nadie se lo impida, con total impunidad y sin consecuencia",
+                "fecha": "Sun, 27 Dec 2026 20:56:54 +0000",
+                "titulo_original": "¿Con qué derecho puede Estados Unidos atacar Cuba?",
                 "tags": [
-                  "#JuanCarlosPeinado",
-                  "#Prevaricación",
-                  "#BegoñaGómez",
-                  "#PedroSánchez"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\"",
-                "url": "https://www.eldiario.es/politica/feijoo-cuestiona-haya-formaciones-no-acudan-consulta-felipe-vi-mala-educacion_1_13760609.html",
-                "resumen": "En su primer mensaje público desde el discurso de Navidad del rey, el líder del primer partido del Congreso y único candidato a la investidura ha pedido a soberanistas e independentistas que \"reconsideren su posición\" Abascal advierte de que PP y Vox pueden llegar a las consultas",
-                "fecha": "Sun, 27 Dec 2026 12:21:56 +0000",
-                "titulo_original": "Feijóo cuestiona que haya formaciones que no acudan a la consulta con Felipe VI: \"Es mala educación\"",
-                "tags": [
-                  "#AlbertoNúñezFeijóo",
-                  "#PpPartidoPopular",
-                  "#FelipeVi",
-                  "#MonarquíaEspañola"
+                  "#Cuba",
+                  "#EstadosUnidos",
+                  "#DonaldTrump",
+                  "#EEUU"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 10
+                "coincidencias_count": 9
               }
             ],
             "estado": "OK",
@@ -537,52 +535,53 @@
             "perfil": "Digital / Investigación",
             "noticias": [
               {
-                "titulo": "Feijóo tacha de \"mala educación\" el plantón de los independentistas al rey a un día de que comience la ronda de consultas",
-                "url": "https://www.elconfidencial.com/espana/2026-12-27/cayetana-alvarez-de-toledo-mesa-del-congreso-presidenta_4494428/",
-                "resumen": "ERC, Junts, EH Bildu, BNG y Adelante Andalucía declinan acudir a la Zarzuela. El líder del PP cierra las audiencias el martes, con los votos de Vox comprometidos y el acuerdo programático pendiente",
-                "fecha": "2026-12-27T11:41:00+01:00",
-                "titulo_original": "Feijóo tacha de \"mala educación\" el plantón de los independentistas al rey a un día de que comience la ronda de consultas",
+                "titulo": "El plato típico de la Alcarria conquense cuyo nombre da risa: de origen casero y con setas de chopo y jamón",
+                "url": "https://www.elconfidencial.com/espana/2026-12-28/el-plato-tipico-de-la-alcarria-conquense-cuyo-nombre-da-risa-de-origen-casero-y-con-setas-de-chopo-y-jamon_4494602/",
+                "resumen": "La receta ha vuelto a ponerse en valor gracias al libro Aromas y Sabores de nuestra infancia: Recetas con alma y corazón, un recetario de 90 páginas elaborado por 18 mujeres de la Asociación Virgen de la Paz",
+                "fecha": "2026-12-28T10:09:00+01:00",
+                "titulo_original": "El plato típico de la Alcarria conquense cuyo nombre da risa: de origen casero y con setas de chopo y jamón",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Muere un motorista de 32 años en Fuente Álamo (Murcia)",
-                "url": "https://www.elconfidencial.com/espana/2026-12-27/motorista-muere-accidente-trafico-murcia-1tna-1tps_4494404/",
-                "resumen": "Los sanitarios que se desplazaron en el lugar de los hechos no pudieron reanimarlo y se investigan las causas del suceso",
-                "fecha": "2026-12-27T11:29:00+01:00",
-                "titulo_original": "Muere un motorista de 32 años en Fuente Álamo (Murcia)",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Detenido un hombre en Teruel por captar a menores en redes con falsas ofertas de modelaje para obtener imágenes sexuales",
-                "url": "https://www.elconfidencial.com/espana/2026-12-27/detenido-teruel-corrupcion-menores-redes-sociales-1tna-1tps_4494394/",
-                "resumen": "El sospechoso contactaba con adolescentes mediante un perfil que simulaba representar a una firma de moda y les pedía material íntimo por canales privados",
-                "fecha": "2026-12-27T10:38:00+01:00",
-                "titulo_original": "Detenido un hombre en Teruel por captar a menores en redes con falsas ofertas de modelaje para obtener imágenes sexuales",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "EH Bildu, ERC y BNG se alían en el Senado y forman el tercer grupo más numeroso de la Cámara",
-                "url": "https://www.elconfidencial.com/espana/2026-12-27/erc-congreso-psoe-senado-frente-amplio_4494410/",
-                "resumen": "Las tres formaciones prometen una oposición \"firme, contundente y coordinada\" al Gobierno que negocian Feijóo y Abascal y alertan de una agenda \"recentralizadora\"",
-                "fecha": "2026-12-27T10:31:00+01:00",
-                "titulo_original": "EH Bildu, ERC y BNG se alían en el Senado y forman el tercer grupo más numeroso de la Cámara",
+                "titulo": "Desarticulado un grupo criminal dedicado al robo y venta de cableado ferroviario de Barcelona",
+                "url": "https://www.elconfidencial.com/espana/2026-12-28/detenidos-robo-cable-cobre-ferroviario-1tna-1tps_4494700/",
+                "resumen": "La investigación destapa un entramado con acceso interno y ventas clandestinas tras recuperar más de 400 kilos en Benicarló",
+                "fecha": "2026-12-28T09:30:00+01:00",
+                "titulo_original": "Desarticulado un grupo criminal dedicado al robo y venta de cableado ferroviario de Barcelona",
                 "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
+                  "#Transporte",
+                  "#Ferrocarril",
+                  "#Accidente",
+                  "#Infraestructuras"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 10
+                "cluster_tema": "Accidente Ferroviario / Red de Transporte",
+                "coincidencias_count": 4
+              },
+              {
+                "titulo": "Un incendio en un aparcamiento de Lorca afecta a 22 vehículos esta madrugada",
+                "url": "https://www.elconfidencial.com/espana/2026-12-28/incendio-aparcamiento-lorca-vehiculos-1tna-1tps_4494702/",
+                "resumen": "Las llamas se propagaron durante la madrugada y dejaron doce turismos dañados y otros diez perjudicados por el calor, sin causar heridos",
+                "fecha": "2026-12-28T09:30:00+01:00",
+                "titulo_original": "Un incendio en un aparcamiento de Lorca afecta a 22 vehículos esta madrugada",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Detenido por seis robos a personas mayores en dos horas en un mercadillo en Callosa de Segura",
+                "url": "https://www.elconfidencial.com/espana/2026-12-28/guardia-civil-detiene-hurtos-mercadillo-1tna-1tps_4494699/",
+                "resumen": "Las afectadas, de entre 72 y 82 años, fueron seguidas entre los puestos y despojadas de sus monederos en apenas 105 minutos",
+                "fecha": "2026-12-28T09:29:00+01:00",
+                "titulo_original": "Detenido por seis robos a personas mayores en dos horas en un mercadillo en Callosa de Segura",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -669,56 +668,59 @@
             "perfil": "Centro-Izquierda / Referencia",
             "noticias": [
               {
-                "titulo": "Amenaza rusa: visualice cómo Europa está fortificando sus fronteras en el Este",
-                "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/27/menace-russe-visualisez-comment-l-europe-fortifie-ses-frontieres-a-l-est_6825593_4355770.html",
-                "resumen": "En la frontera de Rusia y Bielorrusia, las vallas y alambres de púas históricamente erigidos para bloquear a los inmigrantes ahora se convierten en zanjas antitanques y obstáculos destinados a frenar una posible ofensiva rusa.",
-                "fecha": "Sun, 27 Dec 2026 05:30:10 +0100",
-                "titulo_original": "Menace russe : visualisez comment l’Europe fortifie ses frontières à l’Est",
-                "tags": [
-                  "#Geopolítica",
-                  "#GuerraUcrania",
-                  "#Defensa"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 4
-              },
-              {
-                "titulo": "En el Líbano, Hezbolá anuncia la muerte de su líder militar, Bilal Abou Issa, en un bombardeo israelí al sur de Beirut; El este del país también afectado por huelgas.",
-                "url": "https://www.lemonde.fr/international/article/2026/12/27/liban-le-hezbollah-confirme-la-mort-de-son-chef-militaire-dans-une-frappe-d-israel-au-sud-de-beyrouth_6825664_3210.html",
-                "resumen": "El movimiento islamista afirmó que Bilal Abou Issa, de 55 años, se unió a sus filas a mediados de los años 1980 y asumió el mando militar en 2025.",
-                "fecha": "Sun, 27 Dec 2026 06:02:32 +0100",
-                "titulo_original": "Au Liban, le Hezbollah annonce la mort de son chef militaire, Bilal Abou Issa, dans un bombardement d’Israël au sud de Beyrouth ; l’est du pays également touché par des frappes",
-                "tags": [
-                  "#OrienteMedio",
-                  "#Geopolítica",
-                  "#Seguridad"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
-              },
-              {
-                "titulo": "En Gabón, tres años después del golpe de Estado, las esperanzas de un cambio de sistema fracasan",
-                "url": "https://www.lemonde.fr/afrique/article/2026/12/27/au-gabon-trois-ans-apres-le-coup-d-etat-les-espoirs-decus-d-un-changement-de-systeme_6825872_3212.html",
-                "resumen": "El presidente gabonés, Brice Oligui Nguema, puso fin a cincuenta y seis años de gobierno de la familia Bongo con un golpe de Estado en 2023. Desde entonces, ha reprimido a la modesta oposición que todavía se le resiste y amordaza a la prensa.",
-                "fecha": "Sun, 27 Dec 2026 12:00:27 +0100",
-                "titulo_original": "Au Gabon, trois ans après le coup d’Etat, les espoirs déçus d’un changement de système",
+                "titulo": "EN VIVO, Cuba: El presidente Miguel Díaz-Canel dice que el ataque estadounidense dejó “un herido” y que el ejército está “en alerta máxima”",
+                "url": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-le-president-miguel-diaz-canel-affirme-que-l-attaque-americaine-a-fait-un-blesse-et-que-l-armee-est-en-etat-d-alerte-maximale_6826037_3210.html",
+                "resumen": "Durante la noche del domingo al lunes, el ejército estadounidense destruyó una instalación militar y un astillero, según el presidente estadounidense, que amenaza a Cuba con un \"ataque mucho más potente\" en caso de respuesta.",
+                "fecha": "Mon, 28 Dec 2026 12:35:18 +0100",
+                "titulo_original": "EN DIRECT, Cuba : le président Miguel Diaz-Canel affirme que l’attaque américaine a fait « un blessé » et que l’armée est « en état d’alerte maximale »",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "El BHV, los emblemáticos grandes almacenes parisinos, vive sus últimas horas, tras 170 años de historia",
-                "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-vit-ses-dernieres-heures-apres-170-ans-d-histoire_6825863_3234.html",
-                "resumen": "El establecimiento parisino, heredero del Bazar de l'Hôtel de Ville, fundado en 1856 en el 52 de la rue de Rivoli, en París, y del BHV Parly 2, situado en Yvelines, cerrará definitivamente sus puertas el domingo a las 19 horas.",
-                "fecha": "Sun, 27 Dec 2026 10:56:13 +0100",
-                "titulo_original": "Le BHV, emblématique grand magasin parisien, vit ses dernières heures, après 170 ans d’histoire",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "titulo": "Elecciones presidenciales de 2027: la conversión de Marine Le Pen a la jubilación financiada aún deja preguntas sin respuesta",
+                "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
+                "resumen": "El proyecto llevado a cabo por la Asamblea Nacional para completar el sistema de reparto preocupa a los profesionales de la vivienda y de la formación profesional, cuyos fondos se utilizarán.",
+                "fecha": "Mon, 28 Dec 2026 05:00:03 +0100",
+                "titulo_original": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+                "tags": [
+                  "#Vivienda",
+                  "#Economía"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Crisis de Vivienda e Inmobiliario",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Al atacar a Hezbollah, Israel se invita al corazón de la crisis política libanesa",
+                "url": "https://www.lemonde.fr/international/article/2026/12/28/en-frappant-le-hezbollah-israel-s-invite-au-c-ur-de-la-crise-libanaise_6826041_3210.html",
+                "resumen": "El ataque lanzado por el Estado hebreo el sábado 26 de diciembre, que mató a Mohammed Ali Charaf, el líder militar de Hezbollah, no lejos de Beirut, se produce cuando el partido milicia chiita aumenta la presión sobre el gobierno libanés e intensifica su movimiento de protesta.",
+                "fecha": "Mon, 28 Dec 2026 09:23:09 +0100",
+                "titulo_original": "En frappant le Hezbollah, Israël s’invite au cœur de la crise politique libanaise",
+                "tags": [
+                  "#Sociedad",
+                  "#Manifestaciones",
+                  "#Protestas"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Manifestaciones y Protestas Sociales",
+                "coincidencias_count": 6
+              },
+              {
+                "titulo": "Diez años después de la onda expansiva de los vídeos filmados en los mataderos por L214: “Tuvimos una movilización excepcional, pero, una vez que la emoción del público disminuyó, ya no siguió”",
+                "url": "https://www.lemonde.fr/planete/article/2026/12/28/dix-ans-apres-l-onde-de-choc-des-videos-tournees-en-abattoirs-par-l214-on-avait-une-mobilisation-exceptionnelle-mais-une-fois-l-emotion-publique-retombee-ca-n-a-plus-suivi_6826026_3244.html",
+                "resumen": "En 2015 y 2016, una serie de investigaciones de la asociación provocaron una rara movilización política sobre las condiciones del sacrificio de animales. Si se implementa más la videovigilancia, el deseo de imponer transparencia ha disminuido.",
+                "fecha": "Mon, 28 Dec 2026 06:00:09 +0100",
+                "titulo_original": "Dix ans après l’onde de choc des vidéos tournées en abattoirs par L214 : « On avait une mobilisation exceptionnelle, mais, une fois l’émotion publique retombée, ça n’a plus suivi »",
+                "tags": [
+                  "#Sociedad",
+                  "#Manifestaciones",
+                  "#Protestas"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Manifestaciones y Protestas Sociales",
+                "coincidencias_count": 6
               }
             ],
             "estado": "OK",
@@ -729,24 +731,11 @@
             "perfil": "Conservador / Tradicional",
             "noticias": [
               {
-                "titulo": "Michel Onfray frente a David Lisnard: \"¿Necesitamos un anarquista o un liberal para salvar Francia?\"",
-                "url": "https://www.lefigaro.fr/vox/politique/michel-onfray-face-a-david-lisnard-faut-il-un-anarchiste-ou-un-liberal-pour-sauver-la-france-20260416",
-                "resumen": "GRAN ENTREVISTA - El filósofo y el candidato a las elecciones presidenciales no se ponen de acuerdo sobre la cuestión del liberalismo. Si el primero rechaza una ideología que asimila al “laisser-faire”, el segundo la ve como un proyecto político basado en la libertad.",
-                "fecha": "Fri, 18 Dec 2026 17:24:32 +0100",
-                "titulo_original": "Michel Onfray face à David Lisnard : «Faut-il un anarchiste ou un libéral pour sauver la France ?»",
-                "tags": [
-                  "#PolíticaVox"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "En Meurthe-et-Moselle, Joy, de 15 años, todavía no aparece por ningún lado, la pista accidental “privilegiada”, el canal se irá “vaciando gradualmente”",
-                "url": "https://www.lefigaro.fr/faits-divers/en-meurthe-et-moselle-joy-15-ans-est-toujours-introuvable-la-piste-accidentelle-privilegiee-20261227",
-                "resumen": "La joven había abandonado la casa familiar en Bauzemont, un pueblo de 150 habitantes situado a unos cuarenta kilómetros de Nancy, hacia las 3 de la madrugada del 24 de diciembre.",
-                "fecha": "Sun, 27 Dec 2026 13:05:32 +0100",
-                "titulo_original": "En Meurthe-et-Moselle, Joy, 15 ans, est toujours introuvable, la piste accidentelle «privilégiée», le canal va être «vidé progressivement»",
+                "titulo": "Desaparición de Joy Valentin en Meurthe-et-Moselle: un cuerpo descubierto en el canal",
+                "url": "https://www.lefigaro.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle-un-corps-decouvert-dans-le-canal-20261228",
+                "resumen": "La joven de 15 años está desaparecida desde Nochebuena. Por motivos desconocidos, salió de su casa en mitad de la noche. Desde entonces se han movilizado importantes recursos de investigación.",
+                "fecha": "Mon, 28 Dec 2026 12:40:29 +0100",
+                "titulo_original": "Disparition de Joy Valentin en Meurthe-et-Moselle : un corps découvert dans le canal",
                 "tags": [
                   "#HechosVarios"
                 ],
@@ -755,30 +744,46 @@
                 "coincidencias_count": 0
               },
               {
-                "titulo": "La lista de 100 cuadros para ver una vez en la vida, según expertos del mundo del arte",
-                "url": "https://www.lefigaro.fr/culture/les-100-peintures-a-voir-une-fois-dans-sa-vie-selon-les-experts-du-monde-de-l-art-20260926",
-                "resumen": "EXCLUSIVO - Desde el Louvre hasta el Petit Palais, pasando por Christie's o Drouot, unos sesenta conservadores de museos, subastadores y galeristas han votado por las pinturas y los frescos que consideran imprescindibles. Aquí está su selección.",
-                "fecha": "Tue, 15 Dec 2026 16:21:45 +0100",
-                "titulo_original": "Le palmarès des 100 peintures à voir une fois dans sa vie, selon les experts du monde de l’art",
+                "titulo": "“Todo el mundo está muy preocupado”: ​​en Meurthe-et-Moselle, el pueblo de Bauzemont suspendido tras la desaparición de Joy, de 15 años",
+                "url": "https://www.lefigaro.fr/faits-divers/tout-le-monde-est-tres-inquiet-en-meurthe-et-moselle-le-village-de-bauzemont-suspendu-a-la-disparition-de-joy-15-ans-20261227",
+                "resumen": "INFORME - El adolescente salió de la casa familiar la noche del 23 al 24 de diciembre y no ha sido encontrado desde entonces. Su scooter y su teléfono fueron descubiertos en el canal, que debe ser vaciado gradualmente para realizar investigaciones.",
+                "fecha": "Sun, 27 Dec 2026 17:57:39 +0100",
+                "titulo_original": "«Tout le monde est très inquiet»: en Meurthe-et-Moselle, le village de Bauzemont suspendu à la disparition de Joy, 15 ans",
                 "tags": [
-                  "#Cultura"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Cultura",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Charles de Gaulle: la casa del general en Colombey clasificada como monumento histórico",
-                "url": "https://www.lefigaro.fr/culture/patrimoine/charles-de-gaulle-la-maison-du-general-a-colombey-classee-monument-historique-20261227",
-                "resumen": "La finca Boisserie, en Alto Marne, era hasta ahora objeto de negociaciones con vistas a su compra por parte del Estado o del departamento.",
-                "fecha": "Sun, 27 Dec 2026 12:28:41 +0100",
-                "titulo_original": "Charles de Gaulle : la maison du général à Colombey classée monument historique",
-                "tags": [
-                  "#Herencia"
+                  "#HechosVarios"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
+              },
+              {
+                "titulo": "Desaparición de Joy en Meurthe-et-Moselle: los buzos reanudan la búsqueda",
+                "url": "https://www.lefigaro.fr/faits-divers/disparition-de-joy-en-meurthe-et-moselle-reprise-des-recherches-par-les-plongeurs-20261228",
+                "resumen": "La gendarmería precisó que la brigada fluvial de Metz, equipada con un barco, un sonar sumergido y buzos, iba a sondear nuevamente las aguas. Los investigadores también planean utilizar un dron.",
+                "fecha": "Mon, 28 Dec 2026 11:52:05 +0100",
+                "titulo_original": "Disparition de Joy en Meurthe-et-Moselle: reprise des recherches par les plongeurs",
+                "tags": [
+                  "#HechosVarios"
+                ],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "300 aviones iraníes y rusos, la base naval de Guantánamo como objetivo: ¿qué sabemos del “programa de drones” cubano atacado por Estados Unidos?",
+                "url": "https://www.lefigaro.fr/international/300-appareils-iraniens-et-russes-la-base-navale-de-guantanamo-pour-cible-que-sait-on-du-programme-de-drones-cubain-frappe-par-les-etats-unis-20261228",
+                "resumen": "Donald Trump anunció el lunes que Estados Unidos había lanzado un ataque de “precisión” contra una instalación militar en Cuba, donde Washington presiona para que el gobierno abandone el poder.",
+                "fecha": "Mon, 28 Dec 2026 12:09:24 +0100",
+                "titulo_original": "300 appareils iraniens et russes, la base navale de Guantánamo pour cible : que sait-on du «programme de drones» cubain frappé par les États-Unis ?",
+                "tags": [
+                  "#Internacional",
+                  "#Geopolítica",
+                  "#GuerraUcrania",
+                  "#Defensa"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
               }
             ],
             "estado": "OK",
@@ -789,62 +794,56 @@
             "perfil": "Internacional / Geopolítico",
             "noticias": [
               {
-                "titulo": "¿Retórica, mayor presión o intervención?: las opciones de Trump frente a Cuba",
-                "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-ret%C3%B3rica-mayor-presi%C3%B3n-o-intervenci%C3%B3n-las-opciones-de-trump-frente-a-cuba",
-                "resumen": "La presión de Estados Unidos hacia Cuba ya no es solamente discursiva, sino que se ha traducido también en ejercicios militares en el Caribe y la imagen de un buque de guerra en las costas cubanas. Múltiples reportes alertan de una inminente operación militar en la isla por parte",
-                "fecha": "Sun, 27 Dec 2026 01:35:18 GMT",
-                "titulo_original": "¿Retórica, mayor presión o intervención?: las opciones de Trump frente a Cuba",
-                "tags": [
-                  "#AméricaLatina",
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 10
-              },
-              {
-                "titulo": "Serbia vota en unas presidenciales marcadas por el impulso estudiantil",
-                "url": "https://www.france24.com/es/video/20261227-serbia-vota-en-unas-presidenciales-marcadas-por-el-impulso-estudiantil",
-                "resumen": "Se espera que más de seis millones de serbios acudan a las urnas el 27 de diciembre para unas elecciones presidenciales ensombrecidas por una explosión en una fábrica de armas que dejó al menos 20 muertos hace apenas unas semanas. El favorito, Radomir Saičić, candidato de la List",
-                "fecha": "Sun, 27 Dec 2026 01:31:39 GMT",
-                "titulo_original": "Serbia vota en unas presidenciales marcadas por el impulso estudiantil",
+                "titulo": "En vivo: Díaz-Canel afirma que el ataque estadounidense fue \"limitado\", dejó un herido y provocó un pequeño incendio en Cuba",
+                "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
+                "resumen": "",
+                "fecha": "Mon, 28 Dec 2026 11:27:05 GMT",
+                "titulo_original": "En vivo: Díaz-Canel afirma que el ataque estadounidense fue \"limitado\", dejó un herido y provocó un pequeño incendio en Cuba",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Israel ataca al jefe del Estado Mayor de Hezbolá cerca de Beirut",
-                "url": "https://www.france24.com/es/video/20261227-israel-ataca-al-jefe-del-estado-mayor-de-hezbol%C3%A1-cerca-de-beirut",
-                "resumen": "Una fuente del Ejército de Israel señaló este 26 de diciembre que el jefe del Estado Mayor de Hezbolá, Bilal Abu Issa, fue el objetivo de un bombardeo israelí en la zona del Monte Líbano, al sur de Beirut. Se trata del tercer jefe militar del grupo que Israel ataca desde el comie",
-                "fecha": "Sun, 27 Dec 2026 01:29:30 GMT",
-                "titulo_original": "Israel ataca al jefe del Estado Mayor de Hezbolá cerca de Beirut",
+                "titulo": "Así fue como Donald Trump anunció el \"ataque de precisión\" contra Cuba",
+                "url": "https://www.france24.com/es/video/20261228-as%C3%AD-fue-como-donald-trump-anunci%C3%B3-el-ataque-de-precisi%C3%B3n-contra-cuba",
+                "resumen": "Donald Trump anunció en la madrugada de este lunes 28 de diciembre que, bajo su orden, las Fuerzas Armadas de Estados Unidos y el Comando Sur lanzaron un ataque de precisión contra Cuba \"para eliminar su programa ofensivo de drones y misiles, que es de gran envergadura\". El ataqu",
+                "fecha": "Mon, 28 Dec 2026 10:52:42 GMT",
+                "titulo_original": "Así fue como Donald Trump anunció el \"ataque de precisión\" contra Cuba",
                 "tags": [
-                  "#OrienteMedio",
                   "#Geopolítica",
-                  "#Seguridad"
+                  "#GuerraUcrania",
+                  "#Defensa"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
               },
               {
-                "titulo": "En imágenes: muerte y devastación por las lluvias en Esmeraldas, norte de Ecuador",
-                "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-en-im%C3%A1genes-muerte-y-devastaci%C3%B3n-por-las-lluvias-en-esmeraldas-norte-de-ecuador",
-                "resumen": "Al menos 17 personas murieron en un deslizamiento de tierra provocado por las fuertes lluvias en Esmeraldas, norte de Ecuador, mientras el país intenta reducir el impacto del fenómeno meteorológico de El Niño. A ello se suman las denuncias de un derrame de petróleo en el río Teao",
-                "fecha": "Sun, 27 Dec 2026 01:06:39 GMT",
-                "titulo_original": "En imágenes: muerte y devastación por las lluvias en Esmeraldas, norte de Ecuador",
+                "titulo": "Las autoridades de La Habana piden alejarse de la zona atacada y descartan riesgos para la población",
+                "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-en-directo-trump-lanza-un-ataque-de-precisi%C3%B3n-contra-cuba",
+                "resumen": "",
+                "fecha": "Mon, 28 Dec 2026 09:57:05 GMT",
+                "titulo_original": "Las autoridades de La Habana piden alejarse de la zona atacada y descartan riesgos para la población",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Reportan explosiones en La Habana tras anuncio de \"ataque de precisión\" de EE. UU.",
+                "url": "https://www.france24.com/es/video/20261228-reportan-explosiones-en-la-habana-tras-anuncio-de-ataque-de-precisi%C3%B3n-de-ee-uu",
+                "resumen": "🇨🇺🇺🇸 Donald Trump anunció en la madrugada de este lunes 28 de diciembre que, bajo su orden, las Fuerzas Armadas de Estados Unidos y el Comando Sur lanzaron un ataque de precisión contra Cuba \"para eliminar su programa ofensivo de drones y misiles, que es de gran envergadura\". Los",
+                "fecha": "Mon, 28 Dec 2026 09:16:31 GMT",
+                "titulo_original": "Reportan explosiones en La Habana tras anuncio de \"ataque de precisión\" de EE. UU.",
                 "tags": [
-                  "#AméricaLatina",
-                  "#Minería",
-                  "#Energía",
-                  "#Recursos"
+                  "#Geopolítica",
+                  "#GuerraUcrania",
+                  "#Defensa"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Soberanía de Recursos, Minería y Energía",
-                "coincidencias_count": 2
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
               }
             ],
             "estado": "OK",
@@ -861,54 +860,11 @@
             "perfil": "Internacional / Público",
             "noticias": [
               {
-                "titulo": "Cápsulas de café sin plástico: ¿realmente mejores para el medio ambiente?",
-                "url": "https://www.dw.com/de/kaffeekapseln-ohne-plastik-wirklich-besser-für-die-umwelt/a-80279326?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "Cada vez más fabricantes de café están reemplazando las cápsulas de plástico por alternativas biodegradables. Pero el embalaje sólo representa alrededor del diez por ciento de la huella de carbono del café. La mayor parte se crea de antemano.",
-                "fecha": "Sun, 27 Dec 2026 11:39:00 GMT",
-                "titulo_original": "Kaffeekapseln ohne Plastik: Wirklich besser für die Umwelt?",
-                "tags": [
-                  "#Ambiente"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Nuevamente disturbios en las protestas antigubernamentales en Israel",
-                "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "En Israel, volvieron a estallar disturbios durante las manifestaciones contra el gobierno del primer ministro Eisenkot. El ex primer ministro Netanyahu reiteró que las protestas continuarían hasta que el gobierno fuera derrocado.",
-                "fecha": "Sun, 27 Dec 2026 10:59:00 GMT",
-                "titulo_original": "Wieder Krawalle bei Protesten gegen Regierung in Israel",
-                "tags": [
-                  "#Sociedad",
-                  "#Manifestaciones",
-                  "#Protestas"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 3
-              },
-              {
-                "titulo": "Israel mata a un alto comandante de Hezbolá en el Líbano",
-                "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "Desde el alto el fuego en junio, Israel no había atacado un objetivo tan cerca de la capital libanesa, Beirut. Apenas un día después del asesinato de un comandante de Hezbolá, el Líbano informa de otro ataque aéreo.",
-                "fecha": "Sun, 27 Dec 2026 09:24:00 GMT",
-                "titulo_original": "Israel tötet ranghohen Hisbollah-Kommandeur im Libanon",
-                "tags": [
-                  "#OrienteMedio",
-                  "#Geopolítica",
-                  "#Seguridad"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
-              },
-              {
-                "titulo": "Cuba se ve preparada ante una posible intervención militar de EE.UU.",
-                "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-xml-mrss",
-                "resumen": "El presidente estadounidense, Donald Trump, quiere decidir sobre una intervención militar en Cuba en las próximas semanas. Mientras tanto, las fuerzas armadas estadounidenses han desplegado numerosos aviones cisterna cerca de la nación insular.",
-                "fecha": "Sun, 27 Dec 2026 08:13:00 GMT",
-                "titulo_original": "Kuba sieht sich für möglichen US-Militäreinsatz gewappnet",
+                "titulo": "Trump se aleja de las restricciones a la exportación de chips de IA",
+                "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "Hace apenas unos días, el presidente estadounidense, Trump, anunció que firmaría una ley para reforzar los controles de exportación de chips de IA. Después de las amenazas de China, ahora permite que la ley se apruebe sin su firma.",
+                "fecha": "Mon, 28 Dec 2026 11:19:00 GMT",
+                "titulo_original": "Trump rückt von Exportbeschränkungen für KI-Chips ab",
                 "tags": [
                   "#EEUU",
                   "#Elecciones",
@@ -916,7 +872,50 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 10
+                "coincidencias_count": 9
+              },
+              {
+                "titulo": "Bangladesh impide la entrada de la ex primera ministra Hasina",
+                "url": "https://www.dw.com/de/bangladesch-verhindert-einreise-von-ex-regierungschefin-hasina/a-80305291?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "Sheikh Hasina se enfrenta a la pena de muerte en Bangladesh por su participación en la sangrienta represión contra los manifestantes. Sin embargo, ahora ha intentado regresar.",
+                "fecha": "Mon, 28 Dec 2026 11:06:00 GMT",
+                "titulo_original": "Bangladesch verhindert Einreise von Ex-Regierungschefin Hasina",
+                "tags": [
+                  "#Sociedad",
+                  "#Manifestaciones",
+                  "#Protestas"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Manifestaciones y Protestas Sociales",
+                "coincidencias_count": 6
+              },
+              {
+                "titulo": "Según Trump, EE.UU. lanza “ataque de precisión” contra Cuba",
+                "url": "https://www.dw.com/de/usa-starten-laut-trump-präzisionsangriff-auf-kuba/a-80303578?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "El presidente Donald Trump ha cumplido su amenaza: el ejército estadounidense ha atacado una instalación militar en Cuba. Hay más amenazas contra el Estado comunista caribeño.",
+                "fecha": "Mon, 28 Dec 2026 11:02:00 GMT",
+                "titulo_original": "USA starten laut Trump \"Präzisionsangriff\" auf Kuba",
+                "tags": [
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 9
+              },
+              {
+                "titulo": "La red eléctrica frena la economía: un año de espera para conectarse a la red",
+                "url": "https://www.dw.com/de/stromnetz-bremst-wirtschaft-jahreslanges-warten-auf-netzanschluss/a-80270286?maca=de-rss-de-all-1119-xml-mrss",
+                "resumen": "Las nuevas fábricas, centros de datos y sistemas de almacenamiento de baterías necesitan potentes conexiones eléctricas. Sin embargo, las empresas a veces tienen que esperar años para que esto suceda. Esto pone en peligro las inversiones y a Alemania como lugar.",
+                "fecha": "Mon, 28 Dec 2026 10:05:00 GMT",
+                "titulo_original": "Stromnetz bremst Wirtschaft: Jahreslanges Warten auf Netzanschluss",
+                "tags": [
+                  "#Negocio"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Negocio",
+                "coincidencias_count": 2
               }
             ],
             "estado": "OK",
@@ -927,52 +926,52 @@
             "perfil": "Investigación / Centro",
             "noticias": [
               {
-                "titulo": "Coches eléctricos: la alta demanda en 2026 encarecerá significativamente los coches nuevos",
-                "url": "https://www.spiegel.de/wirtschaft/service/elektroautos-hohe-nachfrage-2026-laesst-neuwagen-deutlich-teurer-werden-a-2c21edf4-1afa-4547-a808-e7c574c7a667#ref=rss",
-                "resumen": "2026 es considerado el “año del coche eléctrico”. Pero debido a la fuerte demanda, la diferencia de precios con respecto a los motores de combustión ha aumentado hasta una media de 3.327 euros. Los plazos de entrega también son más largos.",
-                "fecha": "Sun, 27 Dec 2026 13:22:00 +0100",
-                "titulo_original": "Elektroautos: Hohe Nachfrage 2026 lässt Neuwagen deutlich teurer werden",
+                "titulo": "Deportes de invierno: Léonie Perry revela su hospitalización forzada por anorexia y depresión",
+                "url": "https://www.spiegel.de/sport/wintersport/wintersport-leonie-perry-offenbart-zwangseinweisung-wegen-magersucht-und-depressionen-a-4be7ed7c-dce8-40bc-8ca2-45788c916b01#ref=rss",
+                "resumen": "El año empezó prometedor para la esquiadora de fondo Léonie Perry. Participó en los Juegos Olímpicos y ganó varias medallas en el Campeonato Mundial Sub-23. Pero como ella ahora cuenta, luego perdió el control de sí misma.",
+                "fecha": "Mon, 28 Dec 2026 12:27:00 +0100",
+                "titulo_original": "Wintersport: Léonie Perry offenbart Zwangseinweisung wegen Magersucht und Depressionen",
                 "tags": [
-                  "#Negocio"
+                  "#Deporte"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Suplantación de GPS: se dice que piratas informáticos rusos manipularon datos de más de 2.000 vuelos británicos",
-                "url": "https://www.spiegel.de/netzwelt/gps-spoofing-russische-hacker-sollen-daten-von-mehr-als-2000-britischen-fluegen-manipuliert-haben-a-68499bd3-c7cf-41e2-ae48-a8a0288dc216#ref=rss",
-                "resumen": "Un avión sobrevuela Bulgaria sobre Crimea: los piratas informáticos alteraron a lo largo del año los datos GPS de numerosos vuelos de aerolíneas británicas, según un informe. Pero es posible que hayan tenido otros objetivos.",
-                "fecha": "Sun, 27 Dec 2026 12:59:00 +0100",
-                "titulo_original": "GPS-Spoofing: Russische Hacker sollen Daten von mehr als 2000 britischen Flügen manipuliert haben",
+                "titulo": "Lista de especies ganadoras y perdedoras de WWF 2026: el kakapo se está recuperando. La situación es dramática para la anguila",
+                "url": "https://www.spiegel.de/wissenschaft/natur/wwf-artenliste-zu-gewinnern-und-verlierern-2026-der-kakapo-erholt-sich-fuer-den-aal-ist-die-lage-dramatisch-a-61b8355e-a504-47c6-8a91-faa1bfc3bd19#ref=rss",
+                "resumen": "La biodiversidad está disminuyendo rápidamente en todo el mundo, pero algunas especies están mejorando nuevamente. La asociación ecologista WWF muestra dónde se está recuperando la población y quién corre mayor riesgo.",
+                "fecha": "Mon, 28 Dec 2026 12:16:00 +0100",
+                "titulo_original": "WWF-Artenliste zu Gewinnern und Verlierern 2026: Der Kakapo erholt sich. Für den Aal ist die Lage dramatisch",
                 "tags": [
-                  "#Neto"
+                  "#Ciencia"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Estados Unidos, Hungría y Brasil: el regreso de la democracia",
-                "url": "https://www.spiegel.de/ausland/europa-zwischen-krieg-und-populismus-waehler-beenden-den-aufstieg-der-autokraten-a-052a4ed7-36eb-4af8-8f9f-0234df40057e#ref=rss",
-                "resumen": "En muchos países, los votantes expulsaron de sus cargos a autócratas y populistas. ¿Se ha roto la ola autoritaria?",
-                "fecha": "Sun, 27 Dec 2026 12:37:00 +0100",
-                "titulo_original": "USA, Ungarn, Brasilien: Das Comeback der Demokratie",
+                "titulo": "Emma Watson tiene una Maestría de Oxford en Escritura Creativa en su haber",
+                "url": "https://www.spiegel.de/panorama/leute/emma-watson-hat-oxford-master-in-kreativem-schreiben-in-der-tasche-a-2105c61f-b39f-4cbd-b759-df2ff513371b#ref=rss",
+                "resumen": "La actriz, activista de derechos humanos e ícono de estilo Emma Watson ahora tiene otro título de una universidad de élite. Una pausa en el rodaje de varios años obviamente la llevó a dedicarse a su propia escritura y poesía.",
+                "fecha": "Mon, 28 Dec 2026 11:52:00 +0100",
+                "titulo_original": "Emma Watson hat Oxford-Master in Kreativem Schreiben in der Tasche",
                 "tags": [
-                  "#Extranjero"
+                  "#Panorama"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Prueba del día en SPIEGEL: 7 preguntas de conocimientos generales por día",
-                "url": "https://www.spiegel.de/games/taegliches-quiz-beim-spiegel-7-fragen-zum-allgemeinwissen-pro-tag-a-8a9692b2-4462-4192-942c-fd7809c7519c#ref=rss",
-                "resumen": "Cada día hay siete preguntas sobre los temas más importantes del acontecer político y social. ¡Pon a prueba tus conocimientos aquí!",
-                "fecha": "Sun, 27 Dec 2026 11:57:00 +0100",
-                "titulo_original": "Quiz des Tages beim SPIEGEL: 7 Fragen zum Allgemeinwissen pro Tag",
+                "titulo": "“Wetten, dass..?”: Según el director del ZDF, Norbert Himmler, la secuela podría llegar ya en 2027",
+                "url": "https://www.spiegel.de/kultur/tv/wetten-dass-fortsetzung-koennte-laut-zdf-intendant-norbert-himmler-schon-2027-kommen-a-30b51857-ed6e-4c60-a1db-f6df92ffe13f#ref=rss",
+                "resumen": "Casi diez millones de personas vieron el espectáculo con Tom y Bill Kaulitz. Es posible que el director Norbert Himmler quiera hacer más el próximo año. Aún no está claro quién moderará “Wetten,dass...?”.",
+                "fecha": "Mon, 28 Dec 2026 11:48:00 +0100",
+                "titulo_original": "»Wetten, dass..?«: Fortsetzung könnte laut ZDF-Intendant Norbert Himmler schon 2027 kommen",
                 "tags": [
-                  "#Juegos"
+                  "#Cultura"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -987,48 +986,48 @@
             "perfil": "Público / ARD",
             "noticias": [
               {
-                "titulo": "Nochevieja: el presidente médico insta a prohibir los petardos a nivel estatal",
-                "url": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
-                "resumen": "En todo el país probablemente no esté prohibido el uso de petardos en Nochevieja por el momento. La Asociación Médica Alemana, entre otros, pide que los estados federales puedan dictar sus propias prohibiciones. Esto requeriría un cambio en la ley de explosivos.",
-                "fecha": "Sun, 27 Dec 2026 12:02:27 +0100",
-                "titulo_original": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
+                "titulo": "Preguntas y respuestas sobre la situación en Cuba",
+                "url": "https://www.tagesschau.de/ausland/amerika/hintergrund-kuba-100.html",
+                "resumen": "Una enorme crisis económica, problemas de suministro y energía, así como la pérdida de importantes aliados: incluso antes del ataque de Estados Unidos, Cuba atravesaba un período extremadamente difícil. Las preguntas y respuestas más importantes.",
+                "fecha": "Mon, 28 Dec 2026 11:30:29 +0100",
+                "titulo_original": "Fragen und Antworten zur Lage in Kuba",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Las compañías de seguros de salud consideran insuficientes las garantías para las citas con especialistas",
-                "url": "https://www.tagesschau.de/inland/innenpolitik/facharzt-termin-debatte-100.html",
-                "resumen": "El Ministro de Sanidad, Linnemann, quiere que los pacientes del seguro médico puedan consultar a un especialista más rápidamente, en casos urgentes, en un plazo de siete días laborables. Esto no es suficiente para la asociación que agrupa a las compañías de seguros de salud oficiales: está haciendo nuevas sugerencias.",
-                "fecha": "Sun, 27 Dec 2026 10:13:39 +0100",
-                "titulo_original": "Krankenkassen halten Garantie für Facharzttermine für unzureichend",
+                "titulo": "Nahles, jefe de BA: El mercado laboral seguirá tenso en 2027",
+                "url": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html",
+                "resumen": "El mercado laboral probablemente seguirá siendo ajustado en 2027. Esto se debe a los recortes de empleo en la industria y a la escasez de plazas de formación. La Agencia Federal de Empleo espera tres millones de solicitantes de empleo.",
+                "fecha": "Mon, 28 Dec 2026 11:09:19 +0100",
+                "titulo_original": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Especulaciones sobre el despliegue militar: la Fuerza Aérea de EE.UU. reubica aviones cisterna cerca de Cuba",
-                "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html",
-                "resumen": "Aviones cisterna, un buque de guerra y amenazas: el gobierno estadounidense aumenta la presión sobre Cuba. ¿Estados Unidos está planeando un ataque? Los demócratas estadounidenses envían palabras de advertencia al presidente estadounidense. El gobierno de Cuba está decidido.",
-                "fecha": "Sun, 27 Dec 2026 10:38:33 +0100",
-                "titulo_original": "Spekulationen über Militäreinsatz: US-Luftwaffe verlegt Tankflugzeuge nahe Kuba",
+                "titulo": "Blog en vivo sobre el ataque de EE.UU.: ++ La Habana critica “violación del derecho internacional” ++",
+                "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+                "resumen": "El gobierno cubano ha condenado el ataque estadounidense a su país. Según el secretario de Estado estadounidense Rubio, el ataque a Cuba estaba dirigido contra el programa de drones del país.",
+                "fecha": "Mon, 28 Dec 2026 12:41:28 +0100",
+                "titulo_original": "Liveblog zum US-Angriff: ++ Havanna kritisiert \"Verstoß gegen Völkerrecht\" ++",
                 "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
+                  "#Geopolítica",
+                  "#GuerraUcrania",
+                  "#Defensa"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 10
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
               },
               {
-                "titulo": "Mejor atención a la endometriosis: el Sarre quiere convertirse en una región modelo",
-                "url": "https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html",
-                "resumen": "La endometriosis causa dolor crónico y muchos otros síntomas en muchas mujeres. Sarre quiere convertirse en una región modelo para una mejor asistencia sanitaria. ¿Qué ha cambiado ya y qué dicen los afectados? Por R. Wehrmann.",
-                "fecha": "Sun, 27 Dec 2026 08:45:16 +0100",
-                "titulo_original": "Bessere Versorgung bei Endometriose: Saarland möchte Modellregion werden",
+                "titulo": "Muchos muertos en ataque a iglesia en Mozambique",
+                "url": "https://www.tagesschau.de/ausland/afrika/massaker-mosambik-kirche-100.html",
+                "resumen": "Se repiten los ataques de terroristas islamistas en el norte de Mozambique. Como resultado, cientos de miles están huyendo. 34 cristianos fueron asesinados recientemente en este país del sudeste africano.",
+                "fecha": "Mon, 28 Dec 2026 10:14:03 +0100",
+                "titulo_original": "Viele Tote bei Angriff auf Kirche in Mosambik",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1049,56 +1048,60 @@
             "perfil": "Público / Global",
             "noticias": [
               {
-                "titulo": "El máximo comandante militar de Hezbollah muere en un ataque aéreo israelí",
-                "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-                "resumen": "Se trata del ataque israelí más importante contra Hezbollah desde que Gadi Eisenkot se convirtió en primer ministro a principios de este mes.",
-                "fecha": "Sun, 27 Dec 2026 12:29:32 GMT",
-                "titulo_original": "Hezbollah's top military commander killed in Israeli air strike",
+                "titulo": "La destituida primera ministra Sheikh Hasina promete volver a intentarlo tras un intento fallido de regresar a Bangladesh",
+                "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+                "resumen": "A pesar de enfrentarse a una pena de muerte, la líder de 79 años ha dicho que quiere regresar del exilio.",
+                "fecha": "Mon, 28 Dec 2026 10:58:53 GMT",
+                "titulo_original": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Trump dice que no firmará proyecto de ley que imponga límites estrictos a las exportaciones de chips de IA",
+                "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+                "resumen": "Donald Trump dijo que el proyecto de ley dañaría la relación de Estados Unidos con China, pero que aún así permitiría que avanzara sin su firma.",
+                "fecha": "Mon, 28 Dec 2026 08:29:23 GMT",
+                "titulo_original": "Trump says he will not sign bill that puts tight limits on AI chip exports",
                 "tags": [
-                  "#OrienteMedio",
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 9
+              },
+              {
+                "titulo": "Singapur se convierte en el primer país en acusar a Megaspeed en el escándalo de los chips de Nvidia",
+                "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+                "resumen": "La empresa está bajo escrutinio por presunto contrabando de chips y un romance de un ex ejecutivo con Jensen Huang.",
+                "fecha": "Mon, 28 Dec 2026 03:37:58 GMT",
+                "titulo_original": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+                "tags": [
+                  "#DeepTech",
+                  "#InteligenciaArtificial",
+                  "#Innovación"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Zelensky saluda el ataque a Rusia utilizando únicamente misiles balísticos y de crucero ucranianos",
+                "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+                "resumen": "El líder de Ucrania dice que el país ha logrado su objetivo de poner en uso operativo sus misiles balísticos de fabricación casera antes de fin de año.",
+                "fecha": "Sun, 27 Dec 2026 23:05:52 GMT",
+                "titulo_original": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+                "tags": [
                   "#Geopolítica",
-                  "#Seguridad"
+                  "#GuerraUcrania",
+                  "#Defensa"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
-              },
-              {
-                "titulo": "Decenas de heridos mientras manifestantes pro-Netanyahu chocan con la policía israelí",
-                "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-                "resumen": "La policía antidisturbios utiliza granadas paralizantes mientras cientos de manifestantes rompen las barricadas en la carretera principal de Tel Aviv.",
-                "fecha": "Sun, 27 Dec 2026 09:13:58 GMT",
-                "titulo_original": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-                "tags": [
-                  "#Sociedad",
-                  "#Manifestaciones",
-                  "#Protestas"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 3
-              },
-              {
-                "titulo": "El embajador de EE.UU. dice que el régimen de Cuba está \"temblando\" mientras la actividad militar llama la atención",
-                "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-                "resumen": "Los comentarios del embajador ante la ONU, Mike Waltz, se producen en momentos en que crece la especulación de que Estados Unidos está considerando emprender acciones militares contra su vecino caribeño.",
-                "fecha": "Sun, 27 Dec 2026 08:33:11 GMT",
-                "titulo_original": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Dos mujeres muertas por restos de misiles hutíes interceptados en Riad, dicen las autoridades",
-                "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-                "resumen": "Las muertes son las primeras en la capital saudita como consecuencia de los combates con el grupo rebelde respaldado por Irán desde octubre.",
-                "fecha": "Sun, 27 Dec 2026 12:01:12 GMT",
-                "titulo_original": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
               }
             ],
             "estado": "OK",
@@ -1108,6 +1111,38 @@
             "medio": "The Guardian (World)",
             "perfil": "Progresista / Investigación",
             "noticias": [
+              {
+                "titulo": "“Caos controlado”: ​​los hilanderos sudafricanos buscan llevar el deporte del motor a nuevas alturas",
+                "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+                "resumen": "El spinning ha evolucionado desde una persecución entre mafiosos hasta un deporte de motor oficial y familiar y atención internacional. Los neumáticos chirriaban mientras los autos trucados corrían por la arena de grava, levantando nubes de humo que cubrían a los espectadores con una capa de fino polvo negro. En un momento, el conductor",
+                "fecha": "Mon, 28 Dec 2026 05:00:10 GMT",
+                "titulo_original": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+                "tags": [
+                  "#Sudáfrica",
+                  "#África",
+                  "#Mundiales",
+                  "#DeporteMotor"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Sudáfrica",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Al menos 21 personas mueren en un aplastamiento en un estadio de Camerún antes del show del rapero francés Tiakola",
+                "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+                "resumen": "Miles intentaron pasar por pequeñas entradas en un recinto en Yaundé. Al menos 21 personas murieron y otras 31 resultaron heridas en una aglomeración en un estadio en Camerún mientras los fanáticos hacían cola para un concierto del rapero franco-congoleño Tiakola. Los testigos dijeron a Reuters que ocurrió el aplastamiento.",
+                "fecha": "Sun, 27 Dec 2026 16:48:23 GMT",
+                "titulo_original": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+                "tags": [
+                  "#Camerún",
+                  "#África",
+                  "#Mundiales",
+                  "#Música"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Camerún",
+                "coincidencias_count": 2
+              },
               {
                 "titulo": "Las dificultades económicas hacen mella mientras el presidente de Nigeria, 'T-Pain', busca la reelección",
                 "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
@@ -1138,38 +1173,6 @@
                 "tema_repetido": true,
                 "cluster_tema": "África",
                 "coincidencias_count": 2
-              },
-              {
-                "titulo": "Se impide a la administración Trump deportar a inmigrantes somalíes admitidos como refugiados",
-                "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-                "resumen": "Un juez de Boston detiene temporalmente la medida hasta enero mientras considera un desafío legal presentado por grupos de defensa Un juez federal de EE. UU. ha bloqueado temporalmente a la administración Trump para que no someta a deportación a más de 4.400 inmigrantes somalíes que fueron admitidos como refugiados.",
-                "fecha": "Wed, 23 Dec 2026 20:55:41 GMT",
-                "titulo_original": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-                "tags": [
-                  "#EstadosUnidos",
-                  "#Refugiados",
-                  "#MarcoRubio",
-                  "#Somalia"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 10
-              },
-              {
-                "titulo": "Un núcleo continental de 3.700 millones de años en Botswana está reescribiendo la tectónica de placas",
-                "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-                "resumen": "La falla reactivada desafía suposiciones arraigadas desde hace mucho tiempo y ofrece a los geólogos una visión poco común de cómo se forman las fisuras continentales. Las antiguas placas continentales son los lugares más estables del planeta, pero ahora una de ellas parece estar abriéndose. El descubrimiento ha sido una sorpresa para los geólogos un",
-                "fecha": "Wed, 23 Dec 2026 06:00:25 GMT",
-                "titulo_original": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-                "tags": [
-                  "#Geología",
-                  "#Ciencia",
-                  "#Botsuana",
-                  "#África"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "África",
-                "coincidencias_count": 2
               }
             ],
             "estado": "OK",
@@ -1180,47 +1183,52 @@
             "perfil": "Televisión / Actualidad en Directo",
             "noticias": [
               {
-                "titulo": "Incautan barriles de diésel destinados a Cuba mientras Estados Unidos aumenta sus fuerzas",
-                "url": "https://news.sky.com/story/thousands-of-gallons-of-diesel-to-cuba-seized-as-us-builds-up-forces-amid-possible-military-action-13627764",
-                "resumen": "Decenas de miles de galones de diésel que se dirigían a Cuba han sido incautados en el mar mientras Estados Unidos continúa acumulando fuerzas cerca de la isla.",
-                "fecha": "Sat, 26 Dec 2026 23:41:00 +0000",
-                "titulo_original": "Diesel barrels to Cuba seized as US builds up forces",
+                "titulo": "La derrocada líder de Bangladesh, amenazada con la pena de muerte, dice que le impidieron regresar",
+                "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
+                "resumen": "La derrocada primera ministra de Bangladesh, Sheikh Hasina, no ha regresado a su país, donde enfrenta la pena de muerte, después de intentar ingresar desde la India.",
+                "fecha": "Mon, 28 Dec 2026 06:25:00 +0000",
+                "titulo_original": "Ousted Bangladeshi leader, threatened with death penalty, says she was blocked from returning",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Más de 7.000 muertos por el brote de ébola en la República Democrática del Congo, según datos del gobierno",
-                "url": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
-                "resumen": "El brote de ébola en el Congo ha matado a más de 7.000 personas, según datos del gobierno.",
-                "fecha": "Sat, 26 Dec 2026 10:42:00 +0000",
-                "titulo_original": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
+                "titulo": "Trump se niega a firmar el proyecto de ley de exportación de chips de IA, mientras llama a Taiwán parte de China",
+                "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980",
+                "resumen": "Donald Trump ha dicho que no firmará una ley \"ridícula\" que introduce controles más estrictos sobre las exportaciones de chips informáticos avanzados.",
+                "fecha": "Mon, 28 Dec 2026 00:24:00 +0000",
+                "titulo_original": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
                 "tags": [
-                  "#Clima",
-                  "#Emergencias"
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Emergencia Climática y Fenómenos Extremos",
-                "coincidencias_count": 3
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 9
               },
               {
-                "titulo": "Casi 40 personas mueren en aplastamientos en Nigeria",
+                "titulo": "Israel advierte que atacará \"sin piedad\" tras matar al comandante de Hezbolá en el Líbano",
+                "url": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948",
+                "resumen": "Israel ha advertido que atacará a sus enemigos \"con puño de hierro y sin piedad\" tras matar al jefe de estado mayor de Hezbolá en el Líbano.",
+                "fecha": "Sun, 27 Dec 2026 21:11:00 +0000",
+                "titulo_original": "Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
+                "tags": [
+                  "#OrienteMedio",
+                  "#Geopolítica",
+                  "#Seguridad"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Más de 50 personas muertas en tres aplastamientos en Nigeria",
                 "url": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
-                "resumen": "Casi 40 personas han muerto en dos aplastamientos en Nigeria durante el período navideño.",
+                "resumen": "Más de 50 personas han muerto en tres aplastamientos en Nigeria durante el período navideño.",
                 "fecha": "Sat, 26 Dec 2026 16:32:00 +0000",
-                "titulo_original": "Almost 40 people killed in crushes in Nigeria",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Deslizamientos de tierra en América del Sur matan a decenas",
-                "url": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
-                "resumen": "Decenas de personas han muerto tras deslizamientos de tierra en Perú y Ecuador.",
-                "fecha": "Sat, 26 Dec 2026 07:45:00 +0000",
-                "titulo_original": "Landslides in South America kill dozens",
+                "titulo_original": "More than 50 people killed in three crushes in Nigeria",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1241,51 +1249,48 @@
             "perfil": "Comunitario / Multilingüe",
             "noticias": [
               {
-                "titulo": "El Papá Noel bielorruso (Ded Moroz) lleva regalos montado en tanque al complejo militar Línea de Stalin",
-                "url": "https://es.euronews.com/2026/12/27/el-papa-noel-bielorruso-ded-moroz-reparte-regalos-en-tanque-en-el-complejo-propagandistico",
-                "resumen": "Se ha inaugurado cerca de Minsk una residencia \"militar\" para Ded Moroz, la versión bielorrusa de Papá Noel. Ded Moroz llegó allí en un tanque soviético. Los visitantes solo pueden hablar con él en persona tras completar los ejercicios festivos.",
-                "fecha": "Sun, 27 Dec 2026 13:22:26 +0100",
-                "titulo_original": "El Papá Noel bielorruso (Ded Moroz) lleva regalos montado en tanque al complejo militar Línea de Stalin",
+                "titulo": "Mohamed Mounir, el cantante nubio que difundió la lengua nubia del Nilo a Europa",
+                "url": "https://es.euronews.com/2026/12/28/mohamed-mounir-el-cantante-nubio-que-difundio-la-lengua-nubia-del-nilo-a-europa",
+                "resumen": "El cantante egipcio Mohamed Mounir, que murió la semana pasada a los 72 años, alcanzó la fama en el mundo árabe cantando en árabe. Pero cuando actuaba en Europa, se empeñaba en cantar en nubio, una lengua que temía que las generaciones jóvenes perdieran.",
+                "fecha": "Mon, 28 Dec 2026 12:38:18 +0100",
+                "titulo_original": "Mohamed Mounir, el cantante nubio que difundió la lengua nubia del Nilo a Europa",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Un dron ruso caído en el sureste de Polonia: la Fiscalía no halla amenazas químicas ni radiológicas",
-                "url": "https://es.euronews.com/2026/12/27/dron-ruso-caido-en-el-sureste-de-polonia-la-fiscalia-no-halla-amenazas-quimicas-ni-radiolo",
-                "resumen": "En la noche del 26 de diciembre, un dron ruso violó el espacio aéreo polaco y cayó en Miętkie-Kolonia, en la región de Lublin, al sureste del país. La Fiscalía difundió nueva información el domingo por la mañana.",
-                "fecha": "Sun, 27 Dec 2026 12:50:39 +0100",
-                "titulo_original": "Un dron ruso caído en el sureste de Polonia: la Fiscalía no halla amenazas químicas ni radiológicas",
-                "tags": [
-                  "#Justicia",
-                  "#Instituciones",
-                  "#Polonia"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Crisis Institucional y Poder Judicial",
-                "coincidencias_count": 2
+                "titulo": "Felipe VI inicia la ronda de consultas para la investidura de Feijóo en plena negociación entre PP y Vox",
+                "url": "https://es.euronews.com/2026/12/28/felipe-vi-inicia-la-ronda-de-consultas-para-la-investidura-de-feijoo",
+                "resumen": "Felipe VI recibirá entre este lunes y el martes a los representantes de nueve formaciones políticas antes de proponer un candidato a la Presidencia del Gobierno. Feijóo cuenta con el respaldo de Vox para su investidura, aunque las negociaciones para formar el futuro Ejecutivo sig",
+                "fecha": "Mon, 28 Dec 2026 12:02:34 +0100",
+                "titulo_original": "Felipe VI inicia la ronda de consultas para la investidura de Feijóo en plena negociación entre PP y Vox",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
-                "titulo": "La vivienda cae en el mundo e Italia baja un 2% frente al +61% en la UE",
-                "url": "https://es.euronews.com/2026/12/27/la-vivienda-cae-en-el-mundo-e-italia-baja-un-2-frente-al-61-en-la-ue",
-                "resumen": "Los precios reales de la vivienda en el mundo caen desde hace 16 trimestres consecutivos, un récord desde 2008. Entre 2010 y 2025, en Italia también bajan los precios nominales, un 2%, frente a un aumento del 61% en la Unión Europea.",
-                "fecha": "Sun, 27 Dec 2026 12:44:20 +0100",
-                "titulo_original": "La vivienda cae en el mundo e Italia baja un 2% frente al +61% en la UE",
+                "titulo": "Rusia y Brasil condenan el ataque de Trump contra Cuba mientras Bruselas guarda silencio",
+                "url": "https://es.euronews.com/2026/12/28/rusia-brasil-condenan-ataque-trump-cuba-bruselas-ue",
+                "resumen": "Rusia y Brasil han condenado la intervención militar estadounidense contra Cuba, mientras crece el rechazo entre las formaciones de izquierda europeas y latinoamericanas. Pedro Sánchez y las instituciones de la UE siguen sin pronunciarse oficialmente sobre el ataque.",
+                "fecha": "Mon, 28 Dec 2026 12:01:51 +0100",
+                "titulo_original": "Rusia y Brasil condenan el ataque de Trump contra Cuba mientras Bruselas guarda silencio",
                 "tags": [
-                  "#Vivienda",
-                  "#Economía"
+                  "#Geopolítica",
+                  "#GuerraUcrania",
+                  "#Defensa"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Crisis de Vivienda e Inmobiliario",
-                "coincidencias_count": 2
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
               },
               {
-                "titulo": "Serbia vota en las presidenciales 2 semanas después de una explosión mortal en una fábrica de explosivos",
-                "url": "https://es.euronews.com/2026/12/27/serbia-vota-en-las-presidenciales-2-semanas-despues-de-una-explosion-mortal-en-una-fabrica",
-                "resumen": "La votación tiene lugar dos semanas después de una explosión mortal en una fábrica de explosivos que causó al menos 20 muertos y más de 1.700 heridos.",
-                "fecha": "Sun, 27 Dec 2026 12:25:59 +0100",
-                "titulo_original": "Serbia vota en las presidenciales 2 semanas después de una explosión mortal en una fábrica de explosivos",
+                "titulo": "Últimas noticias | 28 diciembre 2026 - Mediodía",
+                "url": "https://es.euronews.com/video/2026/12/28/ultimas-noticias-28-diciembre-2026-mediodia",
+                "resumen": "Ponte al día con las noticias más importantes de Europa y el mundo este 28 diciembre 2026: noticias de última hora, internacional, negocios, entretenimiento, política, cultura, viajes.",
+                "fecha": "Mon, 28 Dec 2026 12:00:25 +0100",
+                "titulo_original": "Últimas noticias | 28 diciembre 2026 - Mediodía",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1307,63 +1312,68 @@
             "perfil": "Políticas Comunitarias / Institucional Bruselas",
             "noticias": [
               {
-                "titulo": "La OSCE, afectada por la crisis, llega a un acuerdo de liderazgo",
-                "url": "https://www.rapporteur.com/news/crisis-hit-osce-reaches-leadership-deal/",
-                "resumen": "Noruega lideraría la organización en 2027, seguida de Azerbaiyán, Austria y Armenia",
-                "fecha": "Sun, 27 Dec 2026 11:40:59 +0000",
-                "titulo_original": "Crisis-hit OSCE reaches leadership deal",
+                "titulo": "El primer ministro eslovaco Fico critica las sanciones de la UE en conversaciones con Putin",
+                "url": "https://www.rapporteur.com/news/slovak-pm-fico-slams-eu-sanctions-in-talks-with-putin/",
+                "resumen": "Fico ha mantenido estrechos vínculos personales con Putin incluso después de 2022",
+                "fecha": "Mon, 28 Dec 2026 10:48:31 +0000",
+                "titulo_original": "Slovak PM Fico slams EU sanctions in talks with Putin",
                 "tags": [
-                  "#Georgia",
-                  "#Noruega"
+                  "#TodaEuropa",
+                  "#RobertoFico",
+                  "#Rusia",
+                  "#Eslovaquia"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
+                "coincidencias_count": 12
+              },
+              {
+                "titulo": "El sector farmacéutico belga, alarmado, busca revertir la caída de la producción nacional [Partner Content]",
+                "url": "https://www.rapporteur.com/news/belgium-seeks-to-reverse-pharma-decline-as-industry-sounds-alarm/",
+                "resumen": "La desaceleración del crecimiento de la I+D, la disminución de las exportaciones y la pérdida de empleos generan preocupación sobre el ecosistema de ciencias biológicas de Bélgica",
+                "fecha": "Mon, 28 Dec 2026 08:30:06 +0000",
+                "titulo_original": "Belgium pharma sector alarmed, seeks reversal of national production decline [Partner Content]",
+                "tags": [
+                  "#Bélgica",
+                  "#LeyBiotecnología",
+                  "#FrankVandenbroucke",
+                  "#CuidadoSalud"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Serbia vota por presidente y el candidato respaldado por los estudiantes ganará",
-                "url": "https://www.rapporteur.com/news/serbia-votes-for-president-with-student-backed-candidate-set-to-win/",
-                "resumen": "Las esperanzas de un acercamiento con la UE siguen siendo inciertas a pesar del ascenso al poder de la Lista de Estudiantes",
-                "fecha": "Sun, 27 Dec 2026 06:00:16 +0000",
-                "titulo_original": "Serbia votes for president with student-backed candidate set to win",
+                "titulo": "Trump dice que Estados Unidos lanza un ataque de “precisión” contra Cuba",
+                "url": "https://www.rapporteur.com/news/trump-says-us-launches-precision-strike-against-cuba/",
+                "resumen": "Durante semanas, los informes de los medios estadounidenses han sugerido que Trump podría tomar medidas para derrocar al gobierno cubano.",
+                "fecha": "Mon, 28 Dec 2026 07:52:36 +0000",
+                "titulo_original": "Trump says US launches ‘precision’ strike against Cuba",
+                "tags": [
+                  "#Cuba",
+                  "#DonaldTrump",
+                  "#EstadosUnidos(ee.uu.)",
+                  "#EEUU"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 9
+              },
+              {
+                "titulo": "El movimiento estudiantil serbio gana la presidencia al finalizar la era Vučić",
+                "url": "https://www.rapporteur.com/news/serbias-student-movement-wins-presidency-as-vucic-era-ends/",
+                "resumen": "Saičić obtuvo casi el 84% de los votos en unas elecciones boicoteadas por el partido del ex presidente",
+                "fecha": "Mon, 28 Dec 2026 07:24:05 +0000",
+                "titulo_original": "Serbia’s student movement wins presidency as Vučić era ends",
                 "tags": [
                   "#TodaEuropa",
                   "#AleksandarVucic",
-                  "#EstadoDerecho",
-                  "#Serbia"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "ENTREVISTA: Por qué los europeos deben formar parte de las decisiones presupuestarias de la UE",
-                "url": "https://www.rapporteur.com/news/interview-why-europeans-need-to-be-part-of-eu-budget-decisions/",
-                "resumen": "Las capitales avanzaron muy poco en la consulta pública sobre el próximo presupuesto de la UE",
-                "fecha": "Sun, 27 Dec 2026 05:00:41 +0000",
-                "titulo_original": "INTERVIEW: Why Europeans need to be part of EU budget decisions",
-                "tags": [
-                  "#PresupuestoUe"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Los robots llegan para aprovechar los conocimientos de los trabajadores de las fábricas europeas",
-                "url": "https://www.rapporteur.com/news/robots-are-coming-for-europes-factory-workers-know-how/",
-                "resumen": "El asesor de la UE sobre IA industrial ve a los robots como la \"próxima frontera\", pero antes de que los robots puedan aumentar la productividad necesitan ser entrenados",
-                "fecha": "Sun, 27 Dec 2026 03:00:33 +0000",
-                "titulo_original": "Robots are coming for Europe’s factory workers’ know-how",
-                "tags": [
-                  "#DatosPrivacidad",
-                  "#JimHagemannSnape",
-                  "#DeepTech",
-                  "#InteligenciaArtificial"
+                  "#Elecciones",
+                  "#Ampliación"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 4
+                "cluster_tema": "Elecciones",
+                "coincidencias_count": 7
               }
             ],
             "estado": "OK",
@@ -1380,68 +1390,67 @@
             "perfil": "Liberal / Establishment",
             "noticias": [
               {
-                "titulo": "Cómo Ucrania lucha contra Rusia en todo el mundo",
-                "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
-                "resumen": "Ucrania, que envía fuerzas especiales, equipos de drones y tecnología, ha abierto múltiples frentes contra Rusia desde África hasta Medio Oriente.",
-                "fecha": "Sun, 27 Dec 2026 10:00:59 +0000",
-                "titulo_original": "How Ukraine Is Fighting Russia Around the World",
+                "titulo": "Actualizaciones en vivo: Trump dice que Estados Unidos ha lanzado un ataque militar contra Cuba",
+                "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+                "resumen": "El presidente dijo que el ataque tuvo como objetivo el programa de misiles y drones de Cuba y advirtió sobre nuevos ataques si Cuba tomaba represalias. Trump dijo al New York Times que las tropas terrestres no participaron en la operación.",
+                "fecha": "Mon, 28 Dec 2026 11:35:54 +0000",
+                "titulo_original": "Live Updates: Trump Says U.S. Has Launched Military Strike on Cuba",
                 "tags": [
-                  "#InvasiónRusaUcrania",
-                  "#Drones(avionesPiloto)",
-                  "#Budanov",
-                  "#Kyrylo"
+                  "#Geopolítica",
+                  "#GuerraUcrania",
+                  "#Defensa"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 4
+                "coincidencias_count": 12
               },
               {
-                "titulo": "El clima cálido interrumpe las cosechas de papa en Perú y obliga a los restaurantes a racionar",
-                "url": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-                "resumen": "El clima cálido interrumpió las cosechas de papa en Perú antes de Navidad, lo que obligó a los restaurantes de pollos de Lima a alterar o racionar sus papas fritas.",
-                "fecha": "Sun, 27 Dec 2026 10:01:57 +0000",
-                "titulo_original": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+                "titulo": "Francia se despertó ante Nicolas Démorand durante años. Luego reveló su secreto.",
+                "url": "https://www.nytimes.com/2026/12/28/world/europe/nicolas-demorand-bipolar-radio.html",
+                "resumen": "Uno de los presentadores de radio más populares de Francia, Nicolas Démorand, se convirtió en un defensor de la salud mental después de revelar que padecía trastorno bipolar.",
+                "fecha": "Mon, 28 Dec 2026 05:01:08 +0000",
+                "titulo_original": "France Woke Up to Nicolas Demorand for Years. Then He Revealed His Secret.",
                 "tags": [
-                  "#OscilaciónNiño",
-                  "#Inundaciones",
-                  "#Papas",
-                  "#PapasFritas"
+                  "#Francia",
+                  "#SaludMentalTrastornos",
+                  "#PsiquiatríaPsiquiatras",
+                  "#Radio"
                 ],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "En Yemen, una antigua ciudad portuaria se prepara para la guerra",
-                "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-                "resumen": "Adén ha sido apreciada durante mucho tiempo por imperios y comerciantes. Ahora, a medida que los combatientes hutíes aliados de Irán se acercan, sus residentes están nerviosos.",
-                "fecha": "Sun, 27 Dec 2026 10:01:02 +0000",
-                "titulo_original": "In Yemen, an Ancient Port City Girds for War",
+                "titulo": "Taiwán rechaza la afirmación de Trump de que la isla es parte de China",
+                "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+                "resumen": "El presidente Trump se había referido a Taiwán como “China” al advertir que un proyecto de ley que endurecía los controles sobre la venta de inteligencia artificial avanzada. Enviar chips a China sería peligroso.",
+                "fecha": "Mon, 28 Dec 2026 08:31:13 +0000",
+                "titulo_original": "Taiwan Rejects Trump’s Claim that Island is Part of China",
                 "tags": [
-                  "#Yemen",
-                  "#Hutíes",
-                  "#Adén(yemen)",
-                  "#GuerraConflictosArmados"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "¿Se enfrentará el nuevo gobierno de Serbia a Rusia?",
-                "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-                "resumen": "Es probable que las elecciones del domingo marquen el comienzo del nuevo orden político de Serbia. Las acusaciones de que Moscú bombardeó una fábrica serbia plantearán uno de sus primeros desafíos.",
-                "fecha": "Sun, 27 Dec 2026 05:01:22 +0000",
-                "titulo_original": "Will Serbia’s New Government Take On Russia?",
-                "tags": [
-                  "#InvasiónRusaUcrania",
-                  "#UniónEuropea",
-                  "#Gru(rusia)",
-                  "#Putin"
+                  "#PolíticaGobiernoEstados",
+                  "#ChipsComputadora",
+                  "#InteligenciaArtificial",
+                  "#DisputasTerritoriales"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 4
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 9
+              },
+              {
+                "titulo": "La exlíder de Bangladesh, Sheikh Hasina, intenta regresar del exilio, dice su partido",
+                "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+                "resumen": "Sheikh Hasina, que huyó a la India en 2024 tras una revolución liderada por estudiantes, llegó a una ciudad fronteriza el lunes. Se enfrenta a la pena de muerte en su tierra natal.",
+                "fecha": "Mon, 28 Dec 2026 06:39:55 +0000",
+                "titulo_original": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+                "tags": [
+                  "#PolíticaGobierno",
+                  "#Manifestaciones",
+                  "#ProtestasDisturbios",
+                  "#PenaCapital"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Manifestaciones",
+                "coincidencias_count": 7
               }
             ],
             "estado": "OK",
@@ -1452,55 +1461,48 @@
             "perfil": "Público / Nacional",
             "noticias": [
               {
-                "titulo": "Los síntomas de la demencia pueden provocar una crisis psiquiátrica. Los sistemas sanitarios no están preparados",
-                "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
-                "resumen": "La demencia causa problemas de memoria, pero también puede incluir síntomas psiquiátricos que ponen en peligro al paciente o a otras personas. Los sistemas de salud no están preparados para tratar a estos pacientes que envejecen y son complejos.",
-                "fecha": "Sun, 27 Dec 2026 07:00:00 -0500",
-                "titulo_original": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+                "titulo": "Recordando a los actores, escritores y artistas que perdimos en 2026",
+                "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+                "resumen": "A medida que 2026 llega a su fin, nos tomamos un momento para recordar algunos de los íconos culturales que perdimos este año: los actores, escritores y artistas que nos ayudaron a reír, nos hicieron llorar y ampliaron nuestro pensamiento.",
+                "fecha": "Mon, 28 Dec 2026 06:00:00 -0500",
+                "titulo_original": "Remembering the actors, writers and artists we lost in 2026",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Hágase más fuerte en 2027. Regístrese para recibir nuestra Guía de 5 días para desarrollar la fuerza",
-                "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
-                "resumen": "A lo largo de una semana, te enviaremos los elementos esenciales para ganar músculo y fuerza, basados ​​en las últimas investigaciones y entrevistas con algunos de los principales expertos del mundo. Regístrese aquí.",
-                "fecha": "Sun, 27 Dec 2026 05:01:00 -0500",
-                "titulo_original": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+                "titulo": "Cómo las ejecuciones fallidas y un pelotón de fusilamiento definieron la pena de muerte en 2026",
+                "url": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
+                "resumen": "Las inyecciones letales fallidas y la primera ejecución militar por parte de un pelotón de fusilamiento en más de medio siglo ocuparon los titulares en 2026, cuando el apoyo público a la pena de muerte cayó a nuevos mínimos.",
+                "fecha": "Mon, 28 Dec 2026 05:00:00 -0500",
+                "titulo_original": "How botched executions and a firing squad defined the death penalty in 2026",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Prueba: ¡Es nuestra buena noticia en el examen de salud global! ¡Por favor, no mires tu teléfono!",
-                "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
-                "resumen": "Fue un año difícil para la salud mundial: el brote de ébola, el resurgimiento del sarampión, el impacto de la agitación de la ayuda exterior. Pero también hubo buenas noticias. Esperamos que nuestro cuestionario ofrezca una medida de optimismo.",
-                "fecha": "Sun, 27 Dec 2026 05:00:00 -0500",
-                "titulo_original": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-                "tags": [
-                  "#Clima",
-                  "#Emergencias"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Emergencia Climática y Fenómenos Extremos",
-                "coincidencias_count": 3
+                "titulo": "Los médicos describen su propia angustia al tratar de tratar a pacientes inmigrantes temerosos de ICE",
+                "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
+                "resumen": "Las redadas de ICE en comunidades de inmigrantes han afectado la atención médica. Un nuevo estudio muestra el impacto secundario en sus médicos, quienes se sienten angustiados cuando piensan que no pueden mantener a los pacientes seguros y saludables.",
+                "fecha": "Mon, 28 Dec 2026 05:00:00 -0500",
+                "titulo_original": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               },
               {
-                "titulo": "El presidente ahora es el encargado de elegir al responsable de la Oficina de Derechos de Autor",
-                "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-                "resumen": "A algunos expertos en derechos de autor les preocupa que el cambio pueda politizar la oficina, que suele ser imparcial, en un momento en el que hay una serie de cuestiones y casos legales relacionados con los derechos de autor y la inteligencia artificial.",
-                "fecha": "Sun, 27 Dec 2026 05:00:00 -0500",
-                "titulo_original": "The president is now in charge of picking the head of the Copyright Office",
-                "tags": [
-                  "#DeepTech",
-                  "#InteligenciaArtificial",
-                  "#Innovación"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 4
+                "titulo": "¿Perdiste tu encanto? Inspírate en estos humanos decididos que perfilamos en 2026",
+                "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
+                "resumen": "Este año perfilamos a personas que están ayudando a hacer del mundo un lugar mejor, desde un adolescente que se convirtió en educador menstrual hasta un trabajador de la salud que perdió su salario pero aún sigue atendiendo pacientes.",
+                "fecha": "Mon, 28 Dec 2026 05:00:00 -0500",
+                "titulo_original": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -1524,7 +1526,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Conflicto Oriente Medio (Gaza / Líbano)",
-                "coincidencias_count": 5
+                "coincidencias_count": 2
               },
               {
                 "titulo": "El principal promotor inmobiliario de China informa enormes pérdidas, en señal de crecientes problemas inmobiliarios",
@@ -1568,7 +1570,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Guerra Ucrania / Rusia / Frente Oriental",
-                "coincidencias_count": 4
+                "coincidencias_count": 12
               }
             ],
             "estado": "OK",
@@ -1585,6 +1587,21 @@
             "perfil": "Cobertura continental / Análisis pan-regional",
             "noticias": [
               {
+                "titulo": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla - EL PAÍS",
+                "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNURrc0V1SEZPSmxsTFc2NnlXSElyWTdSUWdvZW5iVThNRGpBek9QWm1UR0NwUWN6TUhXejl0ZUowNmZQVjd1V1Rqd0otTE14M0h4dVJPUXlYNlNSanJWaDE5dkdtdndGNlNRMHRGczFtWjU5S3dHMC1OZFNXTHJqaG9fcUNEMWo1TFoxZG1iNG5vY3U3Ulg4RFBpMzdkN3hON0xVNE1IYVgwcFg4ZUFoYTl2R0lXT0V1WUxsdnFIZDRyb2NQblBHMzVTVFZGcTdueEZyRzFNaGJkOXNm0gHwAUFVX3lxTE9pWFlrckVBUVRsWnZLV0lHQzFVN0UzV0hmOTZmeVdJUk44dDNGWDdsVXhaYTZYei1rZE1HTEhnY3hpRnR4OTRnZC1aSXZZRFpWR2FaQXlTZEtCRloxdnA1QVRFN3dLcFlaSEkxeTFtazFmWUFEdnFwV1dJSEEtanJlblRQNDhLd2V5Yk80NjRmWXVTT29yTzAzV0hqdFFDX3EtdmJKWEZuWTFXNlczYzVyY1Z4Tkk4WV9fbXVOUFdKNnNyVjJhLTlZck9sZ1AyOXlEWDJTYVNQb2JzS1pJUTVaeWZWcFpNdWc0Q0ZvNW1UUw?oc=5",
+                "resumen": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla EL PAÍS",
+                "fecha": "Sat, 26 Dec 2026 09:30:00 GMT",
+                "titulo_original": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla - EL PAÍS",
+                "tags": [
+                  "#EEUU",
+                  "#Elecciones",
+                  "#Política"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
+                "coincidencias_count": 9
+              },
+              {
                 "titulo": "Más allá de la cáscara: las consecuencias ambientales y sociales de la producción bananera en Costa Rica - EL PAÍS",
                 "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUkZOZnYzeVRFV3lOM3FyZGc2R0RYazVHa2JfMTFhdFB2WExTbkVsV3NrRWx4ZFo2djV1cGdUSXpXZWFQTUpNTGxzbVRWRzg4Z3V3M0czd3JKM2RWYXJITUxfZWVrMUhoZFNtNUpZbVE0M0RRUU8zdEliUkxwRUo3UDFQcWJabkFVLThpS25Gd1pmMnpfOHJ4X2M3RHJla0JtWGF6d0t6Zm15OGZ5OGdfOUVBRzhWUWZCSzhvOElLRkFsTUc3NjNtVHc4TmEyRlhxcS1mNlVHZGdIZGdTUE9KblR1UVdWd0Rj?oc=5",
                 "resumen": "Más allá de la cáscara: las consecuencias ambientales y sociales de la producción bananera en Costa Rica EL PAÍS",
@@ -1596,11 +1613,11 @@
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Entre la lealtad y la subordinación: 2026, el año en el que Colombia volvió a mirar a Estados Unidos como un aliado - EL PAÍS",
-                "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVDFNb1hrbmJZM0hHOEVjWVFmNkN4cUhRaU1jMmM1UnpaMWNQdjBtbVRvLXlNUFBSY1JfYUhmU09NTjhqX3NtSVFheGdCTlMzSGIwYWhXYV83Z29LSkotS095WlVkLWpZcVhselVPNXB3ZEJUeGdJM2lTREFmRGJTWHhSTnNHZDJfZnZLcHpMSDBRczlybFo3cW1hWUFYSDMwR09SeC1ySnpmR3p3dFpxNkNHbUNQdnk0cWdteVhueno0MFRzQWYzYjdEY2hiQmctSjdSbFkxVHFad1MxS2k2M2RZc2J4YmdyeTU5eU1XXzR3Zm10c1pzTdIBjAJBVV95cUxQbGpQNklncVkxOF93Q05CYm5BdWwxQk54a1Nyd2EwTUZrYkllNThrem1ZcUlNeE8yaEZnRjNUVVJ0ZjMwdHJqTWNzZkQzTmxjanRZQnk0V0ZZUml2SmJIeTNMU1h2S1d3UEE1MkNvclFuckV4RmhZemtoclVOMXY0WTVwLUYyclhIMzhsbzlwWDhRNGhmYkh5NlhlWlhrQkxBdjlteWttbDItamlIUUY0WTE4VVdmd0Q5eEx1WEFydldUSVpEaUxXMGozUmZmMnZ1S1paRjN2VkJuRGpNd1VWMEhIdkpyd29ja2puX0w0eS1nbDJ3YXZLY0ZsSGppMWF0UzMwd2NSS0Mwd1M4?oc=5",
-                "resumen": "Entre la lealtad y la subordinación: 2026, el año en el que Colombia volvió a mirar a Estados Unidos como un aliado EL PAÍS",
-                "fecha": "Sat, 26 Dec 2026 09:30:00 GMT",
-                "titulo_original": "Entre la lealtad y la subordinación: 2026, el año en el que Colombia volvió a mirar a Estados Unidos como un aliado - EL PAÍS",
+                "titulo": "Anavilhanas: el archipiélago amazónico que quiere ser referente en turismo sostenible - EL PAÍS",
+                "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3Q0RGpCWEVuNVl0MVAzSllpc21VSlAyWHE5Tk9tTVZheEtoYmM0Sm8wcmFWYlYwd2dhaWxmY0QtRWxpS202UVIxZFRBbzhjWWVVQkZZMEgxWkZvN29Edll2amZuN3MxbGdzNmVRczFSNHVCQmRwZ0hMd3VKYzBjOTZwVDJmMkxMVGtVZzQ5WHFGczM3MWx4VEMtUUJKT04tdXJMTGVtRVhiNTc5RlRlTG1iM0pGOWlSRXFoM2JrcGVzODZFS3c5UmpNZVg3a0XSAeMBQVVfeXFMTmVYd0JrMEZOM3hpcGlBVEFzN0ROUzlPVjN0ckM2UXJvUDV4NlN6V05lQmZxRlVrallxR2FoNU5iR3ZGWDNILVRnV2drOEpmaDFDUXBfVzh6bmN6TC1xYldDTmJTWUgtUDRObC1ZQjBpMjQ3V1VDTVlzR0NZTXhUQ1FPeFBzY01uVTd2SzFORlhadHVMVl9mS3BqZFhpQl9iSWNDeGZkVHhSOWRSLVFSZkN1WVVteGQ3dnAtZ2RybENzX3B5am9wWW1ncXlLRF90cmk2Q3pYTlVPM3JJMk1pT1Z6Y1k?oc=5",
+                "resumen": "Anavilhanas: el archipiélago amazónico que quiere ser referente en turismo sostenible EL PAÍS",
+                "fecha": "Sun, 27 Dec 2026 09:30:00 GMT",
+                "titulo_original": "Anavilhanas: el archipiélago amazónico que quiere ser referente en turismo sostenible - EL PAÍS",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1616,21 +1633,6 @@
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
-              },
-              {
-                "titulo": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla - EL PAÍS",
-                "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNURrc0V1SEZPSmxsTFc2NnlXSElyWTdSUWdvZW5iVThNRGpBek9QWm1UR0NwUWN6TUhXejl0ZUowNmZQVjd1V1Rqd0otTE14M0h4dVJPUXlYNlNSanJWaDE5dkdtdndGNlNRMHRGczFtWjU5S3dHMC1OZFNXTHJqaG9fcUNEMWo1TFoxZG1iNG5vY3U3Ulg4RFBpMzdkN3hON0xVNE1IYVgwcFg4ZUFoYTl2R0lXT0V1WUxsdnFIZDRyb2NQblBHMzVTVFZGcTdueEZyRzFNaGJkOXNm0gHwAUFVX3lxTE9pWFlrckVBUVRsWnZLV0lHQzFVN0UzV0hmOTZmeVdJUk44dDNGWDdsVXhaYTZYei1rZE1HTEhnY3hpRnR4OTRnZC1aSXZZRFpWR2FaQXlTZEtCRloxdnA1QVRFN3dLcFlaSEkxeTFtazFmWUFEdnFwV1dJSEEtanJlblRQNDhLd2V5Yk80NjRmWXVTT29yTzAzV0hqdFFDX3EtdmJKWEZuWTFXNlczYzVyY1Z4Tkk4WV9fbXVOUFdKNnNyVjJhLTlZck9sZ1AyOXlEWDJTYVNQb2JzS1pJUTVaeWZWcFpNdWc0Q0ZvNW1UUw?oc=5",
-                "resumen": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla EL PAÍS",
-                "fecha": "Sat, 26 Dec 2026 09:30:00 GMT",
-                "titulo_original": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla - EL PAÍS",
-                "tags": [
-                  "#EEUU",
-                  "#Elecciones",
-                  "#Política"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 10
               }
             ],
             "estado": "OK",
@@ -1641,44 +1643,48 @@
             "perfil": "Cobertura continental / Noticias en directo",
             "noticias": [
               {
-                "titulo": "Un muerto y tres heridos deja un presunto pique ilegal en el aeropuerto de Barbosa, Santander: esto se sabe",
-                "url": "https://www.infobae.com/colombia/2026/12/27/un-muerto-y-tres-heridos-deja-un-presunto-pique-ilegal-en-el-aeropuerto-de-barbosa-santander-esto-se-sabe/",
-                "resumen": "La competencia no autorizada se habría desarrollado en una zona reservada para el tránsito de aeronaves, aunque las causas exactas permanecen bajo investigación",
-                "fecha": "Sun, 27 Dec 2026 12:31:58 +0000",
-                "titulo_original": "Un muerto y tres heridos deja un presunto pique ilegal en el aeropuerto de Barbosa, Santander: esto se sabe",
+                "titulo": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy 28 de diciembre",
+                "url": "https://www.infobae.com/mexico/2026/12/28/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-28-de-diciembre/",
+                "resumen": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
+                "fecha": "Mon, 28 Dec 2026 11:36:49 +0000",
+                "titulo_original": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy 28 de diciembre",
+                "tags": [
+                  "#Sociedad",
+                  "#Manifestaciones",
+                  "#Protestas"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Manifestaciones y Protestas Sociales",
+                "coincidencias_count": 6
+              },
+              {
+                "titulo": "El PSOE y sus socios condenan los ataques de EEUU contra el régimen cubano, mientras Feijóo evita posicionarse en su primer reto internacional",
+                "url": "https://www.infobae.com/espana/2026/12/28/el-psoe-y-sus-socios-condenan-los-ataques-de-eeuu-contra-el-regimen-cubano-mientras-feijoo-evita-posicionarse-en-su-primer-reto-internacional/",
+                "resumen": "Los populares evitan valorar los hechos porque argumentan que no hay suficiente información. Vox apoya la operación y culpa a la UE de ofrecer apoyo a La Habana",
+                "fecha": "Mon, 28 Dec 2026 11:35:39 +0000",
+                "titulo_original": "El PSOE y sus socios condenan los ataques de EEUU contra el régimen cubano, mientras Feijóo evita posicionarse en su primer reto internacional",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "El PSOE reprocha a Feijóo que pida educación en la ronda con el rey tras usar \"el insulto\"",
-                "url": "https://www.infobae.com/espana/agencias/2026/12/27/el-psoe-reprocha-a-feijoo-que-pida-educacion-en-la-ronda-con-el-rey-tras-usar-el-insulto/",
-                "resumen": "",
-                "fecha": "Sun, 27 Dec 2026 12:31:56 +0000",
-                "titulo_original": "El PSOE reprocha a Feijóo que pida educación en la ronda con el rey tras usar \"el insulto\"",
+                "titulo": "Little Havana, el barrio cubano de Miami, festejó a la madrugada la operación de EEUU contra objetivos militares del régimen castrista",
+                "url": "https://www.infobae.com/estados-unidos/2026/12/28/little-havana-el-barrio-cubano-de-miami-festejo-a-la-madrugada-los-bombardeos-de-trump-sobre-la-habana/",
+                "resumen": "Banderas, cacerolazos y gritos de libertad frente al Versailles, el restaurante ícono de la comunidad cubana, después de que fuerzas estadounidenses atacaran instalaciones militares en el puerto habanero",
+                "fecha": "Mon, 28 Dec 2026 11:34:45 +0000",
+                "titulo_original": "Little Havana, el barrio cubano de Miami, festejó a la madrugada la operación de EEUU contra objetivos militares del régimen castrista",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "El dragón de las Arribes, planta endémica con antioxidantes y antimicrobianos a investigar",
-                "url": "https://www.infobae.com/espana/agencias/2026/12/27/el-dragon-de-las-arribes-planta-endemica-con-antioxidantes-y-antimicrobianos-a-investigar/",
-                "resumen": "",
-                "fecha": "Sun, 27 Dec 2026 12:31:40 +0000",
-                "titulo_original": "El dragón de las Arribes, planta endémica con antioxidantes y antimicrobianos a investigar",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Diogo Moreira, denunciado por conducir ebrio y chocar con media docena de vehículos",
-                "url": "https://www.infobae.com/espana/agencias/2026/12/27/diogo-moreira-denunciado-por-conducir-ebrio-y-chocar-con-media-docena-de-vehiculos/",
-                "resumen": "",
-                "fecha": "Sun, 27 Dec 2026 12:31:20 +0000",
-                "titulo_original": "Diogo Moreira, denunciado por conducir ebrio y chocar con media docena de vehículos",
+                "titulo": "Discusión y botellazo en el rostro: así fue el salvaje ataque de una mujer a otra en un bar de Villa Gesell",
+                "url": "https://www.infobae.com/sociedad/policiales/2026/12/28/discusion-y-botellazo-en-el-rostro-asi-fue-el-salvaje-ataque-de-una-mujer-a-otra-en-un-bar-de-villa-gesell/",
+                "resumen": "Una cámara de seguridad del local gastronómico donde se produjo el incidente captó el conflicto previo y la violenta agresión que sufrió Martina Cantale en plena noche de Navidad",
+                "fecha": "Mon, 28 Dec 2026 11:33:40 +0000",
+                "titulo_original": "Discusión y botellazo en el rostro: así fue el salvaje ataque de una mujer a otra en un bar de Villa Gesell",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -1693,22 +1699,11 @@
             "perfil": "Cobertura continental / Televisión Panamericana",
             "noticias": [
               {
-                "titulo": "El sospechoso de apuñalar y matar a tres niños y una mujer en Florida había solicitado el divorcio - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUzlKZHhwOEZxMUpBYllhVWNCOGJpYTRnN3N0OU50Z29QYm5JMDZmZ3ZBTDVFVXpZbS1JQzNORHhYYXdZUnZkOHJobFZmYldON29JZFlQdnJUWkJyalR0RmJPZTlIb0VtVHFjSFBiTHhHM3JabWVKVXJXeFY0bk9oaEg3T05QRFZtbFRyUDVGMmo0RXc?oc=5",
-                "resumen": "El sospechoso de apuñalar y matar a tres niños y una mujer en Florida había solicitado el divorcio CNN en Español",
-                "fecha": "Sun, 27 Dec 2026 11:16:00 GMT",
-                "titulo_original": "El sospechoso de apuñalar y matar a tres niños y una mujer en Florida había solicitado el divorcio - CNN en Español",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "EE.UU. exhibe su poder militar mientras Trump evalúa un posible ataque contra Cuba - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbWEwUGg1b3pDN3hOdjJLNG1uUUZRbXhhZE11OGhLa18zbGxfSlNHVVZyY3hhNG1KazdqejdVSVNxSnJMaXBFT0x6bzIydTNKZEI2N0tSMmUxbWY2T3NRNEFKSThOSVEzWVVOQml1Y04tMGZQYVNzVDM5UF9hZkpwdWczNnNvZlF6M1hBOGFQb1Q?oc=5",
-                "resumen": "EE.UU. exhibe su poder militar mientras Trump evalúa un posible ataque contra Cuba CNN en Español",
-                "fecha": "Sat, 26 Dec 2026 21:48:00 GMT",
-                "titulo_original": "EE.UU. exhibe su poder militar mientras Trump evalúa un posible ataque contra Cuba - CNN en Español",
+                "titulo": "Estados Unidos lanza un ataque contra Cuba, afirma Trump - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSWxpOGZ6NV9QVHhhem15RGVVeC11dDhrM0dYUGNrYjJ2MW1WQlRWeDhTaGxpVGx2eW56YjBwRHR3ckRRU2YtX1BHaThrTFl2U2gtSmQyYTRrdlNqdEhNUmozS3FmRmVYQzlBLUNGRUd6OFNpekwwSTJUQzJFUmVseFlMMFZEQTBoZlRyZWRiOG9lM0FQSkE?oc=5",
+                "resumen": "Estados Unidos lanza un ataque contra Cuba, afirma Trump CNN en Español",
+                "fecha": "Mon, 28 Dec 2026 09:07:00 GMT",
+                "titulo_original": "Estados Unidos lanza un ataque contra Cuba, afirma Trump - CNN en Español",
                 "tags": [
                   "#EEUU",
                   "#Elecciones",
@@ -1716,33 +1711,43 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 10
+                "coincidencias_count": 9
               },
               {
-                "titulo": "¿Llegó el fin de la era de los “influencers”? - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00aExFd1RyWjg1SGtmdHU1Wms1MVN3c1RVbHpEeVdianZoZ2U1RUVENklJQjhUNlNqWU5nUWVLd0NUSUxGR3M2VWpoR1JOc05GYk5GdXA2UnU3NWtkZW9haGZzU2dDRnRxUHYxTUZYRGk5SnhYQWNyM2N3?oc=5",
-                "resumen": "¿Llegó el fin de la era de los “influencers”? CNN en Español",
-                "fecha": "Sun, 27 Dec 2026 02:03:00 GMT",
-                "titulo_original": "¿Llegó el fin de la era de los “influencers”? - CNN en Español",
+                "titulo": "Así es la estructura de poder en Cuba en medio de una de las crisis más importantes de su historia - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTG8xWWlGYXFpMTlYUjhXODRLSVFaN0FFTVVKcHVIaFR1Mm1Pd0h6WC1UTWEtal9XM0t2a0F6SktSR09MVW1Odm44UFgybGw4a0ZSS2o4RVAyUXJfZFRJZ25Vakw4U1o1OHF2cG94VTM3VjFhbnJIV2wwLTh0UDVmOUUtVjdIRjRtMUZITV9YVVM1N3ppM1BGWktKTkk?oc=5",
+                "resumen": "Así es la estructura de poder en Cuba en medio de una de las crisis más importantes de su historia CNN en Español",
+                "fecha": "Mon, 28 Dec 2026 09:53:00 GMT",
+                "titulo_original": "Así es la estructura de poder en Cuba en medio de una de las crisis más importantes de su historia - CNN en Español",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Si temes que la IA acabe con las carreras de humanidades, odiarás lo que sucede en China - CNN en Español",
-                "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUUV0NW91a3NTODhtaFJySkZwc3FXUTYzZWZmT2tSQ3Q2anU1NjhqOG54S0VwcGNSbEZYWVVyeVFLRko4dzV2UENsLWhKb01PQjNyZzI2cUJLbVBPTk9jdVRmUFRLWHZOb3cwUnM2dWV2bDhBTGc2ckxlYTNuWEZuWGMtUjg?oc=5",
-                "resumen": "Si temes que la IA acabe con las carreras de humanidades, odiarás lo que sucede en China CNN en Español",
-                "fecha": "Sat, 26 Dec 2026 07:57:00 GMT",
-                "titulo_original": "Si temes que la IA acabe con las carreras de humanidades, odiarás lo que sucede en China - CNN en Español",
+                "titulo": "Una posible bomba ciclónica amenaza con fuertes lluvias, nieve y viento en el noreste de EE.UU. - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQODFLQWhRYU02S196RmNLMjhvTWIyRTBvcU0zWlQzR2tZdTU0RXpLcXpPcXhNc1JCOTVITjhTbzhlTUIxNlZ6NUhkS2plUXR4bzZTVi1EeXBMMnRzTEpHOW9XaWRHNzNOQ0JUbS1SMF9PTzF3cFJYNWdQYTkzMHFSdkozWmgzbjlsSUF1d3g2WTNxRXZ2TV9SY1BLMHZDN0J2Um1VX3lHYw?oc=5",
+                "resumen": "Una posible bomba ciclónica amenaza con fuertes lluvias, nieve y viento en el noreste de EE.UU. CNN en Español",
+                "fecha": "Mon, 28 Dec 2026 02:22:00 GMT",
+                "titulo_original": "Una posible bomba ciclónica amenaza con fuertes lluvias, nieve y viento en el noreste de EE.UU. - CNN en Español",
                 "tags": [
-                  "#DeepTech",
-                  "#InteligenciaArtificial",
-                  "#Innovación"
+                  "#Clima",
+                  "#Emergencias"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 4
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Miguel Díaz-Canel, el presidente que prometió “la continuidad de la revolución” en Cuba y hoy ve amenazado ese objetivo - CNN en Español",
+                "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU0p2TG83ZWhhM0VKYTN2dWV2MGlXVG9TcmtsbVV0ZFFYMWJTV0xIaWdnYVFtTm5kMFE3TkQ5VklSWnVDUVNNNEdickxRdTdYR0NZejhDOFIyU24zbk5Dd21ORHk0NE9NWUFnaHZNZERoSS01S01XNDRUT0lqeDNOZjlnQnYtbTNmbzVsdGdXR25aQQ?oc=5",
+                "resumen": "Miguel Díaz-Canel, el presidente que prometió “la continuidad de la revolución” en Cuba y hoy ve amenazado ese objetivo CNN en Español",
+                "fecha": "Mon, 28 Dec 2026 08:43:00 GMT",
+                "titulo_original": "Miguel Díaz-Canel, el presidente que prometió “la continuidad de la revolución” en Cuba y hoy ve amenazado ese objetivo - CNN en Español",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
               }
             ],
             "estado": "OK",
@@ -1759,56 +1764,56 @@
             "perfil": "Geopolítica / Economía Africana",
             "noticias": [
               {
-                "titulo": "Etiopía ha tenido un año duro: 10 historias para recordar 2026",
-                "url": "https://www.theafricareport.com/438100/ethiopia-has-had-a-hard-year-10-stories-to-remember-2026/",
-                "resumen": "Las principales historias etíopes del año del Informe África abarcaron desde la crisis de Tigray y la inminente guerra entre Etiopía y Eritrea hasta cuestiones regionales, incluido el comercio, los negocios y la ERGE.",
-                "fecha": "Sun, 27 Dec 2026 08:00:00 +0000",
-                "titulo_original": "Ethiopia has had a hard year: 10 stories to remember 2026",
+                "titulo": "Ibrahim Mahama, mujeres que lideran, cocaína… ¿Qué ocupará los titulares en Ghana en 2026?",
+                "url": "https://www.theafricareport.com/440213/ibrahim-mahama-women-who-lead-cocaine-what-made-the-headlines-in-ghana-in-2026/",
+                "resumen": "El año de Ghana en The Africa Report fue una historia sobre quién tiene realmente el poder.",
+                "fecha": "Mon, 28 Dec 2026 10:00:00 +0000",
+                "titulo_original": "Ibrahim Mahama, women who lead, cocaine… What made the headlines in Ghana in 2026?",
                 "tags": [
                   "#Política"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Política",
-                "coincidencias_count": 8
+                "coincidencias_count": 7
               },
               {
-                "titulo": "Maridos infieles, una madre que demandó a su país y los zapatos feos de Mandela: lo mejor del café con 2026",
-                "url": "https://www.theafricareport.com/440473/cheating-husbands-a-mother-who-sued-her-country-and-mandelas-ugly-shoes-2026s-best-of-coffee-with/",
-                "resumen": "Desde los secretos detrás de una sensación mundial de Netflix hasta una mujer que desafió a Washington y un ministro que consiguió el puesto con solo 20 minutos de anticipación, revisamos algunas de nuestras conversaciones de Coffee With más memorables de 2026.",
-                "fecha": "Sat, 26 Dec 2026 07:00:00 +0000",
-                "titulo_original": "Cheating husbands, a mother who sued her country and Mandela’s ugly shoes: 2026’s Best of Coffee With",
+                "titulo": "Nigeria 2027: 5 razones por las que Tinubu puede tener dificultades para evitar una segunda vuelta",
+                "url": "https://www.theafricareport.com/440144/nigeria-2027-5-reasons-tinubu-may-struggle-to-avoid-a-runoff/",
+                "resumen": "El actual presidente podría encabezar las elecciones del 16 de enero y aun así verse obligado a pasar a una segunda vuelta, donde una oposición dividida finalmente tendría un candidato al que apoyar.",
+                "fecha": "Mon, 28 Dec 2026 08:52:13 +0000",
+                "titulo_original": "Nigeria 2027: 5 reasons Tinubu may struggle to avoid a runoff",
                 "tags": [
                   "#Política"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Política",
-                "coincidencias_count": 8
+                "coincidencias_count": 7
               },
               {
-                "titulo": "Gianni Infantino: Por qué África respalda al presidente de la FIFA que Europa quiere dejar",
-                "url": "https://www.theafricareport.com/440698/gianni-infantino-why-africa-is-backing-the-fifa-president-that-europe-wants-out/",
-                "resumen": "A pesar del creciente escrutinio sobre su liderazgo en el organismo rector del fútbol mundial, el suizo-italiano se ha asegurado el respaldo de los jefes del fútbol africano de cara a las elecciones presidenciales de marzo de 2027. De miles de millones de dólares en financiación para el desarrollo a una mayor representación en la Copa Mundial",
-                "fecha": "Fri, 25 Dec 2026 12:29:00 +0000",
-                "titulo_original": "Gianni Infantino: Why Africa is backing the FIFA president that Europe wants out",
-                "tags": [
-                  "#Sociedad"
-                ],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Nigeria 2027: Atiku sobrevivió a la descalificación de último minuto hace 20 años, ¿podrá hacerlo ahora?",
-                "url": "https://www.theafricareport.com/440704/nigeria-2027-atiku-survived-last-minute-disqualification-20-years-ago-can-he-now/",
-                "resumen": "A menos de un mes de las elecciones presidenciales de Nigeria el 16 de enero, la incertidumbre jurídica nubla la candidatura del ex vicepresidente Atiku Abubakar, un rival de primera línea del actual presidente Bola Tinubu.",
-                "fecha": "Fri, 25 Dec 2026 08:54:00 +0000",
-                "titulo_original": "Nigeria 2027: Atiku survived last-minute disqualification 20 years ago, can he now?",
+                "titulo": "Sudán declara a Etiopía “estado agresor” mientras miles de personas huyen de los combates fronterizos",
+                "url": "https://www.theafricareport.com/440712/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/",
+                "resumen": "Sudán declaró el domingo a la vecina Etiopía “estado agresor”, acusándola de permitir ataques transfronterizos mientras miles de personas huyen de los combates que han generado temores de un nuevo frente en la guerra de casi cuatro años del país.",
+                "fecha": "Mon, 28 Dec 2026 08:32:22 +0000",
+                "titulo_original": "Sudan declares Ethiopia ‘aggressor state’ as thousands flee border fighting",
                 "tags": [
                   "#Política"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Política",
-                "coincidencias_count": 8
+                "coincidencias_count": 7
+              },
+              {
+                "titulo": "Dangote, Indimi, Elumelu… Las 10 mejores noticias sobre Nigeria en 2026",
+                "url": "https://www.theafricareport.com/440219/dangote-indimi-elumelu-the-top-10-stories-on-nigeria-in-2026/",
+                "resumen": "El año de Nigeria en The Africa Report estuvo dominado por el gran capital y las personas que lo controlan.",
+                "fecha": "Mon, 28 Dec 2026 08:07:39 +0000",
+                "titulo_original": "Dangote, Indimi, Elumelu… The top 10 stories on Nigeria in 2026",
+                "tags": [
+                  "#Negocio"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Negocio",
+                "coincidencias_count": 2
               }
             ],
             "estado": "OK",
@@ -1819,55 +1824,52 @@
             "perfil": "África Francófona / Magreb",
             "noticias": [
               {
-                "titulo": "¿Quiénes integran el primer círculo minero de Félix Tshisekedi?",
-                "url": "https://www.jeuneafrique.com/1862640/economie-entreprises/qui-compose-le-premier-cercle-minier-de-felix-tshisekedi/",
-                "resumen": "Objetos de rivalidad entre Estados Unidos y China, los minerales críticos de la República Democrática del Congo se han convertido en una importante palanca diplomática para el presidente congoleño. ¿Quién, en su entorno, orquesta su estrategia minera?",
-                "fecha": "2026-12-27T12:26:00+00:00",
-                "titulo_original": "Qui compose le premier cercle minier de Félix Tshisekedi ?",
+                "titulo": "Níger: detrás del conflicto con la CNPC, la (muy) arriesgada apuesta de Tiani contra Pekín",
+                "url": "https://www.jeuneafrique.com/1873376/economie-entreprises/niger-derriere-le-conflit-avec-la-cnpc-le-pari-tres-risque-de-tiani-face-a-pekin/",
+                "resumen": "Al endurecer su tono contra el grupo chino CNPC y sus filiales, el general Abdourahamane Tiani quiere recuperar el control de los ingresos petroleros de Níger. Un enfrentamiento que podría costarle caro al país.",
+                "fecha": "2026-12-28T12:38:15+00:00",
+                "titulo_original": "Niger : derrière le conflit avec la CNPC, le pari (très) risqué de Tiani face à Pékin",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "En Marruecos, ¿qué pesa realmente la Cámara de Consejeros, que se renovará en 2027?",
+                "url": "https://www.jeuneafrique.com/1865397/politique/au-maroc-que-pese-reellement-la-chambre-des-conseillers-qui-sera-renouvelee-en-2027/",
+                "resumen": "Diseñada para representar a las regiones y a los círculos profesionales, la cámara alta del Parlamento marroquí no tiene la última palabra sobre la Cámara de Representantes. Sin embargo, sus poderes y los de su presidente son muy reales, hasta el punto de permitirle, en ocasiones, poner al ex",
+                "fecha": "2026-12-28T12:06:12+00:00",
+                "titulo_original": "Au Maroc, que pèse réellement la Chambre des conseillers, qui sera renouvelée en 2027 ?",
+                "tags": [],
+                "tema_repetido": false,
+                "cluster_tema": "",
+                "coincidencias_count": 0
+              },
+              {
+                "titulo": "Petróleo, minas, franco CFA: la gran ofensiva de los bancos nigerianos en la UEMOA",
+                "url": "https://www.jeuneafrique.com/1865290/economie-entreprises/petrole-mines-franc-cfa-la-grande-offensive-des-banques-nigerianes-dans-luemoa/",
+                "resumen": "Desde Dakar hasta Abiyán, los bancos de Lagos están aumentando la financiación en los sectores energético y minero. Este anclaje en la zona CFA se está acelerando bajo la presión de las reglas monetarias nigerianas y el relevo estratégico de París.",
+                "fecha": "2026-12-28T08:01:00+00:00",
+                "titulo_original": "Pétrole, mines, franc CFA : la grande offensive des banques nigérianes dans l’Uemoa",
                 "tags": [
                   "#Minería",
                   "#Energía",
                   "#Recursos"
                 ],
-                "tema_repetido": true,
-                "cluster_tema": "Soberanía de Recursos, Minería y Energía",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Francia-Marruecos: ¿cuáles son los impulsores y los desafíos de su acercamiento estratégico?",
-                "url": "https://www.jeuneafrique.com/1873912/politique/france-maroc-quels-sont-les-ressorts-et-les-enjeux-de-leur-rapprochement-strategique/",
-                "resumen": "Después de varios años de tensiones en torno a cuestiones delicadas, como la cuestión del Sáhara Occidental, la relación entre Francia y Marruecos parece haber entrado en una nueva fase.",
-                "fecha": "2026-12-27T11:29:49+00:00",
-                "titulo_original": "France-Maroc : quels sont les ressorts et les enjeux de leur rapprochement stratégique ?",
-                "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Camerún: al menos nueve muertos en una estampida antes de un concierto de Tiakola",
-                "url": "https://www.jeuneafrique.com/1874121/politique/cameroun-au-moins-neuf-morts-dans-une-bousculade-avant-un-concert-de-tiakola/",
-                "resumen": "Al menos nueve personas murieron en una estampida antes de un concierto del rapero Tiakola en Yaundé. Queda a la espera de la evaluación de las autoridades.",
-                "fecha": "2026-12-27T10:49:37+00:00",
-                "titulo_original": "Cameroun : au moins neuf morts dans une bousculade avant un concert de Tiakola",
+                "titulo": "En Camerún, MC 26, ¿rebelión emergente o espejismo digital en el Extremo Norte?",
+                "url": "https://www.jeuneafrique.com/1872971/politique/au-cameroun-le-mc-26-rebellion-naissante-ou-mirage-numerique-dans-le-grand-nord/",
+                "resumen": "Desde el 20 de diciembre circulan en las redes sociales videos de hombres armados que dicen ser parte de un movimiento de ex militares. Siete semanas antes de las elecciones legislativas, y en un norte que nunca ha aceptado realmente los resultados de las elecciones presidenciales de 2025, la idea de una i",
+                "fecha": "2026-12-28T08:00:00+00:00",
+                "titulo_original": "Au Cameroun, le MC 26, rébellion naissante ou mirage numérique dans le Grand Nord ?",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
-              },
-              {
-                "titulo": "Costa de Marfil: la justicia suspende las actividades del PDCI",
-                "url": "https://www.jeuneafrique.com/1874117/politique/cote-divoire-la-justice-suspend-les-activites-du-pdci/",
-                "resumen": "Pocos días después de anular la elección de su líder, Tidjane Thiam, al frente de su partido, la justicia marfileña ordenó la suspensión temporal de las actividades del principal partido de la oposición.",
-                "fecha": "2026-12-26T17:25:32+00:00",
-                "titulo_original": "Côte d’Ivoire : la justice suspend les activités du PDCI",
-                "tags": [
-                  "#Clima",
-                  "#Emergencias"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Emergencia Climática y Fenómenos Extremos",
-                "coincidencias_count": 3
               }
             ],
             "estado": "OK",
@@ -1878,67 +1880,65 @@
             "perfil": "Panafricano / Noticias directas",
             "noticias": [
               {
-                "titulo": "África austral: El Tribunal Administrativo de la SADC honra a los magistrados salientes y toma juramento a los nuevos miembros",
-                "url": "https://allafrica.com/stories/202612010304.html",
-                "resumen": "[SADC] El Tribunal Administrativo de la Comunidad de Desarrollo de África Meridional (SADCAT) marcó un hito importante con una ceremonia de jubilación y juramento celebrada en el Tribunal Industrial de Gaborone, Botswana, el 30 de noviembre de 2026. El evento honró a seis jueces salientes por su",
-                "fecha": "Tue, 01 Dec 2026 12:53:16 GMT",
-                "titulo_original": "Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members",
-                "tags": [
-                  "#África",
-                  "#Justicia",
-                  "#Instituciones",
-                  "#Polonia"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Crisis Institucional y Poder Judicial",
-                "coincidencias_count": 2
-              },
-              {
-                "titulo": "Nigeria: El gobierno de Kebbi condena el asesinato de un partidario de APC en Gulma, acusa a los partidarios de ADC de asesinato político y exige justicia inmediata",
-                "url": "https://allafrica.com/stories/202612250285.html",
-                "resumen": "[Estado de Kebbi] El gobierno del estado de Kebbi ha expresado su grave preocupación por la inquietante escalada de violencia política en el estado, tras el espantoso asesinato de un partidario del Congreso de Todos los Progresistas (APC), Shafiu Salihu, en Gulma, presuntamente por partidarios del Partido Africano.",
-                "fecha": "Fri, 25 Dec 2026 23:36:37 GMT",
-                "titulo_original": "Nigeria: Kebbi Government Condemns Killing Of APC Supporter In Gulma, Accuses ADC Supporters Of Political Murder, Demands Immediate Justice",
-                "tags": [
-                  "#Gobernancia",
-                  "#Nigeria",
-                  "#ÁfricaOccidental",
-                  "#EEUU"
-                ],
-                "tema_repetido": true,
-                "cluster_tema": "Elecciones y Pugna Institucional EE.UU.",
-                "coincidencias_count": 10
-              },
-              {
-                "titulo": "África: Toda África hoy - 24 de diciembre de 2026",
-                "url": "https://allafrica.com/stories/202612240134.html",
+                "titulo": "África: Toda África hoy - 28 de diciembre de 2026",
+                "url": "https://allafrica.com/stories/202612280118.html",
                 "resumen": "[toda África]",
-                "fecha": "Thu, 24 Dec 2026 07:01:18 GMT",
-                "titulo_original": "Africa: All of Africa Today - December 24, 2026",
+                "fecha": "Mon, 28 Dec 2026 06:16:41 GMT",
+                "titulo_original": "Africa: All of Africa Today - December 28, 2026",
                 "tags": [
                   "#África",
                   "#AlimentaciónAgricultura",
-                  "#AyudaAsistencia",
-                  "#Economía"
+                  "#ArmasAsuntosMilitares",
+                  "#Letras"
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "África",
                 "coincidencias_count": 2
               },
               {
-                "titulo": "Sudáfrica: Seis muertos por un rayo durante un partido de fútbol en Limpopo - Noticias breves de Sudáfrica - 24 de diciembre de 2026",
-                "url": "https://allafrica.com/stories/202612240094.html",
+                "titulo": "Sudáfrica: El gobierno informará sobre la respuesta de GBVF - South African News Briefs - 28 de diciembre de 2026",
+                "url": "https://allafrica.com/stories/202612280117.html",
                 "resumen": "[toda África]",
-                "fecha": "Thu, 24 Dec 2026 06:01:22 GMT",
-                "titulo_original": "South Africa: Six Killed by Lightning During Football Match in Limpopo - South African News Briefs - December 24, 2026",
+                "fecha": "Mon, 28 Dec 2026 05:51:45 GMT",
+                "titulo_original": "South Africa: Govt to Report on GBVF Response - South African News Briefs - December 28, 2026",
                 "tags": [
+                  "#Educación",
                   "#Gobernancia",
-                  "#Fútbol",
                   "#Sudáfrica",
                   "#África"
                 ],
                 "tema_repetido": true,
-                "cluster_tema": "África",
+                "cluster_tema": "Sudáfrica",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Nigeria: El número de muertos en las estampidas de Ebonyi, Cross River y Bauchi llega a 52",
+                "url": "https://allafrica.com/stories/202612280133.html",
+                "resumen": "[Vanguard] Según los informes, doce personas murieron en una estampida en el área del gobierno local de Ohaukwu en el estado de Ebonyi, lo que lo convierte en el tercero de este tipo de incidente registrado en dos días durante las festividades navideñas. Esto eleva el número de personas que han muerto en las tres estampidas en dos días",
+                "fecha": "Mon, 28 Dec 2026 06:37:04 GMT",
+                "titulo_original": "Nigeria: Death Toll in Ebonyi, Cross River, Bauchi Stampedes Hits 52",
+                "tags": [
+                  "#Nigeria",
+                  "#ÁfricaOccidental"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Nigeria",
+                "coincidencias_count": 2
+              },
+              {
+                "titulo": "Camerún: Muchos muertos en el atropello del concierto de Tiakola",
+                "url": "https://allafrica.com/stories/202612280120.html",
+                "resumen": "[DW] Más de 20 personas perdieron la vida en una multitud en un estadio militar en Yaundé, la capital de Camerún, donde miles se habían reunido para asistir a un concierto del artista de rap franco-congoleño Tiakola.",
+                "fecha": "Mon, 28 Dec 2026 06:21:23 GMT",
+                "titulo_original": "Cameroon: Many Killed in Tiakola Concert Crush",
+                "tags": [
+                  "#Letras",
+                  "#CulturaEntretenimiento",
+                  "#Camerún",
+                  "#ÁfricaCentral"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Camerún",
                 "coincidencias_count": 2
               }
             ],
@@ -1956,11 +1956,26 @@
             "perfil": "Regional / Negocios e Internacional",
             "noticias": [
               {
-                "titulo": "Accidente de helicóptero en Nepal deja 4 muertos",
-                "url": "https://www.scmp.com/news/asia/south-asia/article/3379459/nepal-helicopter-crash-kills-4",
-                "resumen": "Un helicóptero se estrelló el domingo en el este de Nepal, matando a las cuatro personas a bordo, incluido el piloto, dijo la policía. Nepal tiene un historial lamentable en materia de seguridad aérea y la república del Himalaya ha sufrido una serie de accidentes mortales de avionetas y helicópteros a lo largo de décadas. El",
-                "fecha": "Sun, 27 Dec 2026 12:07:11 +0000",
-                "titulo_original": "Nepal helicopter crash kills 4",
+                "titulo": "Un hombre de Hong Kong se declara culpable del complot de arco de 2019 tras su absolución en el juicio con bomba",
+                "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379574/hong-kong-man-pleads-guilty-over-2019-bow-plot-after-bomb-trial-acquittal",
+                "resumen": "Un hombre de Hong Kong admitió haber planeado una distribución masiva de arcos destinados a ser utilizados durante las protestas antigubernamentales de 2019 e incitar a otros a intensificar la violencia contra la policía mediante la publicación de videos que enseñan a los manifestantes cómo ensamblar las armas. El Tribunal de Distrito escuchará el lunes",
+                "fecha": "Mon, 28 Dec 2026 11:35:50 +0000",
+                "titulo_original": "Hong Kong man pleads guilty over 2019 bow plot after bomb-trial acquittal",
+                "tags": [
+                  "#Sociedad",
+                  "#Manifestaciones",
+                  "#Protestas"
+                ],
+                "tema_repetido": true,
+                "cluster_tema": "Manifestaciones y Protestas Sociales",
+                "coincidencias_count": 6
+              },
+              {
+                "titulo": "Prueba sin contacto para reducir el paso de vehículos en el puente Hong Kong-Zhuhai-Macao a 20 segundos",
+                "url": "https://www.scmp.com/news/hong-kong/transport/article/3379572/contactless-trial-cut-hong-kong-zhuhai-macau-bridge-car-clearance-20-seconds",
+                "resumen": "Los residentes permanentes registrados que viajen en automóviles elegibles con hasta cinco asientos podrán pasar la inmigración de llegada en el puerto del puente Hong Kong-Zhuhai-Macao en unos 20 segundos mediante reconocimiento facial a partir del 4 de enero. Or Chung-yuk, subdirector de sistemas de información",
+                "fecha": "Mon, 28 Dec 2026 11:01:26 +0000",
+                "titulo_original": "Contactless trial to cut Hong Kong-Zhuhai-Macau Bridge car clearance to 20 seconds",
                 "tags": [
                   "#Transporte",
                   "#Ferrocarril",
@@ -1972,33 +1987,22 @@
                 "coincidencias_count": 4
               },
               {
-                "titulo": "Un dispositivo de pulso convierte los proyectiles de artillería de China en ojivas guiadas inteligentes a bajo costo",
-                "url": "https://www.scmp.com/news/china/science/article/3379339/pulse-device-turns-chinas-artillery-shells-smart-guided-warheads-low-cost",
-                "resumen": "Científicos chinos han probado un pequeño dispositivo que podría convertir una gran reserva de proyectiles de artillería convencional en municiones guiadas con precisión a un costo relativamente bajo, según un artículo revisado por pares. Usando breves ráfagas de empuje para ajustar la trayectoria de un proyectil en el aire, el",
-                "fecha": "Sun, 27 Dec 2026 12:00:06 +0000",
-                "titulo_original": "Pulse device turns China’s artillery shells into smart guided warheads at low cost",
+                "titulo": "Taiwán amplía su arsenal de armas menos letales para contrarrestar la milicia marítima de Beijing",
+                "url": "https://www.scmp.com/news/china/military/article/3379543/taiwan-expands-arsenal-less-lethal-weapons-counter-beijings-maritime-militia",
+                "resumen": "La guardia costera de Taiwán está ampliando su arsenal de armas menos letales para contrarrestar a los buques de la milicia marítima de China continental mientras Beijing intensifica sus esfuerzos para afirmar su jurisdicción en las aguas alrededor de la isla. La medida se produce en medio de una creciente preocupación en Taipei por el uso de civiles por parte de Beijing.",
+                "fecha": "Mon, 28 Dec 2026 11:00:09 +0000",
+                "titulo_original": "Taiwan expands arsenal of less-lethal weapons to counter Beijing’s maritime militia",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
                 "coincidencias_count": 0
               },
               {
-                "titulo": "Aumento de casi un 50% en los visitantes de China continental a Hong Kong mientras Huanggang atrae multitudes",
-                "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379457/nearly-50-jump-mainland-chinese-visitors-hong-kong-huanggang-draws-crowds",
-                "resumen": "El número de visitantes de China continental que pasaron la Navidad en Hong Kong aumentó casi un 50 por ciento en los últimos tres días en comparación con el mismo período del año anterior, con el remodelado puerto de Huanggang entre los puntos de control más populares. Estadísticas del Departamento de Inmigración que cubren",
-                "fecha": "Sun, 27 Dec 2026 11:49:03 +0000",
-                "titulo_original": "Nearly 50% jump in mainland Chinese visitors to Hong Kong as Huanggang draws crowds",
-                "tags": [],
-                "tema_repetido": false,
-                "cluster_tema": "",
-                "coincidencias_count": 0
-              },
-              {
-                "titulo": "Vuelo de Cathay Pacific con destino a Londres se desvía a Chengdu por problema técnico",
-                "url": "https://www.scmp.com/news/hong-kong/transport/article/3379458/cathay-pacific-london-bound-flight-diverts-chengdu-over-technical-issue",
-                "resumen": "Un vuelo de Cathay Pacific de Hong Kong a Londres ha sido desviado a la ciudad de Chengdu, en China continental, en la provincia de Sichuan, debido a un problema técnico. En respuesta al South China Morning Post, la aerolínea dijo el domingo que el vuelo CX257, con destino a Londres Heathrow, había desviado",
-                "fecha": "Sun, 27 Dec 2026 11:48:30 +0000",
-                "titulo_original": "Cathay Pacific London-bound flight diverts to Chengdu over technical issue",
+                "titulo": "¿Construido localmente, impulsado en el extranjero? El problema de la ambición submarina de la India",
+                "url": "https://www.scmp.com/week-asia/politics/article/3379537/built-locally-powered-abroad-catch-indias-submarine-ambition",
+                "resumen": "India está tratando de reducir su dependencia de proveedores extranjeros para su programa de submarinos encontrando proveedores nacionales de equipos clave, pero los analistas dicen que las brechas tecnológicas aún pueden hacer que Nueva Delhi dependa de la experiencia extranjera para su flota de próxima generación. En el marco del Proyecto 75-I,",
+                "fecha": "Mon, 28 Dec 2026 11:00:06 +0000",
+                "titulo_original": "Built locally, powered abroad? The catch in India’s submarine ambition",
                 "tags": [],
                 "tema_repetido": false,
                 "cluster_tema": "",
@@ -2025,7 +2029,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 4
+                "coincidencias_count": 2
               },
               {
                 "titulo": "El plan de la FCC de EE. UU. de prohibir los laboratorios de pruebas chinos podría alterar las cadenas mundiales de suministro de productos electrónicos y aumentar los costos de la industria: analistas",
@@ -2040,7 +2044,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Tecnología Disruptiva, IA y Biotecnología",
-                "coincidencias_count": 4
+                "coincidencias_count": 2
               },
               {
                 "titulo": "La reunión conmemorativa del Día de la Libertad de Sudáfrica revela su búsqueda de dignidad y gobernanza inclusiva en la era posterior al apartheid",
@@ -2091,7 +2095,7 @@
                 ],
                 "tema_repetido": true,
                 "cluster_tema": "Manifestaciones y Protestas Sociales",
-                "coincidencias_count": 3
+                "coincidencias_count": 6
               },
               {
                 "titulo": "El fracaso de Estados Unidos en nombrar embajador australiano es un \"insulto diplomático\": ex viceprimer ministro",
